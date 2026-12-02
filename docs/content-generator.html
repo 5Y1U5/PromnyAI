@@ -5,7 +5,7 @@
   <link rel="icon" href="/favicon.ico" />
   <link rel="canonical" href="https://promnyai.com/docs/content-generator.html" />
   <meta property="og:title" content="コンテンツ生成の使い方 — マニュアル — PromnyAI" />
-  <meta property="og:description" content="PromnyAIの「コンテンツ生成」は、テーマを入力するだけでブログ・SNS・LINE配信の文章を作れる機能です。基本フローと、品質を上げる詳細設定の使い方を解説します。" />
+  <meta property="og:description" content="PromnyAIの「コンテンツ生成」は、テーマを入力するだけでブログ・SNS・LINE配信の文章を作れる機能です。基本の流れと、型・版・直し方を解説します。" />
   <meta property="og:type" content="article" />
   <meta property="og:url" content="https://promnyai.com/docs/content-generator.html" />
   <meta property="og:image" content="https://promnyai.com/promnyai-logo.png" />
@@ -13,7 +13,7 @@
   <meta name="twitter:site" content="@promnyai" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>コンテンツ生成の使い方 — マニュアル — PromnyAI</title>
-  <meta name="description" content="PromnyAIの「コンテンツ生成」は、テーマを入力するだけでブログ・SNS・LINE配信の文章を作れる機能です。基本フローと、品質を上げる詳細設定の使い方を解説します。" />
+  <meta name="description" content="PromnyAIの「コンテンツ生成」は、テーマを入力するだけでブログ・SNS・LINE配信の文章を作れる機能です。基本の流れと、型・版・直し方を解説します。" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -66,92 +66,121 @@
       <div class="fade-in mb-10">
         <span class="section-label">Manual / Content Generator</span>
         <h1 class="mt-4 text-3xl sm:text-4xl font-extrabold text-gray-900">コンテンツ生成の使い方</h1>
-        <p class="mt-4 text-sm text-gray-500 leading-relaxed">テーマを入れるだけで、ブログ・SNS・LINE配信の文章を作る</p>
+        <p class="mt-4 text-sm text-gray-500 leading-relaxed">テーマを入れるだけで、ブログ・SNS・LINE配信の文章の下書きを作る</p>
       </div>
       <div class="fade-in">
 
-        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">コンテンツ生成とは？</h2>
-        <p class="text-base text-gray-600 leading-[1.8] mb-4">コンテンツ生成は、テーマと媒体を指定するだけで、ブログ記事・SNS投稿・LINE配信文を自動で作る機能です。AIプロンプトの知識は不要で、フォームに沿って入力するだけで使えます。</p>
-        <p class="text-base text-gray-600 leading-[1.8] mb-4">事前に<a href="/docs/ai-knowledge.html" class="text-emerald-600 hover:text-emerald-700 underline">AI学習データ</a>を登録しておけば、自社の文脈に合わせた文章が出力されます。</p>
+        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">コンテンツ生成でできること</h2>
+        <p class="text-base text-gray-600 leading-[1.8] mb-4">コンテンツ生成は、テーマを一言入れるだけで、ブログ・SNS・LINE配信の文章の下書きを作る機能です。<a href="/docs/ai-knowledge.html" class="text-emerald-600 hover:text-emerald-700 underline">自社情報・AI学習</a>に登録した内容を読んで書くので、会社名やサービスを毎回打ち込む必要がありません。</p>
+        <p class="text-base text-gray-600 leading-[1.8] mb-4">作った文章は、左の列の「作った文章」に残ります。AIに直してもらうたびに「版」が増え、前の版にも戻れます。文章はその場で自分でも書き換えられ、直した内容は自動で保存されます。</p>
 
-        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">対応している媒体</h2>
-        <ul class="space-y-3 text-base text-gray-600 mb-4">
-          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">article</span><span><strong class="font-semibold text-gray-900">ブログ記事</strong>：見出しと本文を含む長文を作成します</span></li>
-          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">share</span><span><strong class="font-semibold text-gray-900">SNS投稿</strong>：Instagram／X／Facebookから媒体を選べます</span></li>
-          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">chat</span><span><strong class="font-semibold text-gray-900">LINE配信</strong>：告知・キャンペーン・リマインド用の短文を作成します</span></li>
-        </ul>
-
-        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">基本フロー</h2>
+        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">基本の流れ</h2>
         <ol class="space-y-3 text-base text-gray-600 mb-6 list-decimal pl-5 marker:text-emerald-500 marker:font-bold">
-          <li>サイドバーから「コンテンツ生成」を開く</li>
-          <li>テーマを入力する（例：「新商品○○のキャンペーン告知」）</li>
-          <li>コンテンツタイプを選ぶ（ブログ／SNS／LINE）</li>
-          <li>SNSの場合は媒体を選ぶ（Instagram／X／Facebook）</li>
-          <li>「ビジネス情報を使う」スイッチをONにする（推奨）</li>
-          <li>「AIに文章を作ってもらう」を押す</li>
-          <li>生成された文章を確認し、コピーする</li>
+          <li>左の列の「コンテンツ生成」を開く（スマホでは、画面上の「メニューを開く」ボタンから開きます）</li>
+          <li>「テーマ」に、何についての文章かを書く（必須）</li>
+          <li>「種類」を選ぶ（ブログ記事・SNS投稿・LINE配信）。SNS投稿は載せる所も選ぶ</li>
+          <li>「作ってもらう」を押す</li>
+          <li>出てきた文章を確認する。必要なら、その場で書き換える</li>
+          <li>「コピー」を押して、SNSやメールなどに貼り付ける</li>
         </ol>
 
-        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">良いテーマの書き方</h2>
-        <p class="text-base text-gray-600 leading-[1.8] mb-4">テーマの書き方ひとつで、出力の質が大きく変わります。次の3点を意識してください。</p>
+        <figure class="my-6">
+          <img src="/docs/img/content-1.webp" alt="コンテンツ生成の画面。テーマ、種類、型、自社情報を使うスイッチ、「作ってもらう」ボタンが並ぶ" width="1440" loading="lazy" class="w-full h-auto rounded-xl border border-gray-200" />
+          <figcaption class="mt-2 text-sm text-gray-500">作る前の画面。テーマと種類を決めて、「作ってもらう」を押します。</figcaption>
+        </figure>
+
+        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">テーマの書き方</h2>
+        <p class="text-base text-gray-600 leading-[1.8] mb-4">テーマは必須です。書くまで「作ってもらう」は押せません。テーマの欄の下にある「例」のボタンを押すと、テーマが入ります（押しただけでは作り始めません）。</p>
         <ul class="space-y-3 text-base text-gray-600 mb-4">
-          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">check</span><span><strong class="font-semibold text-gray-900">「何を」「誰に」「何のために」を入れる</strong>：「新商品の紹介」よりも「新商品Aを、30代女性に、購入を促すために」と書くほうが、的を射た文章が返ってきます。</span></li>
-          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">check</span><span><strong class="font-semibold text-gray-900">伝えたい1つの軸を明確にする</strong>：「価格の安さ」なのか「品質」なのか「ストーリー」なのか、軸を決めると説得力が増します。</span></li>
-          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">check</span><span><strong class="font-semibold text-gray-900">具体的な数字・名前を入れる</strong>：「30%オフ」「期間限定3日間」「先着20名」など、具体性があると説得力が出ます。</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">check</span><span><strong class="font-semibold text-gray-900">「何を」「誰に」「何のために」を入れる</strong>：「新商品の紹介」より「新商品Aを、30代女性に、購入を促すために」と書くほうが、狙いに合った文章になります。</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">check</span><span><strong class="font-semibold text-gray-900">伝えたい軸を1つにする</strong>：価格、品質、ストーリーのどれを前に出すかを決めて書きます。</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">check</span><span><strong class="font-semibold text-gray-900">具体的な数字・名前を入れる</strong>：「30%オフ」「期間限定3日間」「先着20名」のように書きます。</span></li>
         </ul>
 
-        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">「ビジネス情報を使う」スイッチ</h2>
-        <p class="text-base text-gray-600 leading-[1.8] mb-4">このスイッチをONにすると、登録済みの<a href="/docs/ai-knowledge.html" class="text-emerald-600 hover:text-emerald-700 underline">AI学習データ</a>が文章生成に反映されます。サービス情報、ブランドのトーン、過去のブログ記事などが参照され、「自社らしい」文章が出力されるため、基本的にはONのまま使うのがおすすめです。</p>
-
-        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">詳細設定の使いどころ</h2>
-        <p class="text-base text-gray-600 leading-[1.8] mb-4">画面下部の「詳細設定」を開くと、より細かい指定ができます。慣れてきたら活用してみてください。</p>
+        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">種類と載せる所</h2>
+        <p class="text-base text-gray-600 leading-[1.8] mb-4">「種類」は3つから1つ選びます。本文の上に、文字数と、その種類の目安が出ます。</p>
         <ul class="space-y-3 text-base text-gray-600 mb-4">
-          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">subject</span><span><strong class="font-semibold text-gray-900">参考テキスト</strong>：参考にしたい他社の文章や、過去の自社投稿を貼り付けると、トーンを揃えやすくなります。</span></li>
-          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">tune</span><span><strong class="font-semibold text-gray-900">追加指示</strong>：「絵文字を控えめにして」「ハッシュタグは5個まで」「フランクなトーンで」など、追加で守ってほしい条件を書きます。</span></li>
-          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">build</span><span><strong class="font-semibold text-gray-900">システムプロンプト</strong>：媒体ごとのデフォルト指示が入っています。普段は触らなくて構いません。上級者向け設定です。</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">article</span><span><strong class="font-semibold text-gray-900">ブログ記事</strong>：目安は500〜1,500文字です。</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">share</span><span><strong class="font-semibold text-gray-900">SNS投稿</strong>：載せる所を選びます。目安は、Instagramが200〜1,000文字、Xが50〜140文字、Facebookが200〜800文字です。</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">chat</span><span><strong class="font-semibold text-gray-900">LINE配信</strong>：目安は100〜500文字です。</span></li>
+        </ul>
+        <p class="text-base text-gray-600 leading-[1.8] mb-4">SNS投稿では、載せる所を2つ以上選べます。選んだ数だけ1本ずつ作り、「Instagram・X の 2 本を作りました。どれも左の一覧にあります」のように知らせます。</p>
+
+        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">自社情報を使うスイッチ</h2>
+        <p class="text-base text-gray-600 leading-[1.8] mb-4">「自社情報を使う」は、最初はオンです（型を選ぶと、その型の設定に合わせて変わります）。オンの間は、<a href="/docs/ai-knowledge.html" class="text-emerald-600 hover:text-emerald-700 underline">自社情報・AI学習</a>に登録した内容（会社の基本、サービスと料金など）を読んで書きます。オフにすると、それを読まずに書きます。</p>
+        <p class="text-base text-gray-600 leading-[1.8] mb-4">自社情報・AI学習は、ハブとコンテンツ生成で使われます。左の列の「チャットアプリ」（ふつうのチャット）では使われません。</p>
+
+        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">参考テキスト・追加の指示</h2>
+        <p class="text-base text-gray-600 leading-[1.8] mb-4">「参考テキスト・追加の指示（任意）」を押すと、2つの欄が開きます。</p>
+        <ul class="space-y-3 text-base text-gray-600 mb-4">
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">subject</span><span><strong class="font-semibold text-gray-900">参考テキスト</strong>：参考にしてほしい文を貼ります（お知らせの原稿、過去の自社の投稿など）。</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">tune</span><span><strong class="font-semibold text-gray-900">追加の指示</strong>：守ってほしい条件を書きます。例：絵文字は使わない、ハッシュタグは5個まで、200文字以内で。</span></li>
         </ul>
 
-        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">生成後の編集</h2>
-        <p class="text-base text-gray-600 leading-[1.8] mb-4">出力された文章は、そのままコピーできるほか、AIに再編集を頼むこともできます。</p>
+        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">型を選ぶ・保存する</h2>
+        <p class="text-base text-gray-600 leading-[1.8] mb-4">よく使う条件を「型」として保存しておくと、次から選ぶだけで同じ調子の文章を作れます。型には、書き方の決まり・追加の指示・参考テキスト・自社情報を使うかが入ります。「型」の欄から、種類ごとの型を選べます。「使わない（標準の書き方）」も選べます。</p>
         <ul class="space-y-3 text-base text-gray-600 mb-4">
-          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">edit</span><span><strong class="font-semibold text-gray-900">AIに編集してもらう</strong>：「もっと短く」「もう少し堅めに」など、編集指示を入れて再生成します。</span></li>
-          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">replay</span><span><strong class="font-semibold text-gray-900">再生成</strong>：別のパターンが見たいときに、同じ条件でもう一度生成します。</span></li>
-          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">content_copy</span><span><strong class="font-semibold text-gray-900">コピー</strong>：そのままSNSやメールに貼り付けて使えます。</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">layers</span><span><strong class="font-semibold text-gray-900">最初に選ばれる型</strong>：種類を選ぶと、その種類に既定の型（名前の後ろに「（既定）」と付きます）があれば、最初から選ばれます。</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">swap_horiz</span><span><strong class="font-semibold text-gray-900">型を選ぶと入れ替わるもの</strong>：追加の指示と参考テキスト（型に入っている時だけ）が入れ替わり、「自社情報を使う」も型に合わせて変わります。</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">bookmark_add</span><span><strong class="font-semibold text-gray-900">型として保存</strong>：条件の下の「この条件を型として保存」を押すと窓が開きます。型の名前（50文字まで）を入れて「保存する」を押します。「この種類の既定にする」にチェックを入れると、新しく作る時に最初から選ばれます。</span></li>
+        </ul>
+        <p class="text-base text-gray-600 leading-[1.8] mb-4">保存した型の一覧の画面へは、画面の右上の「型を管理」から移ります。</p>
+
+        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">作った文章を直す</h2>
+        <p class="text-base text-gray-600 leading-[1.8] mb-4">作り終えると、条件は1行にたたまれ、文章が出ます。文章の上には「版 1 / 1」のような表示、文字数、保存の状態、「コピー」ボタンが並びます。</p>
+
+        <figure class="my-6">
+          <img src="/docs/img/content-2.webp" alt="作った文章の画面。上に版と文字数とコピー、中央に本文、下に AI に直してほしい所を書く欄が並ぶ" width="1440" loading="lazy" class="w-full h-auto rounded-xl border border-gray-200" />
+          <figcaption class="mt-2 text-sm text-gray-500">作った後の画面。本文は、そのまま書き換えられます。</figcaption>
+        </figure>
+
+        <ul class="space-y-3 text-base text-gray-600 mb-4">
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">edit</span><span><strong class="font-semibold text-gray-900">自分で書き換える</strong>：本文を直接直します。直した内容は自動で保存され、上に「保存中」、続けて「○:○○ に保存」と出ます。保存できなかった時は「保存できませんでした」と「もう一度」が出ます。</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">auto_fix_high</span><span><strong class="font-semibold text-gray-900">AIに直してもらう</strong>：下の欄に直してほしい所を書き、右の矢印ボタンか Enter キーで送ります（Shift キーを押しながら Enter キーで改行）。「もっと短く」「やわらかい言葉に」「見出しを付けて」のボタンは、押すとそのまま直しが始まります。</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">replay</span><span><strong class="font-semibold text-gray-900">同じ条件で作り直す</strong>：別の案を見たい時に押します。同じ条件でもう一度作ります。</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">history</span><span><strong class="font-semibold text-gray-900">版を行き来する</strong>：直しや作り直しのたびに新しい版ができ、前の版も残ります。「版 1 / 2」の左右の矢印で行き来できます。直してもらった版には、「直しの指示：…」と指示の内容が出ます。</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">tune</span><span><strong class="font-semibold text-gray-900">条件を変える</strong>：条件の1行の右にある「条件を変える」を押すと、条件が開きます。変えたら「この条件で作り直す」を押すと、新しい版ができます。作った文章では、種類と載せる所は変えられません。</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">stop_circle</span><span><strong class="font-semibold text-gray-900">止める</strong>：文章を作っている途中は「止める」で止められます。作っている間は、ほかの文章を開いたり削除したりできません。</span></li>
         </ul>
 
-        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">生成履歴の活用</h2>
-        <p class="text-base text-gray-600 leading-[1.8] mb-4">過去に生成した文章は自動で履歴に保存されます。サイドバーまたは画面上部から「履歴」を開くと、いつでも見返して再利用できます。</p>
+        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">作った文章の一覧</h2>
+        <p class="text-base text-gray-600 leading-[1.8] mb-4">左の列の「作った文章」に、作った文章が1つ1行で並びます。各行に、種類（ブログ・SNSの名前・LINE）、テーマ、時刻か日付が出ます。版が2つ以上ある文章には「版 2」のように出ます。以前の「生成履歴」の画面は、この一覧に変わりました。</p>
         <ul class="space-y-3 text-base text-gray-600 mb-4">
-          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">history</span><span><strong class="font-semibold text-gray-900">過去文章の再利用</strong>：似たテーマの投稿を作るときに、過去の文章をベースにすると安定します。</span></li>
-          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">filter_list</span><span><strong class="font-semibold text-gray-900">カテゴリフィルタ</strong>：ブログ／SNS／LINEで絞り込めるので、目的の文章を素早く見つけられます。</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">add</span><span><strong class="font-semibold text-gray-900">新しく作る</strong>：一覧の上のボタンです。新しい文章を作る画面に切り替わります。</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">search</span><span><strong class="font-semibold text-gray-900">作った文章を探す</strong>：一覧の上の欄に言葉を入れると、絞り込めます。</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">delete</span><span><strong class="font-semibold text-gray-900">削除</strong>：行の右の「…」から「削除」を選び、確認の窓で「削除する」を押します。版が複数あるときは、すべての版が消え、元に戻せません。</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">list</span><span><strong class="font-semibold text-gray-900">一覧が見えない時</strong>：スマホや左の列をたたんだ時は、画面の上の「作った文章」ボタンで一覧を開きます。</span></li>
         </ul>
 
-        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">用途別の活用例</h2>
+        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">初めて開いた時の案内</h2>
         <ul class="space-y-3 text-base text-gray-600 mb-4">
-          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">store</span><span><strong class="font-semibold text-gray-900">店舗SNS運用</strong>：同じテーマで Instagram／X／Facebook 向けに作り分ける</span></li>
-          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">draft</span><span><strong class="font-semibold text-gray-900">ブログ下書き</strong>：参考記事を貼り、構成と本文の下書きをAIに作らせる</span></li>
-          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">campaign</span><span><strong class="font-semibold text-gray-900">キャンペーン告知</strong>：LINEで短文＋SNSでビジュアル付き、と分けて作成する</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">lightbulb</span><span><strong class="font-semibold text-gray-900">案内の1枚</strong>：「コンテンツ生成でできること」が出ます。「順に見る」を押すと、テーマ、種類、「作ってもらう」の3か所を吹き出しで順に指します。作った文章を開いている時は、条件、「この条件で作り直す」、AIに直してほしい所の欄を指します。「あとで」か×で閉じます。もう一度見る時は、画面の上の「使い方」を押します。</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">auto_awesome</span><span><strong class="font-semibold text-gray-900">見本で試す</strong>：まだ何も作っていない画面で、テーマが空の時に出るボタンです。架空のお店のLINEの文を1回作ります。自社情報は使いません。トークン（AIを使える量）を少し使います。</span></li>
         </ul>
 
         <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">よくある質問</h2>
         <ul class="space-y-4 text-base text-gray-600 mb-4">
           <li>
             <p class="font-semibold text-gray-900 mb-1">Q. 出力された文章はそのまま使ってよいですか？</p>
-            <p>A. 重要な告知や金額、固有名詞は必ずご自身で確認してから公開してください。AIは事実を間違えることがあります。</p>
+            <p>A. 重要な告知や金額、固有名詞は、必ずご自身で確認してから公開してください。AIは事実を間違えることがあります。</p>
           </li>
           <li>
             <p class="font-semibold text-gray-900 mb-1">Q. ハッシュタグの数や文字数を指定できますか？</p>
-            <p>A. 詳細設定の「追加指示」に「ハッシュタグは5個まで」「200文字以内で」と書けば反映されます。</p>
+            <p>A. 「参考テキスト・追加の指示（任意）」の「追加の指示」に、「ハッシュタグは5個まで」「200文字以内で」と書いてから作ります。</p>
           </li>
           <li>
             <p class="font-semibold text-gray-900 mb-1">Q. 思った通りの文章が出ない場合は？</p>
-            <p>A. テーマをより具体的に書き直すか、「追加指示」で守ってほしい条件を明示してください。それでも合わない場合は、AIに編集してもらう機能で調整できます。</p>
+            <p>A. テーマをより具体的に書き直すか、「追加の指示」で守ってほしい条件を書いて「この条件で作り直す」を押します。出た文章を少し変えたいだけなら、下の欄でAIに直してほしい所を伝えます。</p>
+          </li>
+          <li>
+            <p class="font-semibold text-gray-900 mb-1">Q. 前に作った文章はどこで見られますか？</p>
+            <p>A. 左の列の「作った文章」です。テーマを押すと、その文章を作った時の条件と一緒に開きます。</p>
           </li>
         </ul>
 
         <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">次に読む</h2>
         <ul class="space-y-3 text-base text-gray-600 mb-4">
-          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">arrow_forward</span><span><a href="/docs/ai-knowledge.html" class="text-emerald-600 hover:text-emerald-700 underline">AI学習データの使い方 — 自社情報をAIに教える</a></span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">arrow_forward</span><span><a href="/docs/ai-knowledge.html" class="text-emerald-600 hover:text-emerald-700 underline">自社情報・AI学習の使い方 — 会社の情報をAIに読ませる</a></span></li>
           <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">arrow_forward</span><span><a href="/docs/hub.html" class="text-emerald-600 hover:text-emerald-700 underline">ハブの使い方 — 資料をまとめてAIに質問する</a></span></li>
         </ul>
 

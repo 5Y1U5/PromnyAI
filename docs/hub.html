@@ -66,69 +66,117 @@
       <div class="fade-in mb-10">
         <span class="section-label">Manual / Hub</span>
         <h1 class="mt-4 text-3xl sm:text-4xl font-extrabold text-gray-900">ハブの使い方</h1>
-        <p class="mt-4 text-sm text-gray-500 leading-relaxed">資料をまとめて、AIに質問できる「ワークスペース」を作る</p>
+        <p class="mt-4 text-sm text-gray-500 leading-relaxed">仕事ごとに資料と会話をまとめ、チームで同じAIを使う</p>
       </div>
       <div class="fade-in">
 
-        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">ハブとは？</h2>
-        <p class="text-base text-gray-600 leading-[1.8] mb-4">ハブは、テーマごとに資料をまとめて、その内容をもとにAIへ質問できる「ワークスペース」のような機能です。SNS運用、ブログ作成、社内ナレッジなど、目的別にハブを作り分けることで、AIに毎回前提を説明する手間がなくなります。</p>
-        <p class="text-base text-gray-600 leading-[1.8] mb-4">登録した資料に加えて、別途登録しておいた「AI学習データ」も合わせて参照できるため、自社の文脈を踏まえた回答が得られます。</p>
+        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">ハブでできること</h2>
+        <p class="text-base text-gray-600 leading-[1.8] mb-4">ハブは、仕事ごとに「資料」と「会話」をまとめておく場所です。AIは、ハブに登録した資料と「AI への指示」を読んで答えます。質問のたびに前提を説明し直す必要がありません。</p>
+        <p class="text-base text-gray-600 leading-[1.8] mb-4">同じ組織（同じ会社のアカウント）の人をメンバーに加えると、チームで同じAIを使えます。質問欄の下の「自社情報・AI学習を使う」をオンにすると、<a href="/docs/ai-knowledge.html" class="text-emerald-600 hover:text-emerald-700 underline">自社情報・AI学習</a>に登録した会社の情報も読んで答えます。</p>
 
-        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">基本フロー</h2>
-        <p class="text-base text-gray-600 leading-[1.8] mb-4">初めて使う方は、まず次の7ステップで一通り触ってみてください。</p>
+        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">基本の流れ</h2>
         <ol class="space-y-3 text-base text-gray-600 mb-6 list-decimal pl-5 marker:text-emerald-500 marker:font-bold">
-          <li>サイドバーから「ハブ」を開く</li>
-          <li>右上の「新規作成」を押す</li>
-          <li>ハブ名（最大50文字）、目的・説明（最大500文字）、カラーテーマを入力する</li>
-          <li>詳細画面が開いたら「ファイルを追加」を押し、テキスト資料またはファイルを登録する</li>
-          <li>質問欄に聞きたいことを入力する</li>
-          <li>AIの回答を確認する</li>
-          <li>必要に応じて回答をコピーする</li>
+          <li>左の列の「ハブ」を開く（スマホでは、画面上の「メニューを開く」ボタンから開きます）</li>
+          <li>「新しいハブ」を押す</li>
+          <li>ハブ名を入れて「作成する」を押す。作ったハブの画面が開く</li>
+          <li>右の欄の「資料」で「資料を追加」を押し、資料を入れる</li>
+          <li>必要なら「AI への指示」の「指示を編集」を押し、答え方の決まりを書いて「指示を保存」を押す</li>
+          <li>下の質問欄に聞きたいことを書き、送信ボタンか Enter キーで送る</li>
+          <li>回答の下の「コピー」で、文章をコピーする</li>
         </ol>
 
-        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">ハブを作るときのポイント</h2>
+        <figure class="my-6">
+          <img src="/docs/img/hub-1.webp" alt="ハブの画面。左に会話の一覧、中央に質問欄、右に「AI への指示」「資料」「メンバー」が並ぶ" width="1440" loading="lazy" class="w-full h-auto rounded-xl border border-gray-200" />
+          <figcaption class="mt-2 text-sm text-gray-500">ハブの画面。右の欄で指示・資料・メンバーを整え、中央で質問します。</figcaption>
+        </figure>
+
+        <p class="text-base text-gray-600 leading-[1.8] mb-4">画面の幅が狭い時（スマホなど）は、右の欄は隠れます。上の「AI への指示・資料・メンバー」ボタンを押すと、右から開きます。左の列が見えない時は、上の「会話一覧」ボタンで会話の一覧を開きます。</p>
+
+        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">ハブを作る</h2>
+        <p class="text-base text-gray-600 leading-[1.8] mb-4">「新しいハブ」を押すと、「新しいハブを作成」の窓が開きます。入れる項目は3つです。</p>
         <ul class="space-y-3 text-base text-gray-600 mb-4">
-          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">tips_and_updates</span><span><strong class="font-semibold text-gray-900">テーマを1つに絞る</strong>：「SNS投稿用」「ブログ用」など、目的を1つに絞ると会話が混乱しません。</span></li>
-          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">tips_and_updates</span><span><strong class="font-semibold text-gray-900">カラーで識別</strong>：複数のハブを使い分ける場合、カラーテーマを変えると一覧で見分けやすくなります。</span></li>
-          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">tips_and_updates</span><span><strong class="font-semibold text-gray-900">説明欄に「目的」を書く</strong>：あとから自分が見返したり、メンバーが使う場合に役立ちます。</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">edit</span><span><strong class="font-semibold text-gray-900">ハブ名</strong>：必須です。50文字までです。例：SNS投稿作成、ブログ記事、お客様対応</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">palette</span><span><strong class="font-semibold text-gray-900">カラーテーマ</strong>：12色から選びます。ハブ一覧のアイコンの色になります。</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">notes</span><span><strong class="font-semibold text-gray-900">目的・説明</strong>：500文字までです。入れた内容は、ハブの画面の「AI への指示」になります。</span></li>
+        </ul>
+        <p class="text-base text-gray-600 leading-[1.8] mb-4">ハブがまだ1つもない時は、一覧に「テンプレートから作成」が出ます。「SNS投稿作成」「ブログ記事作成」「お客様対応」「アイデア・企画」の4つで、選ぶと名前・説明・色が入った状態で窓が開きます。</p>
+
+        <figure class="my-6">
+          <img src="/docs/img/hub-2.webp" alt="「新しいハブを作成」の窓。ハブ名、カラーテーマ、目的・説明を入れる" width="1440" loading="lazy" class="w-full h-auto rounded-xl border border-gray-200" />
+          <figcaption class="mt-2 text-sm text-gray-500">「新しいハブを作成」の窓。</figcaption>
+        </figure>
+
+        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">AI への指示を書く</h2>
+        <p class="text-base text-gray-600 leading-[1.8] mb-4">右の欄の「AI への指示」に、今の指示が出ています。変える時は「指示を編集」を押し、書き直して「指示を保存」を押します。500文字までです。やめる時は「キャンセル」を押します。指示がまだない時は「指示はまだありません。」と出ます。</p>
+        <p class="text-base text-gray-600 leading-[1.8] mb-4">書く内容の例です。</p>
+        <ul class="space-y-3 text-base text-gray-600 mb-4">
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">check</span><span>このハブの目的（例：Instagramの投稿文を作る）</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">check</span><span>誰に向けた文章か</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">check</span><span>守ってほしい書き方（文体、文字数、使わない言葉など）</span></li>
+        </ul>
+        <p class="text-base text-gray-600 leading-[1.8] mb-4">ほかの人が先に指示を変えていた時は、「別の画面で変更されました。現在の指示を確認してください。」と今の指示が出ます。見比べたうえで自分の指示を残すなら、「自分の指示で保存」を押します。</p>
+
+        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">資料を足す</h2>
+        <p class="text-base text-gray-600 leading-[1.8] mb-4">右の欄の「資料」で「資料を追加」を押すと、「資料を追加」の窓が開きます。上の2つのボタンで、入れ方を選びます。どちらも、タイトルは必須です。</p>
+        <ul class="space-y-3 text-base text-gray-600 mb-4">
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">description</span><span><strong class="font-semibold text-gray-900">テキスト</strong>：「内容」の欄に文章を貼り付けます。過去のメール文面、議事録、Webからコピーした文章などです。</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">upload_file</span><span><strong class="font-semibold text-gray-900">ファイル</strong>：PDF・テキスト・HTML（ホームページの形式）のファイルを選びます。32MBまでです。Wordのファイルは中身を読み取れないので、PDFにして入れます。</span></li>
+        </ul>
+        <p class="text-base text-gray-600 leading-[1.8] mb-4">「追加」を押すと、AIが資料を読み込みます。資料の横の表示で状態が分かります。</p>
+        <ul class="space-y-3 text-base text-gray-600 mb-4">
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">hourglass_top</span><span><strong class="font-semibold text-gray-900">処理中</strong>：読み込んでいる途中です。</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">check_circle</span><span><strong class="font-semibold text-gray-900">緑のチェック印</strong>：読み込みが終わっています。</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">error_outline</span><span><strong class="font-semibold text-gray-900">エラー</strong>：読み込めていません。横に理由が出ることがあります。</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">report_problem</span><span><strong class="font-semibold text-gray-900">本文なし</strong>：ファイルの中身を読み取れていません。紙を読み込んだだけのPDFなど、文字を読み取れないファイルです。文章を書き写して「テキスト」から入れ直してください。</span></li>
+        </ul>
+        <p class="text-base text-gray-600 leading-[1.8] mb-4">資料の名前を押すと、登録した本文を確認できます。右端のごみ箱ボタンで、資料を削除できます（確認の窓が出ます）。</p>
+
+        <figure class="my-6">
+          <img src="/docs/img/hub-3.webp" alt="「資料を追加」の窓。テキストかファイルを選び、タイトルと内容を入れる" width="1440" loading="lazy" class="w-full h-auto rounded-xl border border-gray-200" />
+          <figcaption class="mt-2 text-sm text-gray-500">「資料を追加」の窓。テキストを選んだところ。</figcaption>
+        </figure>
+
+        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">質問する</h2>
+        <p class="text-base text-gray-600 leading-[1.8] mb-4">画面の下の質問欄（「このハブで AI に質問する…」）に書き、右の送信ボタンか Enter キーで送ります。Shift キーを押しながら Enter キーを押すと、改行できます。</p>
+        <ul class="space-y-3 text-base text-gray-600 mb-4">
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">touch_app</span><span><strong class="font-semibold text-gray-900">質問の例</strong>：新しい会話の画面（「このハブについて質問する」）に、「ブログ記事を書いて」「SNS投稿を作成」「アイデアを出して」「文章を要約して」のボタンが出ます。押すと質問欄に入ります。送るには、送信ボタンを押します。</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">toggle_on</span><span><strong class="font-semibold text-gray-900">自社情報・AI学習を使う</strong>：質問欄の下のスイッチです。新しい会話では、最初からオンです。オンの間は、<a href="/docs/ai-knowledge.html" class="text-emerald-600 hover:text-emerald-700 underline">自社情報・AI学習</a>に登録した会社の情報も読んで答えます。</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">content_copy</span><span><strong class="font-semibold text-gray-900">コピー</strong>：回答の下のボタンで、回答の文章をコピーします。</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">replay</span><span><strong class="font-semibold text-gray-900">送れなかった時</strong>：「もう一度送る」で同じ質問を送り直します。やめる時は「再送をやめる」を押します。</span></li>
+        </ul>
+        <p class="text-base text-gray-600 leading-[1.8] mb-4">よい答えを得るには、質問に目的（要約して、3案出して）、読む人（30代女性向け）、形（箇条書きで、200文字以内で）を入れます。</p>
+
+        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">会話を管理する</h2>
+        <p class="text-base text-gray-600 leading-[1.8] mb-4">左の列の「ハブの会話」に、このハブの会話が並びます。話題を変える時は「新しい会話」を押します。会話の右の「…」から、次の操作ができます。操作できるのは、その会話を始めた人です。</p>
+        <ul class="space-y-3 text-base text-gray-600 mb-4">
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">drive_file_rename_outline</span><span><strong class="font-semibold text-gray-900">名前を変更</strong>：「会話の名前を変更」の窓で、会話の名前を変えます。100文字までです。</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">share</span><span><strong class="font-semibold text-gray-900">スレッドを共有（会話の共有）</strong>：ハブのメンバーの中から、その会話を見られる人を選び、「保存」を押します。共有した会話には「共有」の表示が付きます。</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">delete</span><span><strong class="font-semibold text-gray-900">削除</strong>：確認の窓で「削除する」を押すと、会話が消えます。</span></li>
         </ul>
 
-        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">資料の追加方法</h2>
-        <p class="text-base text-gray-600 leading-[1.8] mb-4">ハブの詳細画面から「ファイルを追加」を押すと、テキストまたはファイルを登録できます。テキストは画面に直接貼り付け、ファイルはPDFやWordなどをアップロードします。</p>
+        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">メンバーと一緒に使う</h2>
+        <p class="text-base text-gray-600 leading-[1.8] mb-4">右の欄の「メンバー」で「追加」を押すと、「メンバーを追加」の窓が開きます。組織の利用者が並ぶので、チェックを入れて「追加」を押します。選んだ人数が「追加（2人）」のように出ます。</p>
         <ul class="space-y-3 text-base text-gray-600 mb-4">
-          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">description</span><span><strong class="font-semibold text-gray-900">テキスト</strong>：過去のメール文面、議事録、Webからコピーした記事など</span></li>
-          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">picture_as_pdf</span><span><strong class="font-semibold text-gray-900">ファイル</strong>：PDF・Word・Markdown・HTMLなどの社内資料</span></li>
-        </ul>
-        <p class="text-base text-gray-600 leading-[1.8] mb-4">登録した資料は、その後の質問にAIが自動で参照します。何度も同じ内容を貼り付け直す必要はありません。</p>
-
-        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">AIへの質問のコツ</h2>
-        <p class="text-base text-gray-600 leading-[1.8] mb-4">ハブに資料を入れたあとは、画面下の質問欄に自由に書き込むだけで回答が返ってきます。よりよい回答を得るには、次の3点を意識してください。</p>
-        <ul class="space-y-3 text-base text-gray-600 mb-4">
-          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">check</span><span><strong class="font-semibold text-gray-900">目的を伝える</strong>：「要約して」「3案出して」「初心者向けに書き直して」など、AIに何を期待しているかを明確に伝えます。</span></li>
-          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">check</span><span><strong class="font-semibold text-gray-900">対象読者を伝える</strong>：「30代女性向け」「経営者向け」など、誰に向けた内容かを書きます。</span></li>
-          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">check</span><span><strong class="font-semibold text-gray-900">フォーマットを指定する</strong>：「箇条書きで」「200文字以内で」など、出力の形式を指定すると整った回答が返ってきます。</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">group</span><span>メンバーの名前の横に、ハブを作った人は「作成者」、自分は「あなた」と出ます。</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">person_remove</span><span>メンバーを外せるのは、ハブを作った人です。自分が抜ける時は、自分の行の×を押し、確認の窓で「退出する」を押します。</span></li>
         </ul>
 
-        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">「ビジネス情報を活用」スイッチ</h2>
-        <p class="text-base text-gray-600 leading-[1.8] mb-4">詳細画面の右側にある「ビジネス情報を活用」スイッチをONにすると、別途登録してある<a href="/docs/ai-knowledge.html" class="text-emerald-600 hover:text-emerald-700 underline">AI学習データ</a>もあわせて参照されます。サービス情報、過去のブログ、コンセプトなどを学習データに登録しておくと、ハブ内の質問でも一貫した自社らしい回答が返ってきます。</p>
-
-        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">ハブの使い分け例</h2>
+        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">ハブ一覧の見方と、編集・削除</h2>
+        <p class="text-base text-gray-600 leading-[1.8] mb-4">ハブ一覧では、ハブの名前の下に「資料」の件数、「メンバー」の人数、「最後に使った日」が出ます。一度も使っていないハブは「記録なし」と出ます。</p>
         <ul class="space-y-3 text-base text-gray-600 mb-4">
-          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">workspaces</span><span><strong class="font-semibold text-gray-900">SNS投稿ハブ</strong>：SNS運用方針、過去の人気投稿、商品情報を入れて、新規投稿案を相談します。</span></li>
-          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">workspaces</span><span><strong class="font-semibold text-gray-900">ブログ記事ハブ</strong>：参考記事や調査資料を入れて、見出し案や記事要約を作ります。</span></li>
-          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">workspaces</span><span><strong class="font-semibold text-gray-900">社内ナレッジハブ</strong>：FAQや営業資料を入れて、新人の質問への回答案を出させます。</span></li>
-          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">workspaces</span><span><strong class="font-semibold text-gray-900">提案書ハブ</strong>：過去の提案書を入れて、似たケースの提案ドラフトを作ります。</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">edit</span><span><strong class="font-semibold text-gray-900">編集</strong>：一覧の行の右の「…」から「編集」を選ぶと、「ハブを編集」の窓で名前・色・目的・説明を変えて「保存する」を押せます。ハブのメンバーに出ます。</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">delete</span><span><strong class="font-semibold text-gray-900">削除</strong>：「…」から「削除」を選びます。ハブと、登録した資料や会話がすべて消え、取り消せません。ハブを作った人に出ます。ハブの画面の上の「…」からも「ハブを削除」を選べます。</span></li>
         </ul>
 
-        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">ハブの編集と削除</h2>
+        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">初めて開いた時の案内</h2>
         <ul class="space-y-3 text-base text-gray-600 mb-4">
-          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">edit</span><span><strong class="font-semibold text-gray-900">編集</strong>：一覧のカードから編集アイコンを押すと、ハブ名・説明・カラーを変更できます。</span></li>
-          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">delete</span><span><strong class="font-semibold text-gray-900">削除</strong>：削除すると、そのハブに登録した資料と会話履歴もすべて削除され、元には戻せません。</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">lightbulb</span><span><strong class="font-semibold text-gray-900">ハブ一覧</strong>：「ハブでできること」の案内が出ます。「あとで」か右上の×で閉じます。もう一度見る時は、一覧の上の「使い方」を押します。</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">help_outline</span><span><strong class="font-semibold text-gray-900">ハブの画面</strong>：初めて開くと、質問欄、右の欄（またはその開閉ボタン）、「自社情報・AI学習を使う」スイッチを、吹き出しで順に指します。「次へ」で進み、「終わる」で閉じます。もう一度見る時は、上の「使い方を見る」ボタン（「?」の印）を押します。</span></li>
         </ul>
 
         <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">次に読む</h2>
         <ul class="space-y-3 text-base text-gray-600 mb-4">
-          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">arrow_forward</span><span><a href="/docs/ai-knowledge.html" class="text-emerald-600 hover:text-emerald-700 underline">AI学習データの使い方 — 自社情報をAIに教える</a></span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">arrow_forward</span><span><a href="/docs/ai-knowledge.html" class="text-emerald-600 hover:text-emerald-700 underline">自社情報・AI学習の使い方 — 会社の情報をAIに読ませる</a></span></li>
           <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">arrow_forward</span><span><a href="/docs/content-generator.html" class="text-emerald-600 hover:text-emerald-700 underline">コンテンツ生成の使い方 — テーマを入れるだけで文章を作る</a></span></li>
         </ul>
 
