@@ -3,7 +3,7 @@
 最終更新: 2026-05-21
 ステータス: Phase 1・2 完了 / Phase 3 完了（Day 1〜8 完了）
 
-このファイルは、新3機能（ハブ／コンテンツ生成／AI学習データ管理）リリースに合わせたマニュアル・ブログ記事の制作計画と進捗を記録したもの。新しいセッションで再開する際の参照ドキュメントとして使う。
+このファイルは、新3機能（ハブ／コンテンツ生成／自社情報・AI学習）リリースに合わせたマニュアル・ブログ記事の制作計画と進捗を記録したもの。新しいセッションで再開する際の参照ドキュメントとして使う。
 
 ## 戦略の前提
 
@@ -22,14 +22,14 @@
 | ID | タイトル | パス | 文字数 |
 |---|---|---|---|
 | A-1 | ハブの使い方 | `/docs/hub.html` | 約 3,600 |
-| A-2 | AI学習データの使い方 | `/docs/ai-knowledge.html` | 約 4,200 |
+| A-2 | 自社情報・AI学習の使い方 | `/docs/ai-knowledge.html` | 約 4,200 |
 | A-3 | コンテンツ生成の使い方 | `/docs/content-generator.html` | 約 4,200 |
 | E-1 | 3機能をつなぐPromnyAI運用法 | `/docs/workflow.html` | 約 3,500 |
 | B-2 | 学習データの上手な分け方 | `/docs/ai-knowledge-categories.html` | 約 3,800 |
 | C-2 | ブログ記事の下書きを作る | `/docs/blog-content-generation.html` | 約 2,400 |
 | C-1 | SNS投稿の作り方 — Instagram／X／Facebookの違いと設定 | `/docs/sns-content-generation.html` | 約 3,300 |
 | C-3 | LINE配信文の作り方 — 告知・リマインド・季節挨拶 | `/docs/line-content-generation.html` | 約 3,400 |
-| D-1 | PDF・Word を AI 学習データに登録する前に | `/docs/file-upload-tips.html` | 約 2,400 |
+| D-1 | PDF・Word を自社情報・AI学習に登録する前に | `/docs/file-upload-tips.html` | 約 2,400 |
 | D-2 | ハブを社内ナレッジ化する | `/docs/hub-internal-knowledge.html` | 約 3,700 |
 | B-1 | ハブをチームで使う | `/docs/hub-team.html` | 約 3,500 |
 | B-3 | 生成履歴の活用 | `/docs/generation-history.html` | 約 3,000 |
