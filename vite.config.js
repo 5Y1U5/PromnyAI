@@ -87,6 +87,7 @@ export default defineConfig({
         'blog-workspace-skills-team-instructions': resolve(__dirname, 'blog/workspace-skills-team-instructions.html'),
         'blog-ceo-impersonation-email-ai-reply': resolve(__dirname, 'blog/ceo-impersonation-email-ai-reply.html'),
         'blog-chatgpt-personal-info-entered': resolve(__dirname, 'blog/chatgpt-personal-info-entered.html'),
+        'blog-chatgpt-dots-before-connecting': resolve(__dirname, 'blog/chatgpt-dots-before-connecting.html'),
       },
     },
   },

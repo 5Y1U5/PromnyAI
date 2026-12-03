@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" href="/favicon.ico" />
+  <link rel="canonical" href="https://promnyai.com/blog/chatgpt-dots-before-connecting.html" />
+  <meta property="og:title" content="ChatGPTのdotsとは — 会社のメールやドライブをつなぐ前に決める3つ — PromnyAI" />
+  <meta property="og:description" content="ChatGPTのdotsは、つないだメールやドライブを、頼まれていない時間にも読んで覚えることがあります。接続を外しても覚えたことは消えず、1件ずつ消すこともできません。個人のPlusと会社のBusinessの違い、つなぐ前に決める3つ、やめるときに残るものを、OpenAIの日本語ヘルプ（2026年12月4日確認）からまとめます。" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://promnyai.com/blog/chatgpt-dots-before-connecting.html" />
+  <meta property="og:image" content="https://promnyai.com/og-image.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:site" content="@promnyai" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ChatGPTのdotsとは — 会社のメールやドライブをつなぐ前に決める3つ — PromnyAI</title>
+  <meta name="description" content="ChatGPTのdotsは、つないだメールやドライブを、頼まれていない時間にも読んで覚えることがあります。接続を外しても覚えたことは消えず、1件ずつ消すこともできません。個人のPlusと会社のBusinessの違い、つなぐ前に決める3つ、やめるときに残るものを、OpenAIの日本語ヘルプ（2026年12月4日確認）からまとめます。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet" />
+  <style>body{opacity:0}body.loaded{opacity:1;transition:opacity .15s ease-in}</style>
+</head>
+<body class="bg-white text-gray-700 antialiased">
+  <header class="fixed top-0 inset-x-0 z-50 bg-white/80 border-b border-gray-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a href="/" class="flex items-center gap-1.5 sm:gap-2">
+          <img src="/promnyai-logo.png" alt="PromnyAI" class="h-8 sm:h-9" />
+          <span class="text-[10px] sm:text-xs text-gray-400 tracking-wide">プロムニーエーアイ</span>
+        </a>
+        <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-gray-600">
+          <a href="/#features" class="hover:text-emerald-600 transition-colors">機能紹介</a>
+          <a href="/#services" class="hover:text-emerald-600 transition-colors">サービス</a>
+          <a href="/#pricing" class="hover:text-emerald-600 transition-colors">料金プラン</a>
+          <a href="/blog/" class="hover:text-emerald-600 transition-colors">ブログ</a>
+          <a href="/contact.html" class="hover:text-emerald-600 transition-colors">お問い合わせ</a>
+        </nav>
+        <div class="hidden lg:flex items-center gap-3">
+          <a href="https://x.com/promnyai" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-gray-600 transition-colors" aria-label="X (Twitter)">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="https://promnyai.jp/" target="_blank" rel="noopener noreferrer" class="text-sm font-medium text-gray-600 hover:text-emerald-600 transition-colors">ログイン</a>
+          <a href="https://promnyai.jp/apply" class="inline-flex items-center px-5 py-2.5 bg-emerald-600 text-white text-sm font-semibold rounded-full hover:bg-emerald-700 transition-colors shadow-sm">お申し込みはこちら</a>
+        </div>
+        <button id="menu-toggle" class="lg:hidden p-2 text-gray-600" aria-label="メニュー">
+          <span class="material-icons-outlined text-[28px]">menu</span>
+        </button>
+      </div>
+      <div id="mobile-menu" class="mobile-menu lg:hidden bg-white border-b border-gray-100">
+        <nav class="flex flex-col gap-4 py-6 text-sm font-medium text-gray-600">
+          <a href="/#features">機能紹介</a>
+          <a href="/#services">サービス</a>
+          <a href="/#pricing">料金プラン</a>
+          <a href="/blog/">ブログ</a>
+          <a href="/contact.html">お問い合わせ</a>
+          <hr class="border-gray-100" />
+          <a href="https://promnyai.jp/" target="_blank" rel="noopener noreferrer" class="text-center">ログイン</a>
+          <a href="https://promnyai.jp/apply" class="inline-flex items-center justify-center px-5 py-2.5 bg-emerald-600 text-white rounded-full font-semibold">お申し込みはこちら</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="pt-28 pb-20 sm:pt-36 sm:pb-28">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6">
+      <div class="fade-in visible mb-10">
+        <span class="section-label">Blog / AI活用の注意点</span>
+        <h1 class="mt-4 text-3xl sm:text-4xl font-extrabold text-gray-900 leading-tight">ChatGPTのdotsとは — 会社のメールやドライブをつなぐ前に決める3つ</h1>
+        <p class="mt-6 text-xs text-gray-400">2026-12-04</p>
+      </div>
+      <article class="fade-in visible text-base text-gray-600 leading-[1.8]">
+        <p class="mb-6">「Plus で dots が使えるようになったので、仕事のメールと予定表をつないでいいですか」。社員にそう聞かれて、すぐに答えられない。</p>
+        <p class="mb-6">dots は、つないだアプリを読みながら作業を進める ChatGPT の助手です。読んで覚えたことは、接続を外しても消えません。だから、つなぐ前にアカウント・つなぐ範囲・送る前の確認の3つを会社で決めます。決まるまでは、仕事のメールはつなぎません。</p>
+        <p class="mb-6">OpenAI は12月2日、Plus（ChatGPT の個人向けの有料プラン）でも dots を使えるようにすると発表しました。それまでは、Pro・Business（Premium のシート）・Enterprise で順次提供されていました。使う人ごとに作る1つひとつの助手を、OpenAI は dot と呼んでいます。書いているのは、2026年12月4日時点の OpenAI の発表と日本語版のヘルプで確かめた範囲です。私たちはまだ dots を使っていないので、始め方の手順は OpenAI のスタートガイドに譲ります。</p>
+        <div class="bg-emerald-50 rounded-2xl p-5 my-6">
+<p class="font-bold text-emerald-900 mb-2">この記事の結論</p>
+<ul class="text-gray-700 leading-[1.9] space-y-1">
+<li>1. dots は、つないだアプリを頼まれていない時間にも読み、覚えることがある。接続を外しても、覚えたことは消えない</li>
+<li>2. つなぐ前に、アカウント・つなぐ範囲・送る前の確認の3つを決める。決まるまでは、仕事のメールをつながない</li>
+<li>3. やめるときは接続を外すだけで終わらせず、dot ごと削除する。削除は取り消せない</li>
+</ul>
+</div>
+
+        <h2 class="text-lg font-bold text-gray-900 mt-12 mb-4">dots は、ふつうの ChatGPT と何が違うのか</h2>
+        <p class="mb-6">目標を伝えておくと、dots はこちらが話しかけていない間も作業を進めます。OpenAI のヘルプは、ふつうの会話との違いを「継続的な役割を担い、会話と会話の間も作業を進められます」と説明しています。dot はそれぞれ専用のクラウドコンピューターを持ち、つないだアプリをまたいで動きます。</p>
+        <p class="mb-6">会社で気をつけたいのは、頼んでいない時間の動きです。ヘルプによると、アプリをつなぐと、dots は質問されていなくても自発的に情報を確認することがあります。その情報をもとに、dot 独自のメモリ（あとの作業のために覚えておく内容）を作ることもあります。OpenAI はこの動きを「先回りリサーチ」と呼んでいます。仕事のメールをつなぐと、取引先とのやり取りも dots が読んで覚える範囲に入ります。</p>
+        <p class="mb-6">先回りリサーチの間、dots が使えるのは読み取り専用の道具だけです。その間は、人にメッセージを送ったり、アプリの中身を変えたり、ブラウザーやコンピューターを操作したりできません。調べたことは、その dot だけの非公開のメモにまとめます。ただし、これは先回りで読む間の話です。こちらが頼んだ作業や前もって許した作業では、メールの送信やファイルの変更まで進めることがあります。</p>
+
+        <h2 class="text-lg font-bold text-gray-900 mt-12 mb-4">個人の Plus と会社の Business では、何が変わるのか</h2>
+        <p class="mb-6">仕事のメールを、個人の Plus と会社の Business のどちらでつなぐかで、扱いが変わります。いちばん差が出るのは、会話や作業を OpenAI の AI の改良（学習）に使うかどうかの初期設定です。ヘルプで、プランごとの扱いをまとめると次のとおりです。</p>
+        <div class="overflow-x-auto my-6">
+<table class="w-full text-sm text-left border border-gray-200">
+<thead class="bg-gray-50 text-gray-900"><tr><th class="p-3 border-b border-gray-200">プラン</th><th class="p-3 border-b border-gray-200">dots の扱い</th><th class="p-3 border-b border-gray-200">学習に使うか（初期設定）</th></tr></thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-100">Plus・Pro（個人向け）</td><td class="p-3 border-b border-gray-100">プランに含まれる。使える量は、今は一時的に広げられている</td><td class="p-3 border-b border-gray-100">使う設定がオンで始まる。本人がオフにできる</td></tr>
+<tr><td class="p-3 border-b border-gray-100">Business（会社向け）</td><td class="p-3 border-b border-gray-100">Standard と Premium のシート（1人ぶんの利用枠）で使える。Standard では dot は1人1つまで</td><td class="p-3 border-b border-gray-100">使わない</td></tr>
+<tr><td class="p-3 border-b border-gray-100">Enterprise（大きな組織向け）</td><td class="p-3 border-b border-gray-100">管理者が止めない限り使える。2027年1月13日までは追加料金なし</td><td class="p-3 border-b border-gray-100">使わない</td></tr>
+</tbody>
+</table>
+</div>
+        <p class="mb-6">Plus を初期設定のまま使うと、dots との会話や作業に加え、会話の参考にしたメールなどの中身も、学習に使われることがあります。止めるには、本人が「すべての人のためにモデルを改善する」をオフにします。ただ、オフでも、回答に高評価・低評価を付けた会話は学習に使われることがあります。先回りリサーチで読んだだけの情報と、そのとき残すメモは、そのままは学習に使われません。会話や作業に取り込まれたときに、設定しだいで対象になります。</p>
+        <p class="mb-6">社員が自分の Plus に仕事のメールをつなぐと、この設定は本人まかせになります。設定は本人の ChatGPT の「データコントロール」にあります。オフにしても、効くのはそのあとに始めた新しい会話からです（詳しくは<a href="/blog/chatgpt-personal-info-entered.html" class="text-emerald-600 hover:text-emerald-700 underline">「ChatGPTに個人情報を入れてしまったら」</a>の記事で説明しています）。本人まかせにしないために、つなぐ前に会社として決めておくことがあります。</p>
+
+        <h2 class="text-lg font-bold text-gray-900 mt-12 mb-4">つなぐ前に、会社で何を決めておくか</h2>
+        <p class="mb-6">決めておくのは、アカウント・つなぐ範囲・送る前の確認の3つです。つないだ時点から dots はそのアプリを読めるようになり、頼まなくても中身を確かめることがあります。だから3つとも、仕事のメールをつなぐ前に社内でそろえておきます。</p>
+        <div class="grid sm:grid-cols-3 gap-3 my-6">
+<div class="rounded-2xl bg-gray-50 p-4"><p class="text-xs font-bold text-emerald-700 mb-1">01 アカウント</p><p class="text-sm text-gray-700">個人の Plus で使うか、会社の Business で使うか。仕事のメールをつなぐのはどちらかを決める</p></div>
+<div class="rounded-2xl bg-emerald-50 p-4"><p class="text-xs font-bold text-emerald-700 mb-1">02 つなぐ範囲</p><p class="text-sm text-gray-700">どのアプリをつなぐか。最初は予定表など範囲の狭いものから。メールは送信を許さず、読むだけで始める</p></div>
+<div class="rounded-2xl bg-gray-50 p-4"><p class="text-xs font-bold text-emerald-700 mb-1">03 送る前の確認</p><p class="text-sm text-gray-700">送る作業を任せるなら下書きまでにし、送る前は必ず人が宛先と中身を見る</p></div>
+</div>
+        <p class="mb-6">1つ目のアカウントは、学習の扱いを本人まかせにしないために決めます。会社で Business を契約していれば、初期設定で学習に使わない扱いになります。契約していないなら、「仕事のメールはつながない」と社内で決めて、社員にも伝えておくことを、私たちは勧めます。</p>
+        <p class="mb-6">社員それぞれの Plus に任せず、会社のアカウントで AI を使わせたいなら、私たちの PromnyAI も選択肢になります。ChatGPT・Claude・Gemini などの AI モデルを、会社のアカウントで1か所にまとめて使えます。入力したデータは AI の学習に使いません。使えるのは各社の AI モデルで、ChatGPT の dots そのものではありません。</p>
+        <p class="mb-6">2つ目のつなぐ範囲は、dots に読ませるものを狭いところから広げていくために決めます。OpenAI の説明では、アプリごとに権限を決められ、メールは読むだけで送信は許さない、という設定もできます。ただ、読むだけにしても、dots は読んだ内容を覚えることがあり、覚えた内容は1件ずつは消せません。最初は予定表のように範囲の狭いものから始め、メールは3つが決まってから足します。ドライブも、取引先の資料や個人情報が入ったフォルダがないかを先に確かめてからつなぎます。</p>
+        <div class="my-6 p-5 bg-gray-50 border border-gray-100 rounded-2xl text-gray-700 leading-[1.8]">
+<p class="font-bold text-gray-900 mb-2">個人情報が入ったメールをつなぐとき</p>
+<p>取引先の名前や連絡先が入ったメールやフォルダをつなぐかどうかは、社内の個人情報の扱いの決まりと合わせて決めてください。</p>
+<p class="mt-2">国の個人情報保護委員会も、2023年6月2日に「生成AIサービスの利用に関する注意喚起等」を出しています。会社が個人情報を生成AIに入れるときは、その個人情報の利用目的に必要な範囲内かを十分に確かめること。本人の同意なく個人データを入れるなら、サービス側がそれを学習に使わないことなどを十分に確かめること。この2つを会社に求める内容です。</p>
+</div>
+        <p class="mb-6">3つ目の送る前の確認は、読むだけで始めたメールについて、あとで送る作業まで dots に任せるときの決まりです。ヘルプには、会話の中で dot に「返信の下書きは作成しても、送信前には必ず承認を待つ」よう指示できるとあります（カスタム指示）。メールは一切送らない、という決まり（カスタムルール）を作ることもできます。dots がメールを送る前には、OpenAI の「自動レビュー」という仕組みが宛先と本文を確かめます。それでも、宛先と中身を最後に見るのは人、と社内で約束しておきます。</p>
+        <div class="my-6 p-5 bg-gray-50 border border-gray-100 rounded-2xl text-gray-700 leading-[1.8]">
+<p class="font-bold text-gray-900 mb-2">読者の疑問</p>
+<p>「会社で Business を契約すれば、それで安心なのか」</p>
+<p class="mt-2">Business にしただけでは、安心とは言えません。変わるのは、学習に使わないことが初期設定になる点です。スタートガイドには、会社の契約を管理する人（ワークスペースのオーナー）が、個人用の dot を削除できる、ともあります。それでも、接続を外しただけでは消えないものがあるのは、個人のプランと同じです。何が残るのかは、次の章で見ます。</p>
+</div>
+
+        <h2 class="text-lg font-bold text-gray-900 mt-12 mb-4">dots をやめるときに、何が残るのか</h2>
+        <p class="mb-6">dots をやめるとき、アプリの接続を外せば終わり、とはなりません。OpenAI のよくある質問とスタートガイドには、次のように書かれています。</p>
+        <div class="bg-gray-50 rounded-2xl p-5 my-6">
+<ul class="space-y-2 text-gray-700 leading-[1.8]">
+<li>1. アプリの接続を外すと、新しく読むことは止まる。すでに取り込んだ情報は消えない</li>
+<li>2. dot を一時停止しても、メンバーの利用権限を外しても、保存した情報は消えない</li>
+<li>3. dot 独自のメモリは、1件ずつ見る・消す・直すことができない。消すには dot ごと削除する。削除は取り消せない</li>
+<li>4. dot が ChatGPT のメモリに渡した内容は、ChatGPT のメモリ設定で別に管理する</li>
+<li>5. dot が OpenAI の別の道具（ChatGPT Work・Codex）で始めたチャットや、作ったファイルは、削除後も残る</li>
+</ul>
+</div>
+        <p class="mb-6">dot 独自のメモリを消す手段は、今のところ dot ごとの削除だけです。削除すると、その dot との会話も続けられなくなります。ヘルプは、削除を確定する前に、会話から要るものを保存するよう勧めています。決まった日時に動くよう予約した作業（スケジュール済みのタスク）も、別に確かめて止めるよう書いています。</p>
+        <p class="mb-6">担当を替えるときや、社員が辞めるときにも同じ片づけが要ります。順番は、要る会話の保存、予約した作業の停止、dot の削除です。最後に、dot が作ったファイルの置き場所と、ChatGPT のメモリに残った内容を確かめます。個人の Plus で使っていた場合は本人のアカウントの中の話なので、辞める前に本人と一緒に片づけます。この順番を、つなぐ前の3つと一緒に社内のメモに書いておきます。</p>
+        <p class="mb-6">提供の条件や画面の表示は変わることがあるので、つなぐ前にヘルプを開き直してください。3つとやめ方が決まっていれば、冒頭の社員の質問には「個人の Plus には仕事のメールはつながない。会社の契約で、予定表から始める」のように答えられます。</p>
+        <p class="mb-6">dots は、頼まなくても、つないだアプリを読みに行くことがあります。読んで覚えたことは、接続を外しても消えません。だから、何をつなぐかは、つなぐ前に決めておきます。</p>
+
+        <div class="mt-12 p-6 bg-emerald-50 border border-emerald-100 rounded-2xl"><p class="text-sm font-semibold text-emerald-700 mb-2 flex items-center gap-2"><span class="material-icons-outlined text-[18px]">rocket_launch</span>PromnyAIを試してみる</p><p class="text-sm text-gray-700 leading-relaxed mb-4">社員それぞれが個人で契約したAIに、仕事の情報が少しずつ集まっていく。そうなる前に、会社のアカウントでAIを配る形を考えたい方は、サービス資料をご覧ください。PromnyAI は ChatGPT・Claude・Gemini などを1か所で使え、管理者が、誰がどのAIをどれだけ使ったかを確かめられます。</p><div class="flex flex-col sm:flex-row gap-3"><a href="/download.html" class="inline-flex items-center justify-center px-5 py-2.5 bg-white text-emerald-700 text-sm font-semibold rounded-full border border-emerald-200 hover:bg-emerald-100 transition-colors">サービス資料をダウンロード<span class="material-icons-outlined text-[18px] ml-1">download</span></a><a href="/contact.html" class="inline-flex items-center justify-center px-5 py-2.5 bg-emerald-600 text-white text-sm font-semibold rounded-full hover:bg-emerald-700 transition-colors shadow-sm">お問い合わせ<span class="material-icons-outlined text-[18px] ml-1">arrow_forward</span></a></div></div>
+        <div class="mt-12 pt-8 border-t border-gray-100"><p class="text-sm font-bold text-gray-900 mb-3">参考にした公式情報・関連ページ（どれも2026年12月4日に確認）</p><ul class="space-y-2 text-base text-gray-600"><li><a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/" target="_blank" rel="noopener noreferrer" class="text-emerald-600 hover:text-emerald-700 underline">OpenAI：Bringing dots to more people in ChatGPT（2026年12月2日・英語）</a></li><li><a href="https://openai.com/ja-JP/index/introducing-dots/" target="_blank" rel="noopener noreferrer" class="text-emerald-600 hover:text-emerald-700 underline">OpenAI：dots のご紹介</a></li><li><a href="https://help.openai.com/ja-jp/articles/20001530-getting-started-with-your-dot" target="_blank" rel="noopener noreferrer" class="text-emerald-600 hover:text-emerald-700 underline">OpenAI ヘルプ：dot スタートガイド（対象のプラン・アプリの接続・削除の方法）</a></li><li><a href="https://help.openai.com/ja-jp/articles/20001529-dots-privacy-security-and-safety-faqs" target="_blank" rel="noopener noreferrer" class="text-emerald-600 hover:text-emerald-700 underline">OpenAI ヘルプ：dot のプライバシー、セキュリティ、安全性に関するよくある質問</a></li><li><a href="https://openai.com/ja-JP/security-and-privacy/dots-privacy/" target="_blank" rel="noopener noreferrer" class="text-emerald-600 hover:text-emerald-700 underline">OpenAI：dotプライバシーセンター（アプリごとの権限・カスタム指示）</a></li><li><a href="https://openai.com/ja-JP/index/how-we-build-safety-security-and-privacy-into-dots/" target="_blank" rel="noopener noreferrer" class="text-emerald-600 hover:text-emerald-700 underline">OpenAI：dots の安全性、セキュリティ、プライバシーを支える仕組み（カスタムルール・自動レビュー）</a></li><li><a href="https://help.openai.com/ja-jp/articles/7730893-data-controls-faq" target="_blank" rel="noopener noreferrer" class="text-emerald-600 hover:text-emerald-700 underline">OpenAI ヘルプ：ChatGPT のデータ管理（学習の初期設定）</a></li><li><a href="https://help.openai.com/en/articles/7947663-chatgpt-supported-countries" target="_blank" rel="noopener noreferrer" class="text-emerald-600 hover:text-emerald-700 underline">OpenAI ヘルプ：ChatGPT Supported Countries（対応国の一覧・英語）</a></li><li><a href="https://www.ppc.go.jp/news/careful_information/230602_AI_utilize_alert/" target="_blank" rel="noopener noreferrer" class="text-emerald-600 hover:text-emerald-700 underline">個人情報保護委員会：生成AIサービスの利用に関する注意喚起等について（2023年6月2日）</a></li><li><a href="/" class="text-emerald-600 hover:text-emerald-700 underline">PromnyAI：トップページ（管理機能・よくある質問）</a></li><li><a href="/security.html" class="text-emerald-600 hover:text-emerald-700 underline">PromnyAI：セキュリティ</a></li><li><a href="/blog/chatgpt-personal-info-entered.html" class="text-emerald-600 hover:text-emerald-700 underline">関連記事：ChatGPTに個人情報を入れてしまったら — 会話を消す前に書き留める5つと、会社で確かめる先</a></li><li><a href="/blog/company-info-ai-boundaries.html" class="text-emerald-600 hover:text-emerald-700 underline">関連記事：AIに会社情報を入れる前に決める3つの境界線</a></li><li><a href="/blog/company-ai-usage-rules.html" class="text-emerald-600 hover:text-emerald-700 underline">関連記事：小さな会社の生成AI利用ルール — 最初に決める5つの約束</a></li></ul></div>
+        <div class="mt-16 pt-8 border-t border-gray-100"><a href="/blog/" class="inline-flex items-center text-sm text-emerald-600 hover:text-emerald-700 transition-colors font-medium"><span class="material-icons-outlined text-[18px] mr-1">arrow_back</span>ブログ一覧に戻る</a></div>
+      </article>
+    </div>
+  </main>
+  <footer class="bg-gray-50 border-t border-gray-200 text-gray-500 py-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-6">
+        <div class="flex items-center gap-4">
+          <a href="/"><img src="/promnyai-logo.png" alt="PromnyAI" class="h-6" /></a>
+          <a href="https://x.com/promnyai" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-gray-600 transition-colors" aria-label="X (Twitter)">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+        </div>
+        <div class="flex items-center gap-3">
+          <a href="/docs/" class="inline-flex items-center gap-1.5 px-4 py-2 bg-emerald-50 text-emerald-700 text-sm font-semibold rounded-full border border-emerald-200 hover:bg-emerald-100 transition-colors"><span class="material-icons-outlined text-[16px]">menu_book</span>マニュアル</a>
+          <a href="/blog/" class="inline-flex items-center gap-1.5 px-4 py-2 bg-emerald-50 text-emerald-700 text-sm font-semibold rounded-full border border-emerald-200 hover:bg-emerald-100 transition-colors"><span class="material-icons-outlined text-[16px]">article</span>ブログ</a>
+          <a href="/download.html" class="inline-flex items-center gap-1.5 px-4 py-2 bg-emerald-50 text-emerald-700 text-sm font-semibold rounded-full border border-emerald-200 hover:bg-emerald-100 transition-colors"><span class="material-icons-outlined text-[16px]">download</span>サービス資料</a>
+        </div>
+      </div>
+      <nav class="flex flex-wrap justify-center gap-6 text-sm mt-6">
+        <a href="https://i-styleinc.com/" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-600 transition-colors">運営会社</a>
+        <a href="/security.html" class="hover:text-emerald-600 transition-colors">セキュリティ</a>
+        <a href="/terms.html" class="hover:text-emerald-600 transition-colors">利用規約</a>
+        <a href="/privacy.html" class="hover:text-emerald-600 transition-colors">プライバシーポリシー</a>
+        <a href="/contact.html" class="hover:text-emerald-600 transition-colors">お問い合わせ</a>
+      </nav>
+      <div class="mt-8 pt-8 border-t border-gray-200 text-center text-xs text-gray-400">&copy; PromnyAI</div>
+    </div>
+  </footer>
+  <script type="module" src="/src/main.js"></script>
+<script
+  src="https://chatta-bot.com/widget.js"
+  data-api-key="f5dc9053-b3b2-4552-af7a-96e426f8af04"
+  data-color="#e8f1fc"
+  data-position="bottom-right"
+  data-greeting="こんにちは！何かお困りですか？"
+  data-title="プロムくん"
+  data-icon-url="https://gieezyptwfdvenvmcdnh.supabase.co/storage/v1/object/public/avatars/a9250168-be89-4a1f-814d-825ad36b765f/de1b2276-aed7-4d2b-915a-7d2b1347684b/1775025625854.png"
+  async
+></script>
+</body>
+</html>
