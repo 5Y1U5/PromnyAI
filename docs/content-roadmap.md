@@ -7,7 +7,7 @@
 
 ## 戦略の前提
 
-3機能は「**学習データ → ハブ → コンテンツ生成**」の循環ストーリーで説明できる。マニュアルとブログの役割分担は以下のとおり。
+3機能は「**自社情報・AI学習 → ハブ → コンテンツ生成**」の循環ストーリーで説明できる。マニュアルとブログの役割分担は以下のとおり。
 
 | | マニュアル `/docs/` | ブログ `/blog/` |
 |---|---|---|
@@ -25,7 +25,7 @@
 | A-2 | 自社情報・AI学習の使い方 | `/docs/ai-knowledge.html` | 約 4,200 |
 | A-3 | コンテンツ生成の使い方 | `/docs/content-generator.html` | 約 4,200 |
 | E-1 | 3機能をつなぐPromnyAI運用法 | `/docs/workflow.html` | 約 3,500 |
-| B-2 | 学習データの上手な分け方 | `/docs/ai-knowledge-categories.html` | 約 3,800 |
+| B-2 | 自社情報・AI学習の上手な書き分け | `/docs/ai-knowledge-categories.html` | 約 3,800 |
 | C-2 | ブログ記事の下書きを作る | `/docs/blog-content-generation.html` | 約 2,400 |
 | C-1 | SNS投稿の作り方 — Instagram／X／Facebookの違いと設定 | `/docs/sns-content-generation.html` | 約 3,300 |
 | C-3 | LINE配信文の作り方 — 告知・リマインド・季節挨拶 | `/docs/line-content-generation.html` | 約 3,400 |
