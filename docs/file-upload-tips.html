@@ -112,12 +112,12 @@
         <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">表・図・スクリーンショットの扱い</h2>
         <ul class="space-y-3 text-base text-gray-600 mb-4">
           <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">table_chart</span><span><strong class="font-semibold text-gray-900">表</strong>：単純な料金表や仕様表ならWord・PDFのままでも取り出せます。複雑な結合セルや多階層のヘッダーがある場合は、テキストで書き直すと安定します。</span></li>
-          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">image</span><span><strong class="font-semibold text-gray-900">画像</strong>：図やスクリーンショットそのものは学習データに使えません。図中の文字情報は本文中に書き起こしておきます。</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">image</span><span><strong class="font-semibold text-gray-900">画像</strong>：図やスクリーンショットそのものは自社情報・AI学習に使えません。図中の文字情報は本文中に書き起こしておきます。</span></li>
           <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">format_quote</span><span><strong class="font-semibold text-gray-900">キャプション・注釈</strong>：図の下の説明文は本文の流れに溶け込ませて書き直すと、引用元として参照されやすくなります。</span></li>
         </ul>
 
         <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">機密情報・社外秘の扱い</h2>
-        <p class="text-base text-gray-600 leading-[1.8] mb-4">学習データに登録した情報は、PromnyAI内のAI生成で参照されます。社内資料をそのまま入れる前に、以下を確認してください。</p>
+        <p class="text-base text-gray-600 leading-[1.8] mb-4">自社情報・AI学習に登録した情報は、PromnyAI内のAI生成で参照されます。社内資料をそのまま入れる前に、以下を確認してください。</p>
         <ul class="space-y-3 text-base text-gray-600 mb-4">
           <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">shield</span><span>個人情報・顧客名簿・契約書原本など、外部に出してはいけない情報は登録しない</span></li>
           <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">shield</span><span>他社の権利物（提案資料・契約済み素材など）は、登録の可否を契約や利用規約で確認する</span></li>
@@ -125,14 +125,14 @@
         </ul>
 
         <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">登録後の確認</h2>
-        <p class="text-base text-gray-600 leading-[1.8] mb-4">登録後は、一覧画面で「学習完了」になったことを確認してから使い始めます。学習に時間がかかる大きなファイルもあるので、すぐ反映されない場合は数分待ってください。</p>
+        <p class="text-base text-gray-600 leading-[1.8] mb-4">登録後は、ファイル名の横の表示が「使える」になったことを確認してから使い始めます。読み込みに時間がかかる大きなファイルもあるので、すぐ反映されない場合は数分待ってください。</p>
         <p class="text-base text-gray-600 leading-[1.8] mb-4">うまく内容が取り出せているかは、<a href="/docs/hub.html" class="text-emerald-600 hover:text-emerald-700 underline">ハブ</a>で「このファイルに書いてあるサービスAの料金を要約して」のように質問すると確かめられます。期待した答えが返らない場合は、元のファイルが画像PDFになっていないか／関係ないページが混じっていないかを再点検します。</p>
 
         <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">よくある質問</h2>
         <ul class="space-y-4 text-base text-gray-600 mb-4">
           <li>
             <p class="font-semibold text-gray-900 mb-1">Q. 画像PDFをそのまま登録するとどうなりますか？</p>
-            <p>A. 登録自体は完了しますが、本文を取り出せないため学習データとして役に立ちません。OCRソフトや「PDFをWordに変換」機能でテキスト化してから登録し直してください。</p>
+            <p>A. 登録自体は完了しますが、本文を取り出せないため自社情報として役に立ちません。OCRソフトや「PDFをWordに変換」機能でテキスト化してから登録し直してください。</p>
           </li>
           <li>
             <p class="font-semibold text-gray-900 mb-1">Q. 同じ内容のファイルを更新するときは？</p>
