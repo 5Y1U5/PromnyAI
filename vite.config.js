@@ -12,6 +12,7 @@ export default defineConfig({
         contact: resolve(__dirname, 'contact.html'),
         terms: resolve(__dirname, 'terms.html'),
         privacy: resolve(__dirname, 'privacy.html'),
+        tokushoho: resolve(__dirname, 'tokushoho.html'),
         download: resolve(__dirname, 'download.html'),
         'docs-index': resolve(__dirname, 'docs/index.html'),
         'docs-getting-started': resolve(__dirname, 'docs/getting-started.html'),
