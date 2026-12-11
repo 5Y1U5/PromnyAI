@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" href="/favicon.ico" />
+  <link rel="canonical" href="https://promnyai.com/blog/gemini-plugin-business-profile.html" />
+  <meta property="og:title" content="Geminiのプラグインとは — Googleビジネスプロフィールをつなぐ前に、お店で決めておくこと — PromnyAI" />
+  <meta property="og:description" content="Geminiのプラグインは、アプリ連携とスキルをまとめたもの。店主向けのものも出ました。Googleビジネスプロフィールをつなぐと、Geminiは営業時間・メニューの価格・投稿まで書き換えられ、つなげるのは個人のアカウントだけです。つなぐ前にお店で決めることを、Googleの日本語ヘルプ（2026年12月11日確認）からまとめます。" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://promnyai.com/blog/gemini-plugin-business-profile.html" />
+  <meta property="og:image" content="https://promnyai.com/og-image.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:site" content="@promnyai" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Geminiのプラグインとは — Googleビジネスプロフィールをつなぐ前に、お店で決めておくこと — PromnyAI</title>
+  <meta name="description" content="Geminiのプラグインは、アプリ連携とスキルをまとめたもの。店主向けのものも出ました。Googleビジネスプロフィールをつなぐと、Geminiは営業時間・メニューの価格・投稿まで書き換えられ、つなげるのは個人のアカウントだけです。つなぐ前にお店で決めることを、Googleの日本語ヘルプ（2026年12月11日確認）からまとめます。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet" />
+  <style>body{opacity:0}body.loaded{opacity:1;transition:opacity .15s ease-in}</style>
+</head>
+<body class="bg-white text-gray-700 antialiased">
+  <header class="fixed top-0 inset-x-0 z-50 bg-white/80 border-b border-gray-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a href="/" class="flex items-center gap-1.5 sm:gap-2">
+          <img src="/promnyai-logo.png" alt="PromnyAI" class="h-8 sm:h-9" />
+          <span class="text-[10px] sm:text-xs text-gray-400 tracking-wide">プロムニーエーアイ</span>
+        </a>
+        <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-gray-600">
+          <a href="/#features" class="hover:text-emerald-600 transition-colors">機能紹介</a>
+          <a href="/#services" class="hover:text-emerald-600 transition-colors">サービス</a>
+          <a href="/#pricing" class="hover:text-emerald-600 transition-colors">料金プラン</a>
+          <a href="/blog/" class="hover:text-emerald-600 transition-colors">ブログ</a>
+          <a href="/contact.html" class="hover:text-emerald-600 transition-colors">お問い合わせ</a>
+        </nav>
+        <div class="hidden lg:flex items-center gap-3">
+          <a href="https://x.com/promnyai" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-gray-600 transition-colors" aria-label="X (Twitter)">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="https://promnyai.jp/" target="_blank" rel="noopener noreferrer" class="text-sm font-medium text-gray-600 hover:text-emerald-600 transition-colors">ログイン</a>
+          <a href="https://promnyai.jp/apply" class="inline-flex items-center px-5 py-2.5 bg-emerald-600 text-white text-sm font-semibold rounded-full hover:bg-emerald-700 transition-colors shadow-sm">お申し込みはこちら</a>
+        </div>
+        <button id="menu-toggle" class="lg:hidden p-2 text-gray-600" aria-label="メニュー">
+          <span class="material-icons-outlined text-[28px]">menu</span>
+        </button>
+      </div>
+      <div id="mobile-menu" class="mobile-menu lg:hidden bg-white border-b border-gray-100">
+        <nav class="flex flex-col gap-4 py-6 text-sm font-medium text-gray-600">
+          <a href="/#features">機能紹介</a>
+          <a href="/#services">サービス</a>
+          <a href="/#pricing">料金プラン</a>
+          <a href="/blog/">ブログ</a>
+          <a href="/contact.html">お問い合わせ</a>
+          <hr class="border-gray-100" />
+          <a href="https://promnyai.jp/" target="_blank" rel="noopener noreferrer" class="text-center">ログイン</a>
+          <a href="https://promnyai.jp/apply" class="inline-flex items-center justify-center px-5 py-2.5 bg-emerald-600 text-white rounded-full font-semibold">お申し込みはこちら</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="pt-28 pb-20 sm:pt-36 sm:pb-28">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6">
+      <div class="fade-in visible mb-10">
+        <span class="section-label">Blog / AI活用の注意点</span>
+        <h1 class="mt-4 text-3xl sm:text-4xl font-extrabold text-gray-900 leading-tight">Geminiのプラグインとは — Googleビジネスプロフィールをつなぐ前に、お店で決めておくこと</h1>
+        <p class="mt-6 text-xs text-gray-400">2026-12-11</p>
+      </div>
+      <article class="fade-in visible text-base text-gray-600 leading-[1.8]">
+        <p class="mb-6">「Gemini にお店向けのプラグインが入った。口コミをまとめてもらおうか」。Gemini（Google の AI）のプラグインは、アプリとつなぐ仕組みと、動き方を足す部品をまとめた追加機能です。</p>
+        <p class="mb-6">ただ、Google ビジネスプロフィール（マップに出るお店の情報）をつなぐと、Gemini は営業時間や投稿まで書き換えられます。だから、誰がつなぐか、どこまで任せるか、何を人が見るかを、つなぐ前に決めておきます。</p>
+        <p class="mb-6">Google は12月10日、Gemini アプリに最初のプラグインを3つ出しました。そのうちの1つ（英語の発表での名前は Business）が小さなお店の店主向けで、ほかの2つは予定とメールのまとめと、旅行の計画です。</p>
+        <div class="bg-emerald-50 rounded-2xl p-5 my-6">
+<p class="font-bold text-emerald-900 mb-2">この記事の結論</p>
+<ul class="text-gray-700 leading-[1.9] space-y-1">
+<li>1. プラグインは、アプリ連携とスキルをひとまとめにした追加機能</li>
+<li>2. ビジネスプロフィールをつなぐと、営業時間や投稿、飲食店ならメニューの価格まで書き換えられる</li>
+<li>3. つなぐ前に決めるのは、つなぐ人・任せる範囲・出す前の確認の3つ</li>
+</ul>
+</div>
+
+        <h2 class="text-lg font-bold text-gray-900 mt-12 mb-4">Gemini のプラグインは、アプリ連携と何が違うのか</h2>
+        <p class="mb-6">Google の説明では、プラグインはアプリ連携とスキルをひとまとめにしたものです。アプリ連携は、Gmail や Google カレンダー、ほかの会社のアプリを Gemini につなぐ仕組みです。スキルは、文章の書きぶりを自分に合わせるなど、Gemini の動き方を足す部品です。プラグインを1つ入れると、その分野で使うスキルと、つなぐとよいアプリがまとめてそろいます。今のところ、プラグインの中のスキルは自分では直せません。</p>
+        <p class="mb-6">店主向けのプラグインの使い道として、Google は英語の発表で4つを挙げています。競合と価格や口コミを比べる、先月の結果を振り返る、お客様との打ち合わせに備える、販促の投稿を作る、の4つです。使うときは、チャットに @ を付けてプラグインの名前を書きます。お店の口コミや検索の数字を Gemini に見せるには、Google ビジネスプロフィールをつなぎます。</p>
+        <div class="my-6 p-5 bg-gray-50 border border-gray-100 rounded-2xl text-gray-700 leading-[1.8]">
+<p class="font-bold text-gray-900 mb-2">読者の疑問</p>
+<p>「プラグインを入れただけで、お店のアプリが勝手につながってしまうのでは」</p>
+<p class="mt-2">ヘルプによると、プラグインが使うアプリがつながっていなければ、必要な場面で Gemini が、つなぐかどうかを尋ねます。ただ、自動でつながるように作られたアプリもあります。つないだアプリは、アプリ連携の設定でいつでも外せます。</p>
+</div>
+
+        <h2 class="text-lg font-bold text-gray-900 mt-12 mb-4">ビジネスプロフィールをつなぐと、Gemini は何を書き換えられるのか</h2>
+        <p class="mb-6">Google ビジネスプロフィールは、Google 検索や Google マップに出るお店の情報です。私たちがヘルプで確かめたかぎり、これを Gemini につなぐと、見るだけでなく書き換えも頼めるようになります。頼めることは、対象ごとに次の6つです。</p>
+        <div class="overflow-x-auto my-6">
+<table class="w-full text-sm text-left border border-gray-200">
+<thead class="bg-gray-50 text-gray-900"><tr><th class="p-3 border-b border-gray-200">対象</th><th class="p-3 border-b border-gray-200">Gemini に頼めること（ヘルプの説明）</th></tr></thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-100">営業時間</td><td class="p-3 border-b border-gray-100">毎週の営業時間を変える。祝日やイベントの特別な営業時間を入れる</td></tr>
+<tr><td class="p-3 border-b border-gray-100">メニュー（飲食店）</td><td class="p-3 border-b border-gray-100">料理名・説明・価格などを作る、直す、消す</td></tr>
+<tr><td class="p-3 border-b border-gray-100">写真・リンク</td><td class="p-3 border-b border-gray-100">新しい写真を載せる。ウェブサイトや予約・注文のリンクを変える</td></tr>
+<tr><td class="p-3 border-b border-gray-100">投稿（最新情報・特典・イベント）</td><td class="p-3 border-b border-gray-100">作る、日時を予約する、公開する、消す</td></tr>
+<tr><td class="p-3 border-b border-gray-100">口コミへの返信</td><td class="p-3 border-b border-gray-100">返信の下書きを作る、消す</td></tr>
+<tr><td class="p-3 border-b border-gray-100">口コミと数字</td><td class="p-3 border-b border-gray-100">口コミを読んでまとめる。表示回数・ルート検索の数・検索された言葉を見る</td></tr>
+</tbody>
+</table>
+</div>
+        <p class="mb-6">営業時間・メニュー・写真とリンク・投稿の4つは、お客様が見るお店の情報を変える頼み方です。口コミへの返信は下書きまでで、口コミと数字は読んでまとめる頼み方です。たとえば「年末年始の営業時間を入れて」と頼み、日付を1日取り違えたまま反映されると、休みの日にお客様が来てしまいます。書き換える前に Gemini が確認を求めるかどうかは、ヘルプには書かれていません。確認が出ると思って任せないようにします。</p>
+        <p class="mb-6">投稿は、公開まで任せられる点に気をつけます。年末の特典の投稿を Gemini に作らせ、日時を予約して公開まで任せたとします。値引きの割合や期限が違っていても、公開前に人が読まなければ、そのままお客様に届きます。特典の内容は、お店の中で決めた数字と1つずつ見比べてから出します。</p>
+        <div class="bg-gray-50 rounded-2xl p-5 my-6">
+<p class="font-bold text-gray-900 mb-2">読む・まとめるだけを頼むとき</p>
+<ul class="space-y-2 text-gray-700 leading-[1.8]">
+<li>・ヘルプが挙げる頼み方の例は「最近のレビューを要約して」「過去 1 か月のパフォーマンス指標を表示して」など</li>
+<li>・Gemini がビジネスプロフィールを使わないときは、チャットに「@Google ビジネス プロフィール」と書き足す</li>
+<li>・読む・まとめるだけなら、地図に出る情報は変わらない</li>
+</ul>
+</div>
+
+        <h2 class="text-lg font-bold text-gray-900 mt-12 mb-4">ビジネスプロフィールは、どのアカウントでつなぎ、履歴はどこに残るのか</h2>
+        <p class="mb-6">プラグインは、18歳以上の個人アカウントと、会社で使う Google Workspace の利用者に順に提供されています。ただ、ビジネスプロフィールをつなげるのは、個人の Google アカウントだけです。今のところ、仕事用のアカウントではつなげず、2つ以上のプロフィールを管理している人も使えません。</p>
+        <p class="mb-6">ヘルプの条件をまとめると3つです。1つ目は、オーナー確認（お店の持ち主だと確かめる手続き）が済んだプロフィールを、1つだけ持っているか管理していること。2つ目は、18歳以上で、その個人のアカウントで Gemini のウェブ版（gemini.google.com）にログインしていること。3つ目は、Gemini の「履歴」がオンになっていることです。</p>
+        <p class="mb-6">つないだあとのチャットには、仕入れ値など人に見られたくないことを書かないようにします。Gemini を良くするために、Google の担当者（レビュアー）がチャットを読むことがあるからです。Google 自身も、機密情報は入力しないよう求めています。</p>
+        <p class="mb-6">口コミや検索の数字も、つないだ人の Gemini の履歴に入ることがあります。履歴は初期設定で18か月残り、AI の学習に使ってよいかは履歴の設定で選べます。担当者が読んだチャットは、アカウントとのひもづけを外した形で保存され、履歴を消しても最長3年残ります。</p>
+        <p class="mb-6">つないだ人が辞めたり担当から外れたりするときは、履歴がその人の個人アカウントの中にあるので、消せるのもその人だけです。その前に、その人と一緒に Gemini のアプリ連携を外し、その人をビジネスプロフィールの管理者からも外します。</p>
+
+        <h2 class="text-lg font-bold text-gray-900 mt-12 mb-4">競合と比べた価格や口コミは、何を確かめてから使うのか</h2>
+        <div class="bg-gray-50 rounded-2xl p-5 my-6">
+<p class="font-bold text-gray-900 mb-2">比べた結果で値段を変える前に確かめる4つ</p>
+<ul class="space-y-2 text-gray-700 leading-[1.8]">
+<li>1. 比べた相手の価格や口コミは、いつの情報か</li>
+<li>2. 出どころのページを開いて、今もその内容か</li>
+<li>3. 自分のお店の価格は、今のメニュー表や料金表と合っているか</li>
+<li>4. 比べた相手は、本当に同じ地域・同じ内容のお店か</li>
+</ul>
+</div>
+        <p class="mb-6">店主向けのプラグインで Google が最初に挙げる使い道が、競合と価格や口コミを比べることです。ただ、Gemini が比べるときの情報がどこから来るのかは、発表では分かりません。Google のプライバシーの説明には、Gemini の回答の一部は Google 検索の結果をもとにしている、とあります。だから、出どころは自分で開いて確かめます。4つのうち1つでも確かめられないなら、その比べた結果は参考の1つにとどめます。</p>
+        <p class="mb-6">販促の投稿に「近くのお店より安い」のように書くのも控えます。比べた相手の価格が古かったり、実際と違っていたりすれば、お客様に誤解を与える表示になりかねません。</p>
+
+        <h2 class="text-lg font-bold text-gray-900 mt-12 mb-4">つなぐ前に、お店で決めておく3つ</h2>
+        <p class="mb-6">お店で決めておくことは、つなぐ人・任せる範囲・出す前の確認の3つです。アプリ連携はあとから外せますが、つないでいた間のチャットは、つないだ人の履歴に残ります。だから、つなぐ前に決めておきます。</p>
+        <div class="grid sm:grid-cols-3 gap-3 my-6">
+<div class="rounded-2xl bg-gray-50 p-4"><p class="text-xs font-bold text-emerald-700 mb-1">01 つなぐ人</p><p class="text-sm text-gray-700">誰の個人アカウントでつなぐか。1人にしぼり、辞めるときに外す手順と、チャットに書かないことも決める</p></div>
+<div class="rounded-2xl bg-emerald-50 p-4"><p class="text-xs font-bold text-emerald-700 mb-1">02 任せる範囲</p><p class="text-sm text-gray-700">読む・まとめる・下書きまで。営業時間やメニューの変更と投稿の公開は、人がプロフィールの画面でする</p></div>
+<div class="rounded-2xl bg-gray-50 p-4"><p class="text-xs font-bold text-emerald-700 mb-1">03 出す前の確認</p><p class="text-sm text-gray-700">返信と投稿は出す前に人が読む。決めていない約束や比べた相手のことが入っていないか、値段を変えるなら出どころを開いたかを見る</p></div>
+</div>
+        <p class="mb-6">1つ目のつなぐ人は、履歴が誰のアカウントに残るかを決めることでもあります。複数の人がそれぞれの Gemini でつなぐと、口コミや数字が何人もの個人の履歴に散らばります。つなぐのは1人にしぼり、その人の名前をお店のメモに書いておきます。</p>
+        <p class="mb-6">2つ目の任せる範囲は、地図に出る情報を人の手に残すために決めます。Gemini に「来週の祝日の営業時間を考えて」と頼み、決まった時間は人がプロフィールの画面で入れます。この分け方なら、取り違えても反映される前に気づけます。</p>
+        <p class="mb-6">3つ目は、口コミへの返信と投稿の中身の話です。返信の下書きに、お店が決めていないことが入らないかを、私たちは一度試しています。使ったのは PromnyAI（自社の AI チャット）の Professional プランのチャットで、口コミ返信用のボットではありません。2026年10月9日、Claude 4.5 Haiku と Claude sonnet 5 に、星3つの口コミへの返信を1回ずつ頼みました。試した範囲では、どちらも、お店がまだ決めていない改善の約束を書きました。</p>
+        <p class="mb-6">Gemini では試していないので、同じことが起きるかは分かりません。だから、返信と投稿は出す前にお店の人が読みます。AI の下書きから、お店がまだ決めていない約束を消していく手順は<a href="/blog/review-reply-ai-draft-checklist.html" class="text-emerald-600 hover:text-emerald-700 underline">「口コミ返信をAIで下書きする手順」</a>にまとめています。</p>
+        <p class="mb-6">この記事は、2026年12月11日時点の発表とヘルプをもとにしています。Gemini にビジネスプロフィールをつないで試してはいないので、画面の手順と最新の条件は、記事の最後に挙げたヘルプをご覧ください。ビジネスプロフィールはお客様が来店の前に見る情報なので、つなぐ前に3つを決めておきます。</p>
+
+        <div class="mt-12 p-6 bg-emerald-50 border border-emerald-100 rounded-2xl"><p class="text-sm font-semibold text-emerald-700 mb-2 flex items-center gap-2"><span class="material-icons-outlined text-[18px]">rocket_launch</span>PromnyAIを試してみる</p><p class="text-sm text-gray-700 leading-relaxed mb-4">口コミへの返信や販促の文章を AI に下書きさせ、出す前に人が見る。その下書きづくりを、社員それぞれの個人アカウントではなく会社のアカウントで回したい方は、サービス資料をご覧ください。PromnyAI では、管理者がメンバーのアカウントを発行・削除でき、お客様のデータを AI の学習に使いません。口コミの返信文を作る業界特化ボット「レビュージェネレーター」もあります。</p><div class="flex flex-col sm:flex-row gap-3"><a href="/download.html" class="inline-flex items-center justify-center px-5 py-2.5 bg-white text-emerald-700 text-sm font-semibold rounded-full border border-emerald-200 hover:bg-emerald-100 transition-colors">サービス資料をダウンロード<span class="material-icons-outlined text-[18px] ml-1">download</span></a><a href="/contact.html" class="inline-flex items-center justify-center px-5 py-2.5 bg-emerald-600 text-white text-sm font-semibold rounded-full hover:bg-emerald-700 transition-colors shadow-sm">お問い合わせ<span class="material-icons-outlined text-[18px] ml-1">arrow_forward</span></a></div></div>
+        <div class="mt-12 pt-8 border-t border-gray-100"><p class="text-sm font-bold text-gray-900 mb-3">参考にした公式情報・関連ページ（どれも2026年12月11日に確認）</p><ul class="space-y-2 text-base text-gray-600"><li><a href="https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html" target="_blank" rel="noopener noreferrer" class="text-emerald-600 hover:text-emerald-700 underline">Google Workspace Updates：Get more out of the Gemini app with new plugins（2026年12月10日・英語）</a></li><li><a href="https://support.google.com/gemini/answer/18736938?hl=ja" target="_blank" rel="noopener noreferrer" class="text-emerald-600 hover:text-emerald-700 underline">Gemini ヘルプ：Gemini とのチャット エクスペリエンスをカスタマイズする（プラグインの入れ方と使い方）</a></li><li><a href="https://support.google.com/business/answer/17142585?hl=ja" target="_blank" rel="noopener noreferrer" class="text-emerald-600 hover:text-emerald-700 underline">Google ビジネス プロフィール ヘルプ：Google ビジネス プロフィールを Gemini ウェブアプリで管理する（つなぐ条件・頼めること）</a></li><li><a href="https://support.google.com/gemini/answer/13695044?hl=ja" target="_blank" rel="noopener noreferrer" class="text-emerald-600 hover:text-emerald-700 underline">Gemini ヘルプ：Gemini でアプリ連携を利用、管理する</a></li><li><a href="https://support.google.com/gemini/answer/13594961?hl=ja" target="_blank" rel="noopener noreferrer" class="text-emerald-600 hover:text-emerald-700 underline">Gemini アプリのプライバシー ハブ（履歴の保存期間・人によるレビュー）</a></li><li><a href="https://blog.google/innovation-and-ai/products/gemini-app/new-tools-small-business-owners/" target="_blank" rel="noopener noreferrer" class="text-emerald-600 hover:text-emerald-700 underline">Google ブログ：New Gemini tools for small business owners（2026年10月20日・英語）</a></li><li><a href="/" class="text-emerald-600 hover:text-emerald-700 underline">PromnyAI：トップページ（業界特化ボット・管理機能）</a></li><li><a href="/security.html" class="text-emerald-600 hover:text-emerald-700 underline">PromnyAI：セキュリティ</a></li><li><a href="/blog/review-reply-ai-draft-checklist.html" class="text-emerald-600 hover:text-emerald-700 underline">関連記事：口コミ返信をAIで下書きする手順 — 公開前に消す5つと、店主が自分で書く口コミ</a></li><li><a href="/blog/chatgpt-dots-before-connecting.html" class="text-emerald-600 hover:text-emerald-700 underline">関連記事：ChatGPTのdotsとは — 会社のメールやドライブをつなぐ前に決める3つ</a></li><li><a href="/blog/company-info-ai-boundaries.html" class="text-emerald-600 hover:text-emerald-700 underline">関連記事：AIに会社情報を入れる前に決める3つの境界線</a></li></ul></div>
+        <div class="mt-16 pt-8 border-t border-gray-100"><a href="/blog/" class="inline-flex items-center text-sm text-emerald-600 hover:text-emerald-700 transition-colors font-medium"><span class="material-icons-outlined text-[18px] mr-1">arrow_back</span>ブログ一覧に戻る</a></div>
+      </article>
+    </div>
+  </main>
+  <footer class="bg-gray-50 border-t border-gray-200 text-gray-500 py-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-6">
+        <div class="flex items-center gap-4">
+          <a href="/"><img src="/promnyai-logo.png" alt="PromnyAI" class="h-6" /></a>
+          <a href="https://x.com/promnyai" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-gray-600 transition-colors" aria-label="X (Twitter)">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+        </div>
+        <div class="flex items-center gap-3">
+          <a href="/docs/" class="inline-flex items-center gap-1.5 px-4 py-2 bg-emerald-50 text-emerald-700 text-sm font-semibold rounded-full border border-emerald-200 hover:bg-emerald-100 transition-colors"><span class="material-icons-outlined text-[16px]">menu_book</span>マニュアル</a>
+          <a href="/blog/" class="inline-flex items-center gap-1.5 px-4 py-2 bg-emerald-50 text-emerald-700 text-sm font-semibold rounded-full border border-emerald-200 hover:bg-emerald-100 transition-colors"><span class="material-icons-outlined text-[16px]">article</span>ブログ</a>
+          <a href="/download.html" class="inline-flex items-center gap-1.5 px-4 py-2 bg-emerald-50 text-emerald-700 text-sm font-semibold rounded-full border border-emerald-200 hover:bg-emerald-100 transition-colors"><span class="material-icons-outlined text-[16px]">download</span>サービス資料</a>
+        </div>
+      </div>
+      <nav class="flex flex-wrap justify-center gap-6 text-sm mt-6">
+        <a href="https://i-styleinc.com/" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-600 transition-colors">運営会社</a>
+        <a href="/security.html" class="hover:text-emerald-600 transition-colors">セキュリティ</a>
+        <a href="/terms.html" class="hover:text-emerald-600 transition-colors">利用規約</a>
+        <a href="/privacy.html" class="hover:text-emerald-600 transition-colors">プライバシーポリシー</a>
+        <a href="/contact.html" class="hover:text-emerald-600 transition-colors">お問い合わせ</a>
+      </nav>
+      <div class="mt-8 pt-8 border-t border-gray-200 text-center text-xs text-gray-400">&copy; PromnyAI</div>
+    </div>
+  </footer>
+  <script type="module" src="/src/main.js"></script>
+<script
+  src="https://chatta-bot.com/widget.js"
+  data-api-key="f5dc9053-b3b2-4552-af7a-96e426f8af04"
+  data-color="#e8f1fc"
+  data-position="bottom-right"
+  data-greeting="こんにちは！何かお困りですか？"
+  data-title="プロムくん"
+  data-icon-url="https://gieezyptwfdvenvmcdnh.supabase.co/storage/v1/object/public/avatars/a9250168-be89-4a1f-814d-825ad36b765f/de1b2276-aed7-4d2b-915a-7d2b1347684b/1775025625854.png"
+  async
+></script>
+</body>
+</html>

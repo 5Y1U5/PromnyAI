@@ -88,6 +88,7 @@ export default defineConfig({
         'blog-ceo-impersonation-email-ai-reply': resolve(__dirname, 'blog/ceo-impersonation-email-ai-reply.html'),
         'blog-chatgpt-personal-info-entered': resolve(__dirname, 'blog/chatgpt-personal-info-entered.html'),
         'blog-chatgpt-dots-before-connecting': resolve(__dirname, 'blog/chatgpt-dots-before-connecting.html'),
+        'blog-gemini-plugin-business-profile': resolve(__dirname, 'blog/gemini-plugin-business-profile.html'),
       },
     },
   },
