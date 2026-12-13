@@ -37,8 +37,14 @@
 | Standard | promny_stripe_standard | Standard | 2550000 | 5 |
 | Professional | promny_stripe_professional | Professional | 6200000 | 10 |
 
-tokens / user_limit は `index.html` の料金表と同じ値。料金表を変えたらここも変える。
 organization_id / user_id / app_type は触らない。
+
+## 料金表を変更するときの対応表
+
+| [料金表（index.html）](../../index.html#pricing) の変更項目 | 合わせて更新する箇所 |
+|---|---|
+| トークン数・ユーザー上限 | 上の「メタデータの値」の `tokens`・`user_limit` |
+| 月額・年額・追加ユーザー・追加トークンパックの料金 | [特定商取引法に基づく表記（tokushoho.html）](../../tokushoho.html) の「販売価格」（税別・税込） |
 
 ## 注意
 
