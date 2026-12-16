@@ -74,26 +74,29 @@
         <ul class="space-y-3 text-base text-gray-600 mb-4">
           <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">check</span><span>ブログ記事をコンテンツ生成で安定して書くための基本フロー</span></li>
           <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">check</span><span>テーマの書き方と「構成案 → 本文」の2段階法</span></li>
-          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">check</span><span>参考テキスト・追加指示でトーンを揃える具体例</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">check</span><span>参考テキスト・追加の指示でトーンを揃える具体例</span></li>
         </ul>
 
-        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">ブログ用途で使うのはどの機能？</h2>
-        <p class="text-base text-gray-600 leading-[1.8] mb-4">PromnyAIでブログ記事を書く機能は2系統あります。用途に応じて使い分けてください。</p>
+        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">ブログ記事を作る画面</h2>
+        <p class="text-base text-gray-600 leading-[1.8] mb-4">ブログ記事は、<a href="/docs/content-generator.html" class="text-emerald-600 hover:text-emerald-700 underline">コンテンツ生成</a>で種類を「ブログ記事」にして作ります。以前の「BlogBot_改」「BlogBot_HPB」「BlogInstaCraft」は、この画面にまとまりました。</p>
+        <p class="text-base text-gray-600 leading-[1.8] mb-4">ブログ記事では、次の項目を選べます（スマホでは、「短い・標準・長い」の下の「Instagramも一緒に・形式…」と書かれた所を押すと、残りの項目が開きます）。</p>
         <ul class="space-y-3 text-base text-gray-600 mb-4">
-          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">edit_note</span><span><strong class="font-semibold text-gray-900">コンテンツ生成（本記事）</strong>：自社情報・AI学習の内容を使って「自社らしい」ブログ下書きを作る。長文の構成・本文を一括出力できます。</span></li>
-          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">article</span><span><strong class="font-semibold text-gray-900"><a href="/docs/blog-writing.html" class="text-emerald-600 hover:text-emerald-700 underline">BlogBot_改</a></strong>：キーワード入力中心のSEO最適化AI。短時間で量産したいときに向いています。</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">straighten</span><span><strong class="font-semibold text-gray-900">長さ</strong>：短い（500〜800字）・標準（800〜1,500字）・長い（2,500〜5,500字）から選びます。「長い」では、終わりの方に「よくある質問」も書きます。</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">web</span><span><strong class="font-semibold text-gray-900">出力形式</strong>：「WordPress（見出し付き）」を選ぶと、見出しを付けて書きます。できた後に「WordPress用にコピー」のボタンが出ます。</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">person_pin</span><span><strong class="font-semibold text-gray-900">方向性</strong>：「読者・強調したい点」を選ぶと、読んでほしい人と強調したい点を書けます。</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">photo_camera</span><span><strong class="font-semibold text-gray-900">Instagramの投稿文も一緒に作る</strong>：オンにすると、ブログ記事に続けてInstagramの投稿文も作ります。2本分のトークン（AIを使える量）を使います。</span></li>
         </ul>
-        <p class="text-base text-gray-600 leading-[1.8] mb-4">「自社の文脈を反映させたい長文」が今回のテーマです。事前に<a href="/docs/ai-knowledge.html" class="text-emerald-600 hover:text-emerald-700 underline">自社情報・AI学習</a>に10件以上登録しておくと、出力品質が大きく変わります。</p>
+        <p class="text-base text-gray-600 leading-[1.8] mb-4">先に<a href="/docs/ai-knowledge.html" class="text-emerald-600 hover:text-emerald-700 underline">自社情報・AI学習</a>を書いておくと、会社名やサービスの内容を踏まえた文章になります。</p>
 
         <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">基本フロー</h2>
         <ol class="space-y-3 text-base text-gray-600 mb-6 list-decimal pl-5 marker:text-emerald-500 marker:font-bold">
-          <li>サイドバーから「コンテンツ生成」を開く</li>
-          <li>コンテンツタイプで「ブログ記事」を選ぶ</li>
-          <li>テーマを入力する（後述の書き方を参照）</li>
-          <li>「自社情報を使う」スイッチをONにする</li>
-          <li>必要に応じて「詳細設定」で参考テキスト・追加指示を入れる</li>
-          <li>「AIに文章を作ってもらう」を押す</li>
-          <li>生成された下書きを編集し、コピーして公開先に貼り付ける</li>
+          <li>左の列の「集客・発信」を開き、「コンテンツ生成」を押す（スマホでは、画面上の「メニューを開く」ボタンから開きます）</li>
+          <li>「テーマ」に、何についての記事かを書く（後述の書き方を参照）</li>
+          <li>「種類」で「ブログ記事」を選び、長さ（短い・標準・長い）を選ぶ</li>
+          <li>「自社情報を使う」がオンになっているか確かめる</li>
+          <li>必要なら、出力形式や方向性を選び、「参考テキスト・追加の指示（任意）」を開いて書く</li>
+          <li>「ブログ記事の下書きを作る」を押す（Instagramも一緒に作る時は「ブログとInstagramの下書きを作る」）</li>
+          <li>できた下書きを直し、「タイトルをコピー」「本文をコピー」を押して公開先に貼り付ける（タイトルの行が無い記事は「コピー」だけです）</li>
         </ol>
 
         <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">テーマの書き方 — 3つのポイント</h2>
@@ -113,17 +116,17 @@
         </ul>
 
         <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">参考テキストの使いどころ</h2>
-        <p class="text-base text-gray-600 leading-[1.8] mb-4">「詳細設定」内の参考テキストには、出力の方向を決める材料を貼ります。何を入れるかで結果が変わります。</p>
+        <p class="text-base text-gray-600 leading-[1.8] mb-4">「参考テキスト・追加の指示（任意）」を押すと、参考テキストの欄が開きます。ここには、出力の方向を決める材料を貼ります。何を入れるかで結果が変わります。</p>
         <ul class="space-y-3 text-base text-gray-600 mb-4">
           <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">history_edu</span><span><strong class="font-semibold text-gray-900">過去の自社ブログ</strong>：自社のトーンを真似てほしいとき。同じ文体で書き出してくれます。</span></li>
           <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">format_quote</span><span><strong class="font-semibold text-gray-900">取材メモ・お客様の声</strong>：固有のエピソードを混ぜたいとき。「他人事」感が一気に消えます。</span></li>
           <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">view_list</span><span><strong class="font-semibold text-gray-900">1回目で作った構成案</strong>：2段階法の2回目で活用。構成からの脱線を防ぎます。</span></li>
         </ul>
 
-        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">追加指示で守らせたいこと</h2>
-        <p class="text-base text-gray-600 leading-[1.8] mb-4">「追加指示」は1〜3行の短い注文を書く欄です。ブログ用途では次のような指示がよく効きます。</p>
+        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">追加の指示で守らせたいこと</h2>
+        <p class="text-base text-gray-600 leading-[1.8] mb-4">「追加の指示」は1〜3行の短い注文を書く欄です。ブログでは次のような指示がよく効きます。文字数は「長さ」で選びます。</p>
         <ul class="space-y-3 text-base text-gray-600 mb-4">
-          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">check</span><span>「2,500〜3,000字で書いてください」（文字数の上限・下限）</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">check</span><span>「見出しは5つまでにする」（記事の組み立て）</span></li>
           <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">check</span><span>「絵文字は使わない／です・ます調で揃える」（トーン）</span></li>
           <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">check</span><span>「導入は読み手の悩みから始める」（構成の型）</span></li>
           <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">check</span><span>「価格・日付は自社情報に無いものは書かない」（事実誤りの防止）</span></li>
@@ -143,15 +146,15 @@
         <ul class="space-y-4 text-base text-gray-600 mb-4">
           <li>
             <p class="font-semibold text-gray-900 mb-1">Q. 1回で長い記事が出てきません。</p>
-            <p>A. 文字数を指定した追加指示（例：「2,500〜3,000字で」）を入れてください。それでも短い場合は構成案を先に作り、本文を別に依頼する2段階法を試してください。</p>
+            <p>A. 「長さ」で「長い」（2,500〜5,500字）を選んでください。それでも短い場合は、構成案を先に作り、本文を別に依頼する2段階法を試してください。</p>
           </li>
           <li>
             <p class="font-semibold text-gray-900 mb-1">Q. 何度生成しても同じような出だしになります。</p>
-            <p>A. 追加指示に「導入は読み手の悩みから始める」「結論先出しで書く」など、構成の型を1行入れると変わります。参考テキストに自社の過去ブログを貼るのも有効です。</p>
+            <p>A. 「追加の指示」に「導入は読み手の悩みから始める」「結論先出しで書く」など、構成の型を1行入れると変わります。参考テキストに自社の過去ブログを貼るのも有効です。</p>
           </li>
           <li>
-            <p class="font-semibold text-gray-900 mb-1">Q. 業種特化のSEO記事を量産したい場合は？</p>
-            <p>A. <a href="/docs/blog-writing.html" class="text-emerald-600 hover:text-emerald-700 underline">BlogBot_改</a>のほうが向いています。キーワード入力中心で高速に出力できます。コンテンツ生成は「1記事を丁寧に作る」用途、BlogBot_改は「数を回す」用途と覚えてください。</p>
+            <p class="font-semibold text-gray-900 mb-1">Q. 以前のBlogBotやBlogInstaCraftと同じことはできますか？</p>
+            <p>A. 長い記事は「長さ」で「長い」を、短い記事は「短い」を選びます。WordPressに貼る時は「出力形式」で「WordPress（見出し付き）」を、Instagramの投稿文も要る時は「Instagramの投稿文も一緒に作る」を使います。文体は、できた後に「悩みを解決する書き方に」「専門家が助言する書き方に」のボタンで変えられます。</p>
           </li>
         </ul>
 
@@ -159,7 +162,7 @@
         <ul class="space-y-3 text-base text-gray-600 mb-4">
           <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">arrow_forward</span><span><a href="/docs/content-generator.html" class="text-emerald-600 hover:text-emerald-700 underline">コンテンツ生成の使い方 — 基本フローと全体像</a></span></li>
           <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">arrow_forward</span><span><a href="/docs/ai-knowledge.html" class="text-emerald-600 hover:text-emerald-700 underline">自社情報・AI学習の使い方 — 自社情報をAIに教える</a></span></li>
-          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">arrow_forward</span><span><a href="/docs/blog-writing.html" class="text-emerald-600 hover:text-emerald-700 underline">BlogBot_改の使い方 — SEO最適化された記事を量産する</a></span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">arrow_forward</span><span><a href="/docs/sns-content-generation.html" class="text-emerald-600 hover:text-emerald-700 underline">SNS投稿の作り方 — 媒体別の設定</a></span></li>
         </ul>
 
         <div class="mt-16 pt-8 border-t border-gray-100">
