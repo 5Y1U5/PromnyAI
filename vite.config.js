@@ -88,6 +88,7 @@ export default defineConfig({
         'blog-chatgpt-personal-info-entered': resolve(__dirname, 'blog/chatgpt-personal-info-entered.html'),
         'blog-chatgpt-dots-before-connecting': resolve(__dirname, 'blog/chatgpt-dots-before-connecting.html'),
         'blog-gemini-plugin-business-profile': resolve(__dirname, 'blog/gemini-plugin-business-profile.html'),
+        'blog-chatgpt-skydive-mac-rules': resolve(__dirname, 'blog/chatgpt-skydive-mac-rules.html'),
       },
     },
   },

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" href="/favicon.ico" />
+  <link rel="canonical" href="https://promnyai.com/blog/chatgpt-skydive-mac-rules.html" />
+  <meta property="og:title" content="ChatGPTのSkydiveとは — AIにMacを操作させる前に、会社で決めておくこと — PromnyAI" />
+  <meta property="og:description" content="ChatGPTのSkydiveは、AIがMacの画面を見てクリックや入力まで代わりにする機能です。ChatGPT BusinessではPremium席の人だけが使えます。誰に使わせるか、どのMacで使うか、クレジットをいくらまで使ってよいかを、OpenAIの発表と公式ヘルプ（2026年12月18日確認）から整理します。" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://promnyai.com/blog/chatgpt-skydive-mac-rules.html" />
+  <meta property="og:image" content="https://promnyai.com/og-image.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:site" content="@promnyai" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ChatGPTのSkydiveとは — AIにMacを操作させる前に、会社で決めておくこと — PromnyAI</title>
+  <meta name="description" content="ChatGPTのSkydiveは、AIがMacの画面を見てクリックや入力まで代わりにする機能です。ChatGPT BusinessではPremium席の人だけが使えます。誰に使わせるか、どのMacで使うか、クレジットをいくらまで使ってよいかを、OpenAIの発表と公式ヘルプ（2026年12月18日確認）から整理します。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet" />
+  <style>body{opacity:0}body.loaded{opacity:1;transition:opacity .15s ease-in}</style>
+</head>
+<body class="bg-white text-gray-700 antialiased">
+  <header class="fixed top-0 inset-x-0 z-50 bg-white/80 border-b border-gray-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a href="/" class="flex items-center gap-1.5 sm:gap-2">
+          <img src="/promnyai-logo.png" alt="PromnyAI" class="h-8 sm:h-9" />
+          <span class="text-[10px] sm:text-xs text-gray-400 tracking-wide">プロムニーエーアイ</span>
+        </a>
+        <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-gray-600">
+          <a href="/#features" class="hover:text-emerald-600 transition-colors">機能紹介</a>
+          <a href="/#services" class="hover:text-emerald-600 transition-colors">サービス</a>
+          <a href="/#pricing" class="hover:text-emerald-600 transition-colors">料金プラン</a>
+          <a href="/blog/" class="hover:text-emerald-600 transition-colors">ブログ</a>
+          <a href="/contact.html" class="hover:text-emerald-600 transition-colors">お問い合わせ</a>
+        </nav>
+        <div class="hidden lg:flex items-center gap-3">
+          <a href="https://x.com/promnyai" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-gray-600 transition-colors" aria-label="X (Twitter)">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="https://promnyai.jp/" target="_blank" rel="noopener noreferrer" class="text-sm font-medium text-gray-600 hover:text-emerald-600 transition-colors">ログイン</a>
+          <a href="https://promnyai.jp/apply" class="inline-flex items-center px-5 py-2.5 bg-emerald-600 text-white text-sm font-semibold rounded-full hover:bg-emerald-700 transition-colors shadow-sm">お申し込みはこちら</a>
+        </div>
+        <button id="menu-toggle" class="lg:hidden p-2 text-gray-600" aria-label="メニュー">
+          <span class="material-icons-outlined text-[28px]">menu</span>
+        </button>
+      </div>
+      <div id="mobile-menu" class="mobile-menu lg:hidden bg-white border-b border-gray-100">
+        <nav class="flex flex-col gap-4 py-6 text-sm font-medium text-gray-600">
+          <a href="/#features">機能紹介</a>
+          <a href="/#services">サービス</a>
+          <a href="/#pricing">料金プラン</a>
+          <a href="/blog/">ブログ</a>
+          <a href="/contact.html">お問い合わせ</a>
+          <hr class="border-gray-100" />
+          <a href="https://promnyai.jp/" target="_blank" rel="noopener noreferrer" class="text-center">ログイン</a>
+          <a href="https://promnyai.jp/apply" class="inline-flex items-center justify-center px-5 py-2.5 bg-emerald-600 text-white rounded-full font-semibold">お申し込みはこちら</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="pt-28 pb-20 sm:pt-36 sm:pb-28">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6">
+      <div class="fade-in visible mb-10">
+        <span class="section-label">Blog / AI活用の注意点</span>
+        <h1 class="mt-4 text-3xl sm:text-4xl font-extrabold text-gray-900 leading-tight">ChatGPTのSkydiveとは — AIにMacを操作させる前に、会社で決めておくこと</h1>
+        <p class="mt-6 text-xs text-gray-400">2026-12-18</p>
+      </div>
+      <article class="fade-in visible text-base text-gray-600 leading-[1.8]">
+        <p class="mb-6">「Skydive を使いたいので、席を Premium に替えてもらえますか」。社員にそう頼まれたら、替える前に決めることがあります。Skydive（スカイダイブ）は、頼むと AI が Mac の画面を見て、クリックや入力まで代わりにする ChatGPT の機能です。</p>
+        <p class="mb-6">ログインしたままのメールや管理画面にも、AI の手が届きます。だから、使わせる人、使う Mac、会社のクレジットの上限を、先に決めておきます。クレジットは、プランに含まれる利用枠を使い切ったあとに使う、会社で買い足す分です。</p>
+        <p class="mb-6">ChatGPT Business は、社員ごとに「席」を割り当てて使います。席は Standard と Premium の2種類で、Skydive を使えるのは Premium 席の人だけです。OpenAI は2026年12月14日に Skydive を発表しました。私たちはまだ試しておらず、この記事は発表と公式ヘルプを読んで確かめた範囲でまとめています。</p>
+        <div class="bg-emerald-50 rounded-2xl p-5 my-6">
+<p class="font-bold text-emerald-900 mb-2">この記事の結論</p>
+<ul class="text-gray-700 leading-[1.9] space-y-1">
+<li>1. Skydive は、AI が Mac の画面を見て、クリックや入力まで代わりにする機能</li>
+<li>2. ChatGPT Business で使えるのは Premium 席の人で、席を決めるのは契約を管理する所有者</li>
+<li>3. 使わせる前に決めるのは、使う人・使う Mac・クレジットの上限の3つ</li>
+</ul>
+</div>
+        <h2 class="text-lg font-bold text-gray-900 mt-12 mb-4">Skydive は何をして、誰が使えるのか</h2>
+        <p class="mb-6">Skydive は、頼み方で2通りに動きます。「ダークモードはどこで切り替える？」と聞けば、画面の上に印を出して場所を教えます。「切り替えて」と頼めば、Skydive 自身のポインタ（矢印）で設定を変えます。声でも文字でも頼めます。</p>
+        <p class="mb-6">使えるのは Mac 版の ChatGPT アプリだけで、Windows のパソコンでは使えません。macOS 26 以降が要ります。個人向けのプランでは、Plus には含まれず、Pro で使えます（欧州経済領域・英国・スイスを除く）。</p>
+        <p class="mb-6">席の種類を決めるのは、ワークスペース（会社で契約した ChatGPT Business）の所有者です。Standard 席の人が Premium 席を申請し、空いている Premium 席があれば所有者が割り当てます。空きが無ければ、所有者が Premium 席を買い足してから承認します。席が決まっても、Mac の側の許可が別に要ります。</p>
+        <h2 class="text-lg font-bold text-gray-900 mt-12 mb-4">Mac のどこまで AI の手が届くのか</h2>
+        <p class="mb-6">使い始めるとき、Mac は3つの許可を求めます。あとから「システム設定」で入れたり切ったりできます。</p>
+        <div class="overflow-x-auto my-6">
+<table class="w-full text-sm text-left border border-gray-200">
+<thead class="bg-gray-50 text-gray-900"><tr><th class="p-3 border-b border-gray-200">Mac の許可</th><th class="p-3 border-b border-gray-200">許可するとできること</th></tr></thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-100">画面収録</td><td class="p-3 border-b border-gray-100">画面を見て、ボタンの場所を探す</td></tr>
+<tr><td class="p-3 border-b border-gray-100">アクセシビリティ（案内によっては Device Control and Data Access）</td><td class="p-3 border-b border-gray-100">クリックと文字の入力を代わりにする</td></tr>
+<tr><td class="p-3">マイク</td><td class="p-3">声で頼む（文字だけで頼むなら許可しなくてよい）</td></tr>
+</tbody>
+</table>
+</div>
+        <p class="mb-6">Skydive に見えるのは、そのとき使っている人が画面で見ているものと同じです。ブラウザでログインしたままの Gmail も、ネットショップの管理画面も、画面に出ていれば Skydive が見て、操作できます。</p>
+        <p class="mb-6">お客様へのメールや管理画面での値段の変更は、人が画面の前で見ているときだけ任せます。発表では、メッセージの送信やファイルの完全な削除など、一部の操作の前に数秒止まるとしています。ただ、どの操作で止まるかの一覧は発表にもヘルプにも無く、止まるのを当てにはできません。公式ヘルプも、送信の前と、見せたくない情報を共有する前は、動きを見ておくよう書いています。</p>
+        <h2 class="text-lg font-bold text-gray-900 mt-12 mb-4">Skydive は、どうやって止める？</h2>
+        <div class="my-6 p-5 bg-gray-50 border border-gray-100 rounded-2xl text-gray-700 leading-[1.8]">
+<p class="font-bold text-gray-900 mb-2">読者の疑問</p>
+<p>「AI が変な所をクリックし始めたら、マウスを動かせば止まるのでは？」</p>
+<p class="mt-2">マウスを動かしても、止まるとは限りません。発表では人の操作が優先されるとしていますが、公式ヘルプは、マウスを動かしても続く操作があると書いています。手を止めると、Skydive がまたポインタを動かすこともあります。</p>
+</div>
+        <p class="mb-6">Skydive が思わぬ所を触り始めたとき、公式ヘルプが挙げる止め方は2つです。Skydive の「停止」を押すか、1秒以内に Esc キーを2回押します。文字の入力欄でカーソルが点滅しているときは、Esc で書きかけの文が消えることがあります。そのときは「停止」を使います。</p>
+        <p class="mb-6">「X」の印では、作業は終わりません。公式ヘルプは、X は Skydive を小さくするだけで、作業を終えるのは「停止」だと書いています。Skydive そのものを閉じるには、画面の下にアプリが並ぶ Dock で、Skydive のアイコンを右クリックして「終了」を選びます。</p>
+        <h2 class="text-lg font-bold text-gray-900 mt-12 mb-4">画面に出ていたものは、記録に残る？</h2>
+        <p class="mb-6">発表によると、Skydive は動いている間、画面全体の映像を AI に送り続けています。公式ヘルプでは、その映像と音声を OpenAI は保存せず、Skydive のデータを AI の学習にも使わないとしています。音を聞けるのは、Skydive が起動していて、聞き取りのモード（マイクをミュートしていない状態）のときだけです。</p>
+        <p class="mb-6">ただし、保存しないのは映像と音声で、発表には残ることがある記録も書かれています。OpenAI の安全確認の仕組みが懸念ありと判断したときは、記録を残すことがあります。残るのは、頼んだ内容の文字起こし、画面に出ていたものの文字の要約、Skydive の操作の記録です。</p>
+        <div class="my-6 p-5 bg-gray-50 border border-gray-100 rounded-2xl text-gray-700 leading-[1.8]">
+<p class="font-bold text-gray-900 mb-2">読者の疑問</p>
+<p>「映像を保存しないなら、何が画面に出ていても同じでは？」</p>
+<p class="mt-2">動いている間、画面の映像は AI に送られています。懸念ありとされたときは、画面に出ていたものが文字の要約として残る場合もあります。お客様の名簿や見積もりのように見せたくないウィンドウは、Skydive に頼む前に閉じておきます。</p>
+</div>
+        <p class="mb-6">もう1つは、チャットの扱いです。Skydive は、ChatGPT や Codex（OpenAI の、プログラムを書かせるサービス）でチャットを開くことがあります。そのチャットを AI の学習に使うかどうかは、ふだんの ChatGPT と同じ設定に従います。ChatGPT Business では、初期設定で会社のデータを学習に使わないと OpenAI は説明しています。</p>
+        <h2 class="text-lg font-bold text-gray-900 mt-12 mb-4">利用枠を使い切ったら、会社のクレジットはどう減る？</h2>
+        <p class="mb-6">利用枠を使い切っても、それだけでは Skydive の作業は止まりません。会社のクレジットを使えれば、そのまま続きます。クレジットを使えなければ、その時点で終わります。</p>
+        <p class="mb-6">利用枠は、同じプランの ChatGPT Work や Codex と共通です。発表では、利用枠をすべて Skydive に使った場合、Business の Premium 席で動かせるのは週におよそ5時間です。利用枠の半分を超えたときと、続けることにまだ同意せずに使い切ったときは、Skydive が続けるかを聞きます。ここで続けるのを選ぶかどうかが、会社のクレジットを使うかの分かれ目です。</p>
+        <p class="mb-6">マイクを許可した Mac では、聞き取りのモードのままだと、話していなくても利用枠が減ります。文字だけで頼むときは、入力欄を広げてマイクのアイコンを押し、ミュートにしておきます。</p>
+        <p class="mb-6">会社のクレジットで続けると、1分あたり50クレジット、1時間で3,000クレジット減ります。減り方は秒単位で、Business の Premium 席で使える速さの設定は「標準」だけです。</p>
+        <p class="mb-6">クレジットの自動購入がオンなら、残りが少なくなるたびに、会社の支払い方法でクレジットが買い足されます。自動購入の月の上限を空欄のままにすると、上限はありません。所有者が「ワークスペース設定」の「請求」（英語の画面では Workspace settings &gt; Billing）で決めておきます。所有者と管理者は、メンバーごとに使えるクレジットの上限も別に決められます。</p>
+        <h2 class="text-lg font-bold text-gray-900 mt-12 mb-4">使わせる前に、会社は何を決めておくのか</h2>
+        <p class="mb-6">ここまでの話を、社員に Skydive を使わせる前の決めごとに直すと、次の3つです。</p>
+        <div class="grid sm:grid-cols-3 gap-3 my-6">
+<div class="rounded-2xl bg-gray-50 p-4"><p class="text-xs font-bold text-emerald-700 mb-1">01 使う人</p><p class="text-sm text-gray-700">Premium 席を誰に渡すかを決める。申請が来たら、何の仕事に使うかを聞いてから渡す</p></div>
+<div class="rounded-2xl bg-emerald-50 p-4"><p class="text-xs font-bold text-emerald-700 mb-1">02 使う Mac</p><p class="text-sm text-gray-700">Skydive を入れてよい Mac と、ログインしたままにしてよいものを決める。文字だけで使うなら、マイクは許可しない</p></div>
+<div class="rounded-2xl bg-gray-50 p-4"><p class="text-xs font-bold text-emerald-700 mb-1">03 使ってよい額</p><p class="text-sm text-gray-700">自動購入の月の上限と、人ごとの上限を決める。利用枠のあと何時間まで使わせるかに、1時間3,000クレジットを掛けて目安にする。続けるかを聞かれたときに選んでよいかも伝える</p></div>
+</div>
+        <p class="mb-6">Premium 席を誰に渡すかと自動購入の月の上限は所有者が、人ごとの上限は所有者と管理者が、設定の画面で決められます。使う Mac は会社が決めても、頼む瞬間に画面に何が出ているかは、その場の人にしか分かりません。だから、始める前に本人が確かめることを5つにまとめ、使う人に渡しておきます。</p>
+        <div class="bg-gray-50 rounded-2xl p-5 my-6">
+<p class="font-bold text-gray-900 mb-2">Skydive を始める前に確かめる5つ</p>
+<ul class="space-y-2 text-gray-700 leading-[1.8]">
+<li>・自分の席が Premium 席で、Mac が macOS 26 以降か</li>
+<li>・名簿・見積もり・管理画面など、見せたくないウィンドウを閉じたか</li>
+<li>・マイクを許可しているなら、文字だけで頼むときにミュートにしたか</li>
+<li>・止めたいときは「停止」か、Esc を1秒以内に2回押せばよいと知っているか</li>
+<li>・送信・削除・値段の変更の前に、自分の目で画面を見るか</li>
+</ul>
+</div>
+        <p class="mb-6">OpenAI は Skydive を、人と並んで作業するものと説明しています。誰が、どの Mac で、いくらまで使うかを先に決めておけば、「席を Premium に替えて」と頼まれたときに、その場で返事ができます。</p>
+        <p class="mb-6">画面の表記や条件は、更新で変わることがあります。この記事は2026年12月18日に確かめた内容です。最新の手順と条件は、記事の最後に挙げた公式ヘルプをご覧ください。</p>
+        <div class="mt-12 p-6 bg-emerald-50 border border-emerald-100 rounded-2xl"><p class="text-sm font-semibold text-emerald-700 mb-2 flex items-center gap-2"><span class="material-icons-outlined text-[18px]">rocket_launch</span>PromnyAIを試してみる</p><p class="text-sm text-gray-700 leading-relaxed mb-4">AI に画面を操作させる前に、まずメールや資料の下書きを頼むところから社内で始めたい方は、サービス資料をご覧ください。PromnyAI はブラウザで使う AI チャットです。管理者がメンバーのアカウントを発行・削除でき、誰がどの AI をどれだけ使ったかを確かめられます。お客様のデータを AI の学習に使いません。</p><div class="flex flex-col sm:flex-row gap-3"><a href="/download.html" class="inline-flex items-center justify-center px-5 py-2.5 bg-white text-emerald-700 text-sm font-semibold rounded-full border border-emerald-200 hover:bg-emerald-100 transition-colors">サービス資料をダウンロード<span class="material-icons-outlined text-[18px] ml-1">download</span></a><a href="/contact.html" class="inline-flex items-center justify-center px-5 py-2.5 bg-emerald-600 text-white text-sm font-semibold rounded-full hover:bg-emerald-700 transition-colors shadow-sm">お問い合わせ<span class="material-icons-outlined text-[18px] ml-1">arrow_forward</span></a></div></div>
+        <div class="mt-12 pt-8 border-t border-gray-100"><p class="text-sm font-bold text-gray-900 mb-3">参考にした公式情報・関連ページ（どれも2026年12月18日に確認）</p><ul class="space-y-2 text-base text-gray-600"><li><a href="https://openai.com/index/meet-skydive" target="_blank" rel="noopener noreferrer" class="text-emerald-600 hover:text-emerald-700 underline">OpenAI：Meet Skydive（2026年12月14日・英語）</a></li><li><a href="https://help.openai.com/ja-jp/articles/20001745" target="_blank" rel="noopener noreferrer" class="text-emerald-600 hover:text-emerald-700 underline">OpenAI ヘルプ：Mac での Skydive の使い方（本文の多くは英語）</a></li><li><a href="https://help.openai.com/en/articles/8542216-managing-members-seat-types-and-roles-in-chatgpt-business" target="_blank" rel="noopener noreferrer" class="text-emerald-600 hover:text-emerald-700 underline">OpenAI ヘルプ：Managing members, seat types, and roles in ChatGPT Business（席の種類と所有者・英語）</a></li><li><a href="https://openai.com/business-data/" target="_blank" rel="noopener noreferrer" class="text-emerald-600 hover:text-emerald-700 underline">OpenAI：Business data privacy, security, and compliance（法人向けのデータの扱い・英語）</a></li><li><a href="/" class="text-emerald-600 hover:text-emerald-700 underline">PromnyAI：トップページ（管理機能）</a></li><li><a href="/security.html" class="text-emerald-600 hover:text-emerald-700 underline">PromnyAI：セキュリティ</a></li><li><a href="/blog/chatgpt-dots-before-connecting.html" class="text-emerald-600 hover:text-emerald-700 underline">関連記事：ChatGPTのdotsとは — 会社のメールやドライブをつなぐ前に決める3つ</a></li><li><a href="/blog/clickfix-fake-chatgpt-ai-entrance.html" class="text-emerald-600 hover:text-emerald-700 underline">関連記事：ClickFix対策 — ChatGPTの偽物の画面から「コマンドを貼り付けて」と誘導される手口と、社内で決める3つの約束</a></li><li><a href="/blog/chatgpt-personal-info-entered.html" class="text-emerald-600 hover:text-emerald-700 underline">関連記事：ChatGPTに個人情報を入れてしまったら — 会話を消す前に書き留める5つと、会社で確かめる先</a></li></ul></div>
+        <div class="mt-16 pt-8 border-t border-gray-100"><a href="/blog/" class="inline-flex items-center text-sm text-emerald-600 hover:text-emerald-700 transition-colors font-medium"><span class="material-icons-outlined text-[18px] mr-1">arrow_back</span>ブログ一覧に戻る</a></div>
+      </article>
+    </div>
+  </main>
+  <footer class="bg-gray-50 border-t border-gray-200 text-gray-500 py-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-6">
+        <div class="flex items-center gap-4">
+          <a href="/"><img src="/promnyai-logo.png" alt="PromnyAI" class="h-6" /></a>
+          <a href="https://x.com/promnyai" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-gray-600 transition-colors" aria-label="X (Twitter)">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+        </div>
+        <div class="flex items-center gap-3">
+          <a href="/docs/" class="inline-flex items-center gap-1.5 px-4 py-2 bg-emerald-50 text-emerald-700 text-sm font-semibold rounded-full border border-emerald-200 hover:bg-emerald-100 transition-colors"><span class="material-icons-outlined text-[16px]">menu_book</span>マニュアル</a>
+          <a href="/blog/" class="inline-flex items-center gap-1.5 px-4 py-2 bg-emerald-50 text-emerald-700 text-sm font-semibold rounded-full border border-emerald-200 hover:bg-emerald-100 transition-colors"><span class="material-icons-outlined text-[16px]">article</span>ブログ</a>
+          <a href="/download.html" class="inline-flex items-center gap-1.5 px-4 py-2 bg-emerald-50 text-emerald-700 text-sm font-semibold rounded-full border border-emerald-200 hover:bg-emerald-100 transition-colors"><span class="material-icons-outlined text-[16px]">download</span>サービス資料</a>
+        </div>
+      </div>
+      <nav class="flex flex-wrap justify-center gap-6 text-sm mt-6">
+        <a href="https://i-styleinc.com/" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-600 transition-colors">運営会社</a>
+        <a href="/security.html" class="hover:text-emerald-600 transition-colors">セキュリティ</a>
+        <a href="/terms.html" class="hover:text-emerald-600 transition-colors">利用規約</a>
+        <a href="/privacy.html" class="hover:text-emerald-600 transition-colors">プライバシーポリシー</a>
+        <a href="/tokushoho.html" class="hover:text-emerald-600 transition-colors">特定商取引法に基づく表記</a>
+        <a href="/contact.html" class="hover:text-emerald-600 transition-colors">お問い合わせ</a>
+      </nav>
+      <div class="mt-8 pt-8 border-t border-gray-200 text-center text-xs text-gray-400">&copy; PromnyAI</div>
+    </div>
+  </footer>
+  <script type="module" src="/src/main.js"></script>
+<script
+  src="https://chatta-bot.com/widget.js"
+  data-api-key="f5dc9053-b3b2-4552-af7a-96e426f8af04"
+  data-color="#e8f1fc"
+  data-position="bottom-right"
+  data-greeting="こんにちは！何かお困りですか？"
+  data-title="プロムくん"
+  data-icon-url="https://gieezyptwfdvenvmcdnh.supabase.co/storage/v1/object/public/avatars/a9250168-be89-4a1f-814d-825ad36b765f/de1b2276-aed7-4d2b-915a-7d2b1347684b/1775025625854.png"
+  async
+></script>
+</body>
+</html>
