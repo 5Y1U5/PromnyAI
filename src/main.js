@@ -55,7 +55,8 @@ const animObserver = new IntersectionObserver((entries) => {
     }
   })
 }, {
-  threshold: 0.1,
+  // 割合で決めると、画面の約10倍より長いかたまり（記事一覧など）が永久に表示されない
+  threshold: 0,
   rootMargin: '0px 0px -40px 0px'
 })
 
