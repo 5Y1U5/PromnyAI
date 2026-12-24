@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" href="/favicon.ico" />
+  <link rel="canonical" href="https://promnyai.com/blog/ai-no-training-settings.html" />
+  <meta property="og:title" content="ChatGPT・Claude・Geminiに学習させない設定 — 会社で切る場所と、切っても残るもの — PromnyAI" />
+  <meta property="og:description" content="ChatGPT・Claude・Geminiに入れた内容をAIの学習に使わせない設定は、場所が3つとも違います。会社向けの契約は、初めの状態では学習に使いません。設定を切っても残る会話と、評価ボタンを押したときの例外を、3社の公式の説明（2026年12月25日確認）から整理します。" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://promnyai.com/blog/ai-no-training-settings.html" />
+  <meta property="og:image" content="https://promnyai.com/og-image.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:site" content="@promnyai" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ChatGPT・Claude・Geminiに学習させない設定 — 会社で切る場所と、切っても残るもの — PromnyAI</title>
+  <meta name="description" content="ChatGPT・Claude・Geminiに入れた内容をAIの学習に使わせない設定は、場所が3つとも違います。会社向けの契約は、初めの状態では学習に使いません。設定を切っても残る会話と、評価ボタンを押したときの例外を、3社の公式の説明（2026年12月25日確認）から整理します。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet" />
+  <style>body{opacity:0}body.loaded{opacity:1;transition:opacity .15s ease-in}</style>
+</head>
+<body class="bg-white text-gray-700 antialiased">
+  <header class="fixed top-0 inset-x-0 z-50 bg-white/80 border-b border-gray-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a href="/" class="flex items-center gap-1.5 sm:gap-2">
+          <img src="/promnyai-logo.png" alt="PromnyAI" class="h-8 sm:h-9" />
+          <span class="text-[10px] sm:text-xs text-gray-400 tracking-wide">プロムニーエーアイ</span>
+        </a>
+        <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-gray-600">
+          <a href="/#features" class="hover:text-emerald-600 transition-colors">機能紹介</a>
+          <a href="/#services" class="hover:text-emerald-600 transition-colors">サービス</a>
+          <a href="/#pricing" class="hover:text-emerald-600 transition-colors">料金プラン</a>
+          <a href="/blog/" class="hover:text-emerald-600 transition-colors">ブログ</a>
+          <a href="/contact.html" class="hover:text-emerald-600 transition-colors">お問い合わせ</a>
+        </nav>
+        <div class="hidden lg:flex items-center gap-3">
+          <a href="https://x.com/promnyai" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-gray-600 transition-colors" aria-label="X (Twitter)">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="https://promnyai.jp/" target="_blank" rel="noopener noreferrer" class="text-sm font-medium text-gray-600 hover:text-emerald-600 transition-colors">ログイン</a>
+          <a href="https://promnyai.jp/apply" class="inline-flex items-center px-5 py-2.5 bg-emerald-600 text-white text-sm font-semibold rounded-full hover:bg-emerald-700 transition-colors shadow-sm">お申し込みはこちら</a>
+        </div>
+        <button id="menu-toggle" class="lg:hidden p-2 text-gray-600" aria-label="メニュー">
+          <span class="material-icons-outlined text-[28px]">menu</span>
+        </button>
+      </div>
+      <div id="mobile-menu" class="mobile-menu lg:hidden bg-white border-b border-gray-100">
+        <nav class="flex flex-col gap-4 py-6 text-sm font-medium text-gray-600">
+          <a href="/#features">機能紹介</a>
+          <a href="/#services">サービス</a>
+          <a href="/#pricing">料金プラン</a>
+          <a href="/blog/">ブログ</a>
+          <a href="/contact.html">お問い合わせ</a>
+          <hr class="border-gray-100" />
+          <a href="https://promnyai.jp/" target="_blank" rel="noopener noreferrer" class="text-center">ログイン</a>
+          <a href="https://promnyai.jp/apply" class="inline-flex items-center justify-center px-5 py-2.5 bg-emerald-600 text-white rounded-full font-semibold">お申し込みはこちら</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="pt-28 pb-20 sm:pt-36 sm:pb-28">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6">
+      <div class="fade-in visible mb-10">
+        <span class="section-label">Blog / AI活用の注意点</span>
+        <h1 class="mt-4 text-3xl sm:text-4xl font-extrabold text-gray-900 leading-tight">ChatGPT・Claude・Geminiに学習させない設定 — 会社で切る場所と、切っても残るもの</h1>
+        <p class="mt-6 text-xs text-gray-400">2026-12-25</p>
+      </div>
+      <article class="fade-in visible text-base text-gray-600 leading-[1.8]">
+        <p class="mb-6">「うちの見積もりを ChatGPT に入れても、学習に使われませんか」。社員にそう聞かれたら、まず、どのアカウントで開いているかを確かめます。ChatGPT Business のような会社向けの契約なら、初めの状態では学習に使われません。無料版や Plus などの個人向けなら、今日のうちに、学習に使わせない設定へ切り替えてもらいます。</p>
+        <p class="mb-6">以下、その切り替えを「学習を切る」と書きます。切る場所は、ChatGPT・Claude・Gemini で3つとも違います。切っても会話は残り、学習に使われる例外もあります。</p>
+        <p class="mb-6">ボタンの名前と条件は、私たちが2026年12月25日に、3つの AI の公式の説明を読み直して確かめたものです。画面の操作まではしていないので、実際の表示と違うことがあります。</p>
+        <div class="bg-emerald-50 rounded-2xl p-5 my-6">
+<p class="font-bold text-emerald-900 mb-2">この記事の結論</p>
+<ul class="text-gray-700 leading-[1.9] space-y-1">
+<li>1. 会社向けの契約は、3つとも初めの状態では学習に使わない</li>
+<li>2. 個人向けは、3つとも設定で学習を切れる</li>
+<li>3. 評価ボタンを押した会話は、別の扱いになることがある。見せたくない情報は、設定を切っても入れない</li>
+</ul>
+</div>
+        <h2 class="text-lg font-bold text-gray-900 mt-12 mb-4">「学習させない」と「残らない」は、どう違うのか</h2>
+        <p class="mb-6">AI の「学習」は、入れた内容を、AI そのものを改良する材料に使うことです。「残る」は、会話の記録を、提供元の会社が持っていることです。学習を切る設定は、会話を消す設定ではありません。安全の確認など、学習以外の目的で会話が使われることも、この設定では止まりません。</p>
+        <p class="mb-6">たとえば ChatGPT で学習を切っても、保存されているチャットは履歴に残ったままです。見積もりの金額を入れてよいか迷う場面では、学習に使われるかと、いつまで残るかを、別々に確かめます。</p>
+        <h2 class="text-lg font-bold text-gray-900 mt-12 mb-4">個人向けの ChatGPT・Claude・Gemini は、どこで切るのか</h2>
+        <p class="mb-6">学習を切る場所と、初めの状態です。</p>
+        <div class="overflow-x-auto my-6">
+<table class="w-full text-sm text-left border border-gray-200">
+<thead class="bg-gray-50 text-gray-900"><tr><th class="p-3 border-b border-gray-200">AI（個人向け）と初めの状態</th><th class="p-3 border-b border-gray-200">切る場所</th></tr></thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-100">ChatGPT（無料・Plus・Pro）<br>初めは学習に使う</td><td class="p-3 border-b border-gray-100">「設定」→「データコントロール」→「すべての人のためにモデルを改善する」をオフ</td></tr>
+<tr><td class="p-3 border-b border-gray-100">Claude（Free・Pro・Max）<br>本人が許可すると使う</td><td class="p-3 border-b border-gray-100">「設定」→「プライバシー」→「AIモデルの改善を支援する」をオフ</td></tr>
+<tr><td class="p-3">Gemini（個人の Google アカウント）<br>初めは学習に使う（18歳以上）</td><td class="p-3">パソコンで gemini.google.com を開き、画面の下の設定アイコンから「Gemini の履歴」へ進む。「テキストや添付ファイルを含むチャット コンテンツ」のチェックを外し、「オフにする」を押す</td></tr>
+</tbody>
+</table>
+</div>
+        <p class="mb-6">表の項目が見当たらないとき、目印は「データ管理」「モデルの改善」「チャット コンテンツ」という言葉です。</p>
+        <p class="mb-6">ChatGPT は、ログインして切れば、パソコンにもスマホにも効きます。声で使う人は、音声の共有が別の項目なので、そちらも見ます。Claude と Gemini は、スマホのアプリにも同じ項目があります。Gemini は、履歴を残したまま、学習だけを切れます。</p>
+        <p class="mb-6">ChatGPT と Gemini で学習に使われなくなるのは、切ったあとの新しい会話です。Claude は、切る前の会話も、これからの学習には使わないとしています。ただし、すでに始まった学習や、学習を終えた AI に使われた分は、取り消せません。</p>
+        <h2 class="text-lg font-bold text-gray-900 mt-12 mb-4">切ったのに学習に使われるのは、どんなときか</h2>
+        <div class="my-6 p-5 bg-gray-50 border border-gray-100 rounded-2xl text-gray-700 leading-[1.8]">
+<p class="font-bold text-gray-900 mb-2">読者の疑問</p>
+<p>「良い答えだったので、親指のマークを押しただけ。それも学習に関係あるのか」</p>
+<p class="mt-2">個人向けの ChatGPT では、関係があります。回答に「良い」「良くない」の評価を付けると、学習を切っていても、その会話の全体が学習に使われることがあります。評価した1つの答えだけではありません。</p>
+</div>
+        <p class="mb-6">個人向けの Claude も、評価を送ると、会話の全体を最大5年保存し、学習に使う可能性があるとしています。Gemini も、評価や意見（フィードバック）を送った会話は、切っていても学習に使われることがあります。</p>
+        <p class="mb-6">評価を押さなくても、使われる場合はあります。Claude は、安全の確認で問題ありとされた会話を、安全対策の改善に使うことがあり、そのための AI の学習も含むとしています。</p>
+        <p class="mb-6">ここまでは、個人向けの話です。会社向けの契約では、評価を送った会話の扱いがサービスごとに違います。</p>
+        <div class="overflow-x-auto my-6">
+<table class="w-full text-sm text-left border border-gray-200">
+<thead class="bg-gray-50 text-gray-900"><tr><th class="p-3 border-b border-gray-200">AI（会社向け）</th><th class="p-3 border-b border-gray-200">評価を送った会話</th></tr></thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-100">ChatGPT Business・Enterprise</td><td class="p-3 border-b border-gray-100">会社が学習への利用を許可していなければ、学習に使わない</td></tr>
+<tr><td class="p-3 border-b border-gray-100">Claude の Team・Enterprise</td><td class="p-3 border-b border-gray-100">学習に使うことがある</td></tr>
+<tr><td class="p-3">Google Workspace（会社で契約する Google）の Gemini</td><td class="p-3">サービスの改善には使うが、Workspace の AI そのものの学習には使わない</td></tr>
+</tbody>
+</table>
+</div>
+        <p class="mb-6">Claude の Team・Enterprise では、会社の契約を管理する人（所有者）が評価ボタンを止められます。場所は、組織の設定の「Data and Privacy」にある「Rate chats」（チャットの評価）です。Google Workspace の扱いは、公式の説明の対象になっているプランの場合です。</p>
+        <h2 class="text-lg font-bold text-gray-900 mt-12 mb-4">設定を切ったあと、会話はいつまで残るのか</h2>
+        <p class="mb-6">個人向けの契約で、学習を切ったあとに会話が残る期間は次のとおりです。</p>
+        <div class="overflow-x-auto my-6">
+<table class="w-full text-sm text-left border border-gray-200">
+<thead class="bg-gray-50 text-gray-900"><tr><th class="p-3 border-b border-gray-200">AI（個人向け）</th><th class="p-3 border-b border-gray-200">残る期間</th></tr></thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-100">ChatGPT</td><td class="p-3 border-b border-gray-100">自分で消すまで。消すと30日以内に削除する予定</td></tr>
+<tr><td class="p-3 border-b border-gray-100">Claude</td><td class="p-3 border-b border-gray-100">自分で消すまで。消すと30日以内に削除</td></tr>
+<tr><td class="p-3">Gemini</td><td class="p-3">18か月で自動的に削除（期間は変えられる）。学習とは別に、履歴そのものをオフにしても2か月ほど残る</td></tr>
+</tbody>
+</table>
+</div>
+        <p class="mb-6">ChatGPT の「一時チャット」は、保存しないかぎり、履歴に出ず、学習にも使われません。それでも、安全のために最長30日残ることがあります。見積書などを添付したときは、会話を消しても、ファイルが「ライブラリ」などに残ることがあります。残っていれば、そちらからも消します。</p>
+        <div class="my-6 p-5 bg-gray-50 border border-gray-100 rounded-2xl text-gray-700 leading-[1.8]">
+<p class="font-bold text-gray-900 mb-2">読者の疑問</p>
+<p>「履歴を消せば、提供元にも何も残らないのでは？」</p>
+<p class="mt-2">3つとも、安全や法律上の理由などで残る例外があります。なかでも Gemini は、学習を切っていても、人が会話の一部を確認し、サービスの改善や安全のために使うことがあります。確認されたチャットは、履歴を消しても最長3年残ります。Google も、確認する人に見られて困る機密情報は入力しないよう書いています。</p>
+</div>
+        <p class="mb-6">会社向けの契約では、残る期間を会社の側で決められるサービスもあります。ChatGPT Business・Enterprise と Workspace の Gemini、Claude の Enterprise です。Claude の Team は、自分で消すまで残り、消すと30日以内に削除されます。</p>
+        <p class="mb-6">AI のサービスを選ぶときは、「学習に使わない」の一文だけで決めず、残る期間の説明も探してください。たとえば、複数の AI を1つの画面で使える私たちの PromnyAI も、お客様のデータを AI の学習に使いません。それでも、AI の提供元が、不正利用の監視などのために、入れた内容と答えを一定期間保存する場合があります。</p>
+        <h2 class="text-lg font-bold text-gray-900 mt-12 mb-4">会社向けの契約があれば、社員は何もしなくてよいのか</h2>
+        <p class="mb-6">会社向けの契約があっても、社員がすることは2つ残ります。1つは、会社のアカウントで開いているかを確かめることです。急いでいるときに自分の無料アカウントで ChatGPT を開けば、その会話は個人向けの扱いです。どちらか分からなければ、会社の契約を管理している人に聞きます。</p>
+        <p class="mb-6">もう1つは、評価ボタンの扱いです。Claude の Team・Enterprise を使っていて、会社が評価ボタンを止めていないなら、押さないと決めておきます。</p>
+        <p class="mb-6">仕事用の Google アカウントで Gemini を使っているなら、履歴の設定は会社の管理者が決めています。自分で切る必要があるかと、契約しているプランが会社向けの扱いかどうかは、管理者に聞いてください。</p>
+        <h2 class="text-lg font-bold text-gray-900 mt-12 mb-4">学習させないために、社内で今日決める3つ</h2>
+        <div class="grid sm:grid-cols-3 gap-3 my-6">
+<div class="rounded-2xl bg-gray-50 p-4"><p class="text-xs font-bold text-emerald-700 mb-1">01 使うアカウント</p><p class="text-sm text-gray-700">仕事で使ってよい AI と、そのアカウントを決める。会社の契約があるなら、個人のアカウントでは使わない</p></div>
+<div class="rounded-2xl bg-emerald-50 p-4"><p class="text-xs font-bold text-emerald-700 mb-1">02 設定と評価</p><p class="text-sm text-gray-700">個人のアカウントを認めるなら、学習を切る日を決め、終わった人から知らせてもらう。評価ボタンは押さないと決める</p></div>
+<div class="rounded-2xl bg-gray-50 p-4"><p class="text-xs font-bold text-emerald-700 mb-1">03 入れない情報</p><p class="text-sm text-gray-700">名簿・見積もり・契約書のように、入れないものを具体的な名前で決める</p></div>
+</div>
+        <p class="mb-6">「学習させないように気をつけて」だけでは、社員はどの画面で何をすればよいか分かりません。切る場所まで書いた短い文を送ります。会社向けの契約がまだ無く、個人のアカウントを仕事で使うのを認めている会社なら、次の文面を自社の言葉に直して使えます。ほかにも入れたくない書類があれば、最後の行に名前を足してください。</p>
+        <div class="bg-gray-50 rounded-2xl p-5 my-6">
+<p class="font-bold text-gray-900 mb-2">社員に送る文面の例</p>
+<ul class="space-y-2 text-gray-700 leading-[1.8]">
+<li>・仕事で使ってよい AI は、ChatGPT・Claude・Gemini の3つです</li>
+<li>・個人のアカウントを仕事で使う人は、今日中に、会話を AI の学習に使わせない設定にしてください。終わったら知らせてください（会話の中身は見せなくてかまいません）。変えたくない人は、仕事では使わずに相談してください</li>
+<li>・ChatGPT：「設定」→「データコントロール」（または「データ管理」）→「すべての人のためにモデルを改善する」をオフ</li>
+<li>・Claude：「設定」→「プライバシー」→「AIモデルの改善を支援する」をオフ</li>
+<li>・Gemini：「Gemini の履歴」で「テキストや添付ファイルを含むチャット コンテンツ」のチェックを外す。履歴そのものはオフにしなくてよい</li>
+<li>・回答に付ける評価（親指のマーク）は押さないでください</li>
+<li>・お客様の名前・見積もりの金額・契約書は、設定を切っていても入れないでください</li>
+</ul>
+</div>
+        <p class="mb-6">すでにお客様の情報を入れてしまった人がいたら、設定を切るより先に、何を入れたかを書き留めます。手順は「<a href="/blog/chatgpt-personal-info-entered.html" class="text-emerald-600 hover:text-emerald-700 underline">ChatGPTに個人情報を入れてしまったら</a>」にまとめています。</p>
+        <p class="mb-6">画面の表記や条件は、変わることがあります。文面を送る前に、記事の最後に挙げた公式の説明を開き、設定の場所の名前が今も同じかを確かめてください。</p>
+        <div class="mt-12 p-6 bg-emerald-50 border border-emerald-100 rounded-2xl"><p class="text-sm font-semibold text-emerald-700 mb-2 flex items-center gap-2"><span class="material-icons-outlined text-[18px]">rocket_launch</span>PromnyAIを試してみる</p><p class="text-sm text-gray-700 leading-relaxed mb-4">社員が使う AI のアカウントを、会社でまとめて管理したい方は、サービス資料をご覧ください。PromnyAI は、ChatGPT・Claude・Gemini などを1つの画面で使えるサービスです。アカウントの発行と削除は管理者が行い、お客様のデータを AI の学習に使いません。</p><div class="flex flex-col sm:flex-row gap-3"><a href="/download.html" class="inline-flex items-center justify-center px-5 py-2.5 bg-white text-emerald-700 text-sm font-semibold rounded-full border border-emerald-200 hover:bg-emerald-100 transition-colors">サービス資料をダウンロード<span class="material-icons-outlined text-[18px] ml-1">download</span></a><a href="/contact.html" class="inline-flex items-center justify-center px-5 py-2.5 bg-emerald-600 text-white text-sm font-semibold rounded-full hover:bg-emerald-700 transition-colors shadow-sm">お問い合わせ<span class="material-icons-outlined text-[18px] ml-1">arrow_forward</span></a></div></div>
+        <div class="mt-12 pt-8 border-t border-gray-100"><p class="text-sm font-bold text-gray-900 mb-3">参考にした公式情報・関連ページ（公式情報はどれも2026年12月25日に確認）</p><ul class="space-y-2 text-base text-gray-600"><li><a href="https://help.openai.com/ja-jp/articles/7730893" target="_blank" rel="noopener noreferrer" class="text-emerald-600 hover:text-emerald-700 underline">OpenAI ヘルプ：ChatGPT のデータ管理（個人向けの設定）</a></li><li><a href="https://help.openai.com/ja-jp/articles/5722486" target="_blank" rel="noopener noreferrer" class="text-emerald-600 hover:text-emerald-700 underline">OpenAI ヘルプ：モデルのパフォーマンスを向上させるためのデータの使用方法（会社向けの扱いと、評価を送った会話）</a></li><li><a href="https://help.openai.com/ja-jp/articles/8983778" target="_blank" rel="noopener noreferrer" class="text-emerald-600 hover:text-emerald-700 underline">OpenAI ヘルプ：ChatGPT でのチャットとファイルの保持</a></li><li><a href="https://openai.com/enterprise-privacy/" target="_blank" rel="noopener noreferrer" class="text-emerald-600 hover:text-emerald-700 underline">OpenAI：Enterprise privacy（会社向けの契約で残る期間・英語）</a></li><li><a href="https://privacy.claude.com/ja/articles/12109829" target="_blank" rel="noopener noreferrer" class="text-emerald-600 hover:text-emerald-700 underline">Anthropic：モデル改善のプライバシー設定を変更するにはどうすればよいですか？（個人向け）</a></li><li><a href="https://privacy.claude.com/ja/articles/10023580" target="_blank" rel="noopener noreferrer" class="text-emerald-600 hover:text-emerald-700 underline">Anthropic：私のデータはモデルトレーニングに使用されていますか？（個人向け）</a></li><li><a href="https://privacy.claude.com/ja/articles/10023548" target="_blank" rel="noopener noreferrer" class="text-emerald-600 hover:text-emerald-700 underline">Anthropic：あなたのデータはどのくらいの期間保存されますか？（個人向け）</a></li><li><a href="https://privacy.claude.com/en/articles/7996868" target="_blank" rel="noopener noreferrer" class="text-emerald-600 hover:text-emerald-700 underline">Anthropic：Is my data used for model training?（会社向け・英語）</a></li><li><a href="https://privacy.claude.com/en/articles/7996866" target="_blank" rel="noopener noreferrer" class="text-emerald-600 hover:text-emerald-700 underline">Anthropic：How long do you store my organization’s data?（会社向けの契約で残る期間・英語）</a></li><li><a href="https://privacy.claude.com/en/articles/10440198" target="_blank" rel="noopener noreferrer" class="text-emerald-600 hover:text-emerald-700 underline">Anthropic：Configure custom data retention controls for Enterprise plans（Enterprise で期間を決める設定・英語）</a></li><li><a href="https://support.google.com/gemini/answer/13278892?hl=ja" target="_blank" rel="noopener noreferrer" class="text-emerald-600 hover:text-emerald-700 underline">Google：Gemini アプリの履歴を管理、削除する（個人向け）</a></li><li><a href="https://support.google.com/gemini/answer/13594961?hl=ja" target="_blank" rel="noopener noreferrer" class="text-emerald-600 hover:text-emerald-700 underline">Google：Gemini アプリのプライバシー ハブ（個人向け）</a></li><li><a href="https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub?hl=ja" target="_blank" rel="noopener noreferrer" class="text-emerald-600 hover:text-emerald-700 underline">Google：Google Workspace の生成 AI に関するプライバシー ハブ（会社向け）</a></li><li><a href="/security.html" class="text-emerald-600 hover:text-emerald-700 underline">PromnyAI：セキュリティ（AI の提供元に残る期間）</a></li><li><a href="/blog/chatgpt-personal-info-entered.html" class="text-emerald-600 hover:text-emerald-700 underline">関連記事：ChatGPTに個人情報を入れてしまったら — 会話を消す前に書き留める5つと、会社で確かめる先</a></li><li><a href="/blog/copilot-claude-data-location.html" class="text-emerald-600 hover:text-emerald-700 underline">関連記事：Microsoft CopilotのClaude設定とデータの保存先 — 処理の場所と委託先の確かめ方</a></li><li><a href="/blog/company-info-ai-boundaries.html" class="text-emerald-600 hover:text-emerald-700 underline">関連記事：AIに会社情報を入れる前に決める3つの境界線</a></li></ul></div>
+        <div class="mt-16 pt-8 border-t border-gray-100"><a href="/blog/" class="inline-flex items-center text-sm text-emerald-600 hover:text-emerald-700 transition-colors font-medium"><span class="material-icons-outlined text-[18px] mr-1">arrow_back</span>ブログ一覧に戻る</a></div>
+      </article>
+    </div>
+  </main>
+  <footer class="bg-gray-50 border-t border-gray-200 text-gray-500 py-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-6">
+        <div class="flex items-center gap-4">
+          <a href="/"><img src="/promnyai-logo.png" alt="PromnyAI" class="h-6" /></a>
+          <a href="https://x.com/promnyai" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-gray-600 transition-colors" aria-label="X (Twitter)">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+        </div>
+        <div class="flex items-center gap-3">
+          <a href="/docs/" class="inline-flex items-center gap-1.5 px-4 py-2 bg-emerald-50 text-emerald-700 text-sm font-semibold rounded-full border border-emerald-200 hover:bg-emerald-100 transition-colors"><span class="material-icons-outlined text-[16px]">menu_book</span>マニュアル</a>
+          <a href="/blog/" class="inline-flex items-center gap-1.5 px-4 py-2 bg-emerald-50 text-emerald-700 text-sm font-semibold rounded-full border border-emerald-200 hover:bg-emerald-100 transition-colors"><span class="material-icons-outlined text-[16px]">article</span>ブログ</a>
+          <a href="/download.html" class="inline-flex items-center gap-1.5 px-4 py-2 bg-emerald-50 text-emerald-700 text-sm font-semibold rounded-full border border-emerald-200 hover:bg-emerald-100 transition-colors"><span class="material-icons-outlined text-[16px]">download</span>サービス資料</a>
+        </div>
+      </div>
+      <nav class="flex flex-wrap justify-center gap-6 text-sm mt-6">
+        <a href="https://i-styleinc.com/" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-600 transition-colors">運営会社</a>
+        <a href="/security.html" class="hover:text-emerald-600 transition-colors">セキュリティ</a>
+        <a href="/terms.html" class="hover:text-emerald-600 transition-colors">利用規約</a>
+        <a href="/privacy.html" class="hover:text-emerald-600 transition-colors">プライバシーポリシー</a>
+        <a href="/tokushoho.html" class="hover:text-emerald-600 transition-colors">特定商取引法に基づく表記</a>
+        <a href="/contact.html" class="hover:text-emerald-600 transition-colors">お問い合わせ</a>
+      </nav>
+      <div class="mt-8 pt-8 border-t border-gray-200 text-center text-xs text-gray-400">&copy; PromnyAI</div>
+    </div>
+  </footer>
+  <script type="module" src="/src/main.js"></script>
+<script
+  src="https://chatta-bot.com/widget.js"
+  data-api-key="f5dc9053-b3b2-4552-af7a-96e426f8af04"
+  data-color="#e8f1fc"
+  data-position="bottom-right"
+  data-greeting="こんにちは！何かお困りですか？"
+  data-title="プロムくん"
+  data-icon-url="https://gieezyptwfdvenvmcdnh.supabase.co/storage/v1/object/public/avatars/a9250168-be89-4a1f-814d-825ad36b765f/de1b2276-aed7-4d2b-915a-7d2b1347684b/1775025625854.png"
+  async
+></script>
+</body>
+</html>
