@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" href="/favicon.ico" />
+  <link rel="canonical" href="https://promnyai.com/docs/chat-memory.html" />
+  <meta property="og:title" content="チャットが覚えていること — マニュアル — PromnyAI" />
+  <meta property="og:description" content="PromnyAIのチャットが覚えた仕事や文章の好みを、見る・直す・消す・止める方法と、覚えない会話の使い方を解説します。" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://promnyai.com/docs/chat-memory.html" />
+  <meta property="og:image" content="https://promnyai.com/og-image.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:site" content="@promnyai" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>チャットが覚えていること — マニュアル — PromnyAI</title>
+  <meta name="description" content="PromnyAIのチャットが覚えた仕事や文章の好みを、見る・直す・消す・止める方法と、覚えない会話の使い方を解説します。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet" />
+  <style>body{opacity:0}body.loaded{opacity:1;transition:opacity .15s ease-in}</style>
+</head>
+<body class="bg-white text-gray-700 antialiased">
+  <header class="fixed top-0 inset-x-0 z-50 bg-white/80 border-b border-gray-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a href="/" class="flex items-center gap-1.5 sm:gap-2">
+          <img src="/promnyai-logo.png" alt="PromnyAI" class="h-8 sm:h-9" />
+          <span class="text-[10px] sm:text-xs text-gray-400 tracking-wide">プロムニーエーアイ</span>
+        </a>
+        <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-gray-600">
+          <a href="/#features" class="hover:text-emerald-600 transition-colors">機能紹介</a>
+          <a href="/#services" class="hover:text-emerald-600 transition-colors">サービス</a>
+          <a href="/#pricing" class="hover:text-emerald-600 transition-colors">料金プラン</a>
+          <a href="/blog/" class="hover:text-emerald-600 transition-colors">ブログ</a>
+          <a href="/contact.html" class="hover:text-emerald-600 transition-colors">お問い合わせ</a>
+        </nav>
+        <div class="hidden lg:flex items-center gap-3">
+          <a href="https://x.com/promnyai" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-gray-600 transition-colors" aria-label="X (Twitter)">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="https://promnyai.jp/" target="_blank" rel="noopener noreferrer" class="text-sm font-medium text-gray-600 hover:text-emerald-600 transition-colors">ログイン</a>
+          <a href="https://promnyai.jp/apply" class="inline-flex items-center px-5 py-2.5 bg-emerald-600 text-white text-sm font-semibold rounded-full hover:bg-emerald-700 transition-colors shadow-sm">お申し込みはこちら</a>
+        </div>
+        <button id="menu-toggle" class="lg:hidden p-2 text-gray-600" aria-label="メニュー">
+          <span class="material-icons-outlined text-[28px]">menu</span>
+        </button>
+      </div>
+      <div id="mobile-menu" class="mobile-menu lg:hidden bg-white border-b border-gray-100">
+        <nav class="flex flex-col gap-4 py-6 text-sm font-medium text-gray-600">
+          <a href="/#features">機能紹介</a>
+          <a href="/#services">サービス</a>
+          <a href="/#pricing">料金プラン</a>
+          <a href="/blog/">ブログ</a>
+          <a href="/contact.html">お問い合わせ</a>
+          <hr class="border-gray-100" />
+          <a href="https://promnyai.jp/" target="_blank" rel="noopener noreferrer" class="text-center">ログイン</a>
+          <a href="https://promnyai.jp/apply" class="inline-flex items-center justify-center px-5 py-2.5 bg-emerald-600 text-white rounded-full font-semibold">お申し込みはこちら</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="pt-28 pb-20 sm:pt-36 sm:pb-28">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6">
+      <div class="fade-in mb-10">
+        <span class="section-label">Manual / Chat</span>
+        <h1 class="mt-4 text-3xl sm:text-4xl font-extrabold text-gray-900">チャットが覚えていること</h1>
+        <p class="mt-4 text-sm text-gray-500 leading-relaxed">仕事や文章の好みを覚えて、次の会話から使う</p>
+      </div>
+      <div class="fade-in">
+
+        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">このマニュアルでできること</h2>
+        <p class="text-base text-gray-600 leading-[1.8] mb-4">「美容室の店長です」「文章は短めにしてください」のような前提を、毎回伝え直さなくて済みます。チャットで話したお仕事や文章の好みを、PromnyAIが自動で覚えるためです。覚えた内容を見られるのは、あなただけです。</p>
+        <p class="text-base text-gray-600 leading-[1.8] mb-4">ここでは、覚えた内容を見る・直す・消す・止める方法と、覚えない会話の使い方を説明します。</p>
+        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">覚えること、覚えないこと</h2>
+        <ul class="space-y-3 text-base text-gray-600 mb-4">
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">check</span><span><strong class="font-semibold text-gray-900">覚えること</strong>：あなたのお仕事や役割、文章の長さや書き方の好みなど。例は「美容室の店長をしています」「文章は短めが好みです」です。</span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">block</span><span><strong class="font-semibold text-gray-900">覚えないようにしていること</strong>：あなたのお客様や同僚の名前・連絡先、健康のこと、口座番号やパスワード。もし入っていたら、下の「覚えた内容を見る・直す・消す」の手順で消してください。</span></li>
+        </ul>
+        <p class="text-base text-gray-600 leading-[1.8] mb-4">覚えるのは、文章のAIとのチャットだけです。画像を作るAI、資料と会話をまとめる「ハブ」、以前からある「これまでのボット」では、覚えることも使うこともしません。</p>
+        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">覚えた時の知らせ</h2>
+        <p class="text-base text-gray-600 leading-[1.8] mb-4">新しく覚えると、答えの下に「覚えました」と内容が出ます。違っていたら、その場で「取り消す」を押してください。「一覧を見る」を押すと、覚えた内容の画面が開きます。</p>
+        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">覚えた内容を見る・直す・消す</h2>
+        <ol class="space-y-3 text-base text-gray-600 mb-6 list-decimal pl-5 marker:text-emerald-500 marker:font-bold">
+          <li>PromnyAIにログインする</li>
+          <li>左の列の下にある自分の名前を押し、「覚えていること」を選ぶ（スマホでは、画面上の「メニューを開く」ボタンから開きます）</li>
+          <li>直す時は鉛筆、消す時はごみ箱の印を押す。全部消す時は「すべて消す」を押す</li>
+        </ol>
+        <p class="text-base text-gray-600 leading-[1.8] mb-4">覚えられるのは40件までです。いっぱいになると、古いものから外れます。消した内容は元に戻せません。会話を消しても、覚えた内容は残ります。覚えた内容も消したい時は、この画面で消してください。</p>
+        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">全部止める</h2>
+        <p class="text-base text-gray-600 leading-[1.8] mb-4">同じ画面の「話したことを覚えて使う」をオフにすると、覚えるのも使うのも止まります。覚えた内容は残るので、オンに戻すとまた使えます。</p>
+        <p class="text-base text-gray-600 leading-[1.8] mb-4">何人かで同じログインを使っている時は、ほかの人の好みが混ざります。オフにして使ってください。</p>
+        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">この会話だけ覚えさせない</h2>
+        <p class="text-base text-gray-600 leading-[1.8] mb-4">最初のメッセージを送る前に、入力欄の「覚えない会話」のボタンを押します（パソコンでは、会話の途中からでも切り替えられます）。その会話では、覚えたことを使わず、新しく覚えることもしません。一度送った後は、その会話を「覚える」に戻せません。戻したい時は、新しい会話を始めてください。</p>
+        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">自社情報も、チャットで使われます</h2>
+        <p class="text-base text-gray-600 leading-[1.8] mb-4"><a href="/docs/ai-knowledge.html" class="text-emerald-600 hover:text-emerald-700 underline">自社情報・AI学習</a>に書いた会社の基本やサービスと料金は、チャットの答えにも使われます。質問に近い部分を選んで渡します。「メンバー」の項目は、チャットでは使いません。</p>
+        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">使うトークン</h2>
+        <p class="text-base text-gray-600 leading-[1.8] mb-4">トークンは、AIを使った量を表す単位です。覚えるために、1回のやり取りごとに約100〜450トークンを使います（目安です。続けて話している間は少なく、しばらくあけた最初の1回は多めです）。覚えた内容や自社情報を読む分も、1回に使うトークンに入り、登録した自社情報が多いほど増えます。覚えない会話と、全部止めている時は、覚える分と覚えた内容を読む分はかかりません。自社情報を読む分はかかります。</p>
+        <h2 class="text-lg font-bold text-gray-900 mt-10 mb-4">次に読む</h2>
+        <ul class="space-y-3 text-base text-gray-600 mb-4">
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">arrow_forward</span><span><a href="/docs/ai-knowledge.html" class="text-emerald-600 hover:text-emerald-700 underline">自社情報・AI学習の使い方 — 会社の情報をAIに読ませる</a></span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">arrow_forward</span><span><a href="/docs/token-management.html" class="text-emerald-600 hover:text-emerald-700 underline">トークン管理 — 残りの確認と追加購入</a></span></li>
+          <li class="flex items-start gap-2"><span class="material-icons-outlined text-emerald-500 text-[16px] mt-0.5">arrow_forward</span><span><a href="/security.html" class="text-emerald-600 hover:text-emerald-700 underline">セキュリティへの取り組み</a></span></li>
+        </ul>
+        <div class="mt-16 pt-8 border-t border-gray-100">
+          <a href="/docs/" class="inline-flex items-center text-sm text-emerald-600 hover:text-emerald-700 transition-colors font-medium">
+            <span class="material-icons-outlined text-[18px] mr-1">arrow_back</span>
+            マニュアルトップに戻る
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </main>
+  <footer class="bg-gray-50 border-t border-gray-200 text-gray-500 py-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-6">
+        <div class="flex items-center gap-4">
+          <a href="/"><img src="/promnyai-logo.png" alt="PromnyAI" class="h-6" /></a>
+          <a href="https://x.com/promnyai" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-gray-600 transition-colors" aria-label="X (Twitter)">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+        </div>
+        <div class="flex items-center gap-3">
+          <a href="/docs/" class="inline-flex items-center gap-1.5 px-4 py-2 bg-emerald-50 text-emerald-700 text-sm font-semibold rounded-full border border-emerald-200 hover:bg-emerald-100 transition-colors">
+            <span class="material-icons-outlined text-[16px]">menu_book</span>
+            マニュアル
+          </a>
+          <a href="/blog/" class="inline-flex items-center gap-1.5 px-4 py-2 bg-emerald-50 text-emerald-700 text-sm font-semibold rounded-full border border-emerald-200 hover:bg-emerald-100 transition-colors">
+            <span class="material-icons-outlined text-[16px]">article</span>
+            ブログ
+          </a>
+          <a href="/download.html" class="inline-flex items-center gap-1.5 px-4 py-2 bg-emerald-50 text-emerald-700 text-sm font-semibold rounded-full border border-emerald-200 hover:bg-emerald-100 transition-colors">
+            <span class="material-icons-outlined text-[16px]">download</span>
+            サービス資料
+          </a>
+        </div>
+      </div>
+      <nav class="flex flex-wrap justify-center gap-6 text-sm mt-6">
+        <a href="https://i-styleinc.com/" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-600 transition-colors">運営会社</a>
+        <a href="/security.html" class="hover:text-emerald-600 transition-colors">セキュリティ</a>
+        <a href="/terms.html" class="hover:text-emerald-600 transition-colors">利用規約</a>
+        <a href="/privacy.html" class="hover:text-emerald-600 transition-colors">プライバシーポリシー</a>
+        <a href="/tokushoho.html" class="hover:text-emerald-600 transition-colors">特定商取引法に基づく表記</a>
+        <a href="/contact.html" class="hover:text-emerald-600 transition-colors">お問い合わせ</a>
+      </nav>
+      <div class="mt-8 pt-8 border-t border-gray-200 text-center text-xs text-gray-400">&copy; PromnyAI</div>
+    </div>
+  </footer>
+  <script type="module" src="/src/main.js"></script>
+<script
+  src="https://chatta-bot.com/widget.js"
+  data-api-key="f5dc9053-b3b2-4552-af7a-96e426f8af04"
+  data-color="#e8f1fc"
+  data-position="bottom-right"
+  data-greeting="こんにちは！何かお困りですか？"
+  data-title="プロムくん"
+  data-icon-url="https://gieezyptwfdvenvmcdnh.supabase.co/storage/v1/object/public/avatars/a9250168-be89-4a1f-814d-825ad36b765f/de1b2276-aed7-4d2b-915a-7d2b1347684b/1775025625854.png"
+  async
+></script>
+</body>
+</html>

@@ -21,6 +21,7 @@ export default defineConfig({
         'docs-email-reply': resolve(__dirname, 'docs/email-reply.html'),
         'docs-review-reply': resolve(__dirname, 'docs/review-reply.html'),
         'docs-token-management': resolve(__dirname, 'docs/token-management.html'),
+        'docs-chat-memory': resolve(__dirname, 'docs/chat-memory.html'),
         'docs-hub': resolve(__dirname, 'docs/hub.html'),
         'docs-hub-internal-knowledge': resolve(__dirname, 'docs/hub-internal-knowledge.html'),
         'docs-hub-team': resolve(__dirname, 'docs/hub-team.html'),
