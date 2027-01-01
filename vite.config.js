@@ -90,6 +90,7 @@ export default defineConfig({
         'blog-chatgpt-dots-before-connecting': resolve(__dirname, 'blog/chatgpt-dots-before-connecting.html'),
         'blog-gemini-plugin-business-profile': resolve(__dirname, 'blog/gemini-plugin-business-profile.html'),
         'blog-chatgpt-skydive-mac-rules': resolve(__dirname, 'blog/chatgpt-skydive-mac-rules.html'),
+        'blog-chatgpt-gemini-claude-custom-instructions': resolve(__dirname, 'blog/chatgpt-gemini-claude-custom-instructions.html'),
         'blog-ai-no-training-settings': resolve(__dirname, 'blog/ai-no-training-settings.html'),
       },
     },

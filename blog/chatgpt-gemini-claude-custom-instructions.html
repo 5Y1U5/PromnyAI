@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" href="/favicon.ico" />
+  <link rel="canonical" href="https://promnyai.com/blog/chatgpt-gemini-claude-custom-instructions.html" />
+  <meta property="og:title" content="ChatGPT・Gemini・Claudeのカスタム指示の書き方 — 会社で使う例文と、書いてはいけない情報 — PromnyAI" />
+  <meta property="og:description" content="ChatGPT・Gemini・Claudeのカスタム指示に書くのは、仕事の前提・読み手・文の調子・やらないことの4つです。会社で使う例文と、入れると返信の下書きがどう変わるか、書いてはいけない情報、社員全員に同じ指示を使ってもらう方法を、公式の説明（2027年1月1日確認）と自社で試した結果からまとめます。" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://promnyai.com/blog/chatgpt-gemini-claude-custom-instructions.html" />
+  <meta property="og:image" content="https://promnyai.com/og-image.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:site" content="@promnyai" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ChatGPT・Gemini・Claudeのカスタム指示の書き方 — 会社で使う例文と、書いてはいけない情報 — PromnyAI</title>
+  <meta name="description" content="ChatGPT・Gemini・Claudeのカスタム指示に書くのは、仕事の前提・読み手・文の調子・やらないことの4つです。会社で使う例文と、入れると返信の下書きがどう変わるか、書いてはいけない情報、社員全員に同じ指示を使ってもらう方法を、公式の説明（2027年1月1日確認）と自社で試した結果からまとめます。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet" />
+  <style>body{opacity:0}body.loaded{opacity:1;transition:opacity .15s ease-in}</style>
+</head>
+<body class="bg-white text-gray-700 antialiased">
+  <header class="fixed top-0 inset-x-0 z-50 bg-white/80 border-b border-gray-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a href="/" class="flex items-center gap-1.5 sm:gap-2">
+          <img src="/promnyai-logo.png" alt="PromnyAI" class="h-8 sm:h-9" />
+          <span class="text-[10px] sm:text-xs text-gray-400 tracking-wide">プロムニーエーアイ</span>
+        </a>
+        <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-gray-600">
+          <a href="/#features" class="hover:text-emerald-600 transition-colors">機能紹介</a>
+          <a href="/#services" class="hover:text-emerald-600 transition-colors">サービス</a>
+          <a href="/#pricing" class="hover:text-emerald-600 transition-colors">料金プラン</a>
+          <a href="/blog/" class="hover:text-emerald-600 transition-colors">ブログ</a>
+          <a href="/contact.html" class="hover:text-emerald-600 transition-colors">お問い合わせ</a>
+        </nav>
+        <div class="hidden lg:flex items-center gap-3">
+          <a href="https://x.com/promnyai" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-gray-600 transition-colors" aria-label="X (Twitter)">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="https://promnyai.jp/" target="_blank" rel="noopener noreferrer" class="text-sm font-medium text-gray-600 hover:text-emerald-600 transition-colors">ログイン</a>
+          <a href="https://promnyai.jp/apply" class="inline-flex items-center px-5 py-2.5 bg-emerald-600 text-white text-sm font-semibold rounded-full hover:bg-emerald-700 transition-colors shadow-sm">お申し込みはこちら</a>
+        </div>
+        <button id="menu-toggle" class="lg:hidden p-2 text-gray-600" aria-label="メニュー">
+          <span class="material-icons-outlined text-[28px]">menu</span>
+        </button>
+      </div>
+      <div id="mobile-menu" class="mobile-menu lg:hidden bg-white border-b border-gray-100">
+        <nav class="flex flex-col gap-4 py-6 text-sm font-medium text-gray-600">
+          <a href="/#features">機能紹介</a>
+          <a href="/#services">サービス</a>
+          <a href="/#pricing">料金プラン</a>
+          <a href="/blog/">ブログ</a>
+          <a href="/contact.html">お問い合わせ</a>
+          <hr class="border-gray-100" />
+          <a href="https://promnyai.jp/" target="_blank" rel="noopener noreferrer" class="text-center">ログイン</a>
+          <a href="https://promnyai.jp/apply" class="inline-flex items-center justify-center px-5 py-2.5 bg-emerald-600 text-white rounded-full font-semibold">お申し込みはこちら</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="pt-28 pb-20 sm:pt-36 sm:pb-28">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6">
+      <div class="fade-in visible mb-10">
+        <span class="section-label">Blog / 生成AI活用</span>
+        <h1 class="mt-4 text-3xl sm:text-4xl font-extrabold text-gray-900 leading-tight">ChatGPT・Gemini・Claudeのカスタム指示の書き方 — 会社で使う例文と、書いてはいけない情報</h1>
+        <p class="mt-6 text-xs text-gray-400">2027-01-01</p>
+      </div>
+      <article class="fade-in visible text-base text-gray-600 leading-[1.8]">
+        <p class="mb-6">「うちは部品の会社で、相手は取引先で、文章はです・ます調で」。ChatGPT を開くたびに同じ説明を打ち込んでいるなら、「カスタム指示」の欄に一度書けば済みます。AI に毎回守ってほしいことを、先に登録しておく欄です。</p>
+        <p class="mb-6">この記事の例文を自社の言葉に直して保存すれば、次の会話から使われます。仕事用の Google アカウントで使う Gemini だけは、欄の場所と条件が違います。お客様の名前や取引の値段は、カスタム指示の欄に書かないでください。</p>
+        <div class="bg-emerald-50 rounded-2xl p-5 my-6">
+<p class="font-bold text-emerald-900 mb-2">この記事の結論</p>
+<ul class="text-gray-700 leading-[1.9] space-y-1">
+<li>1. 書くのは、仕事の前提・読み手・文の調子・やらないことの4つ</li>
+<li>2. お客様の名前、取引の値段、パスワードは書かない</li>
+<li>3. 自分の欄に書いた指示は、ほかの社員には効かない</li>
+</ul>
+</div>
+        <h2 class="text-lg font-bold text-gray-900 mt-12 mb-4">カスタム指示には、何を書けばよいのか</h2>
+        <p class="mb-6">書くことを4つに絞ると、迷わずに済みます。自分の仕事、文章を読む相手、文の調子、AI に勝手にしてほしくないことです。次の例文は、金属部品を扱う架空の会社で、営業の事務をしている人を想定して書きました。</p>
+        <div class="bg-gray-50 rounded-2xl p-5 my-6">
+<p class="font-bold text-gray-900 mb-2">カスタム指示の例文（〔 〕の中を自社に合わせて書き換える）</p>
+<p class="text-gray-700 leading-[1.8]">■ 仕事の前提<br>・社員〔8人〕の会社で、〔金属部品の加工と販売〕をしています。私は〔営業の事務〕を担当しています</p>
+<p class="mt-2 text-gray-700 leading-[1.8]">■ 読み手<br>・文章の相手は、主に〔取引先の担当者〕です。社内だけで通じる言葉は使わないでください</p>
+<p class="mt-2 text-gray-700 leading-[1.8]">■ 文の調子<br>・です・ます調で、結論を先に書いてください。1つの文は60字以内にしてください</p>
+<p class="mt-2 text-gray-700 leading-[1.8]">■ やらないこと<br>・〔値段・納期・在庫〕など、私が伝えていないことは決めつけず、【要確認】と書いてください<br>・決まっていない約束は書かないでください</p>
+</div>
+        <p class="mb-6">「やらないこと」の〔 〕には、AI に勝手に書かれると困るものを入れます。美容室なら料金と空き時間、工務店なら工期と見積もりの金額です。</p>
+        <p class="mb-6">「プロらしく」「丁寧に」だけでは、どう書けばよいかが AI に伝わりません。Claude の公式の説明も、「プロらしく」ではなく「くだけた言葉や絵文字を使わない」のように、具体的に書くことを勧めています。</p>
+        <h2 class="text-lg font-bold text-gray-900 mt-12 mb-4">カスタム指示に書いてはいけない情報は何か</h2>
+        <p class="mb-6">カスタム指示は、書いたことを本人が忘れていても、そのあとの会話で使われ続けます。関係のない話をしているときにも、AI に渡ります。特定の相手や取引の情報は、ここには入れません。</p>
+        <div class="bg-gray-50 rounded-2xl p-5 my-6">
+<p class="font-bold text-gray-900 mb-2">カスタム指示に書かないもの</p>
+<ul class="space-y-2 text-gray-700 leading-[1.8]">
+<li>・お客様や取引先の名前、連絡先</li>
+<li>・取引ごとの単価、見積もり、契約の条件</li>
+<li>・パスワード、口座やカードの番号</li>
+<li>・社員の評価や体調など、個人の事情</li>
+<li>・来月には変わる料金やキャンペーン（直し忘れると、古い内容で書き続けるため）</li>
+</ul>
+</div>
+        <p class="mb-6">「自分の設定の欄に書くだけなら、外には出ない」とは限りません。ChatGPT のヘルプには、カスタム指示の情報も AI の改良に使うと書かれています。使わせない設定もあり、Business などの会社向けの契約では、初めの状態では使われません。ほかの会社が作った追加機能（プラグイン）を使うと、指示の中の関係する情報が、作った会社に渡ることもあります。</p>
+        <p class="mb-6">Gemini も、人が内容の一部を確認することがあるため、見られて困る機密情報は入力しないよう案内しています。AI の改良に使わせない設定の場所は、別の記事「<a href="/blog/ai-no-training-settings.html" class="text-emerald-600 hover:text-emerald-700 underline">ChatGPT・Claude・Geminiに学習させない設定</a>」にまとめました。使わせない設定にしたあとも、上の5つは書かないでおきます。書くことと書かないことが決まれば、あとは欄に貼るだけです。</p>
+        <h2 class="text-lg font-bold text-gray-900 mt-12 mb-4">ChatGPT・Gemini・Claude でカスタム指示を書く場所</h2>
+        <p class="mb-6">次の表は、パソコンで開いたときの場所です。私たちが2027年1月1日に、3つの AI の公式の説明を読んで確かめました。設定の画面は開いていないので、実際の表示と違うことがあります。</p>
+        <div class="overflow-x-auto my-6">
+<table class="w-full text-sm text-left border border-gray-200">
+<thead class="bg-gray-50 text-gray-900"><tr><th class="p-3 border-b border-gray-200">AI</th><th class="p-3 border-b border-gray-200">書く場所</th><th class="p-3 border-b border-gray-200">使える人と文字数</th></tr></thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-100">ChatGPT</td><td class="p-3 border-b border-gray-100">「設定」→「パーソナライズ」→「カスタム指示」の「ChatGPT」→「ChatGPT への指示」に書いて「保存」</td><td class="p-3 border-b border-gray-100">どの料金プランでも使える。無料と Go は1,500文字、Plus・Pro・Business などは5,000文字まで</td></tr>
+<tr><td class="p-3 border-b border-gray-100">Gemini</td><td class="p-3 border-b border-gray-100">gemini.google.com の画面の下の設定アイコン→「パーソナル インテリジェンス」→「Gemini へのカスタム指示」→「追加」。書いたら「送信」</td><td class="p-3 border-b border-gray-100">個人の Google アカウントなら、誰でも追加できる（ヘルプの説明）。仕事用のアカウントでは使えない</td></tr>
+<tr><td class="p-3">Claude</td><td class="p-3">左下の自分のイニシャル→「設定」→「あなたのClaude」→「指示」。古い画面では「アカウント」→「Claudeの指示」</td><td class="p-3">自分のアカウントのすべての会話に使われる。文字数の説明は見当たらない</td></tr>
+</tbody>
+</table>
+</div>
+        <p class="mb-6">ChatGPT のスマホのアプリでは、「設定」→「ChatGPT をカスタマイズ」と進みます。例文は220字ほどなので、無料の ChatGPT にも収まります。</p>
+        <p class="mb-6">仕事用の Google アカウントを使っている人には、別の欄があります。Gmail やドキュメントを開き、右上の「Gemini に相談」→左上のメニュー→「設定」→「パーソナライズ」→「追加」と進みます。ここに書いた指示は、gemini.google.com で開く Gemini には引き継がれません。使えるかどうかは、会社が契約しているプランによります。見当たらないときは管理者に聞き、それまでは例文をファイルに残しておいて、頼みごとの先頭に貼ります。</p>
+        <p class="mb-6">Gemini のヘルプには、カスタム指示が残るのは最長18か月とあります。書いた文は、手元のファイルにも残しておくと安心です。</p>
+        <h2 class="text-lg font-bold text-gray-900 mt-12 mb-4">例文を入れると、返信の下書きはどう変わるか</h2>
+        <p class="mb-6">例文で下書きが本当に変わるのかを、私たちは Claude で試しました。例文を読ませた場合と読ませない場合で、同じ頼みごとを3回ずつしています。</p>
+        <p class="mb-6">頼んだのは、取引先から届いた架空のメールへの返信です。「部品200個の納品を1週間早められないか。難しければ半分だけ先に送れないか。送料は変わるか」と聞かれた、という内容です。</p>
+        <div class="overflow-x-auto my-6">
+<table class="w-full text-sm text-left border border-gray-200">
+<thead class="bg-gray-50 text-gray-900"><tr><th class="p-3 border-b border-gray-200">比べたところ</th><th class="p-3 border-b border-gray-200">例文なし（3回）</th><th class="p-3 border-b border-gray-200">例文あり（3回）</th></tr></thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-100">分からない所をどう書いたか</td><td class="p-3 border-b border-gray-100">「〇〇」「△△」の空欄</td><td class="p-3 border-b border-gray-100">「【要確認：回答予定日】」のような印</td></tr>
+<tr><td class="p-3 border-b border-gray-100">返信のあとに何を付けたか</td><td class="p-3 border-b border-gray-100">3回のうち2回は、「全数を前倒しできる場合」「どちらも難しい場合」など、場合ごとに使い分ける別の文面</td><td class="p-3 border-b border-gray-100">3回とも、送る前に確かめることのメモ</td></tr>
+<tr><td class="p-3">返信の本文で、納期や送料を約束したか</td><td class="p-3">しなかった</td><td class="p-3">しなかった</td></tr>
+</tbody>
+</table>
+</div>
+        <p class="mb-6">気をつけたいのは、例文を読ませなかったときに付いた、場合ごとの別の文面です。1回は、そこに「送料は当初の予定から変更ございません」「生産の都合上」と書いてありました。どちらも、こちらが伝えていない内容です。末尾の注意書きは送料のことだけで、「生産の都合上」には何もありませんでした。急いでいるときに見落とせば、取引先に事実と違う説明をしてしまいます。</p>
+        <p class="mb-6">例文を読ませた3回には、場合ごとの別の文面が付きませんでした。代わりに、【要確認】の印が6か所ずつ付いています。5か所は会社名や署名など、残りの1か所は回答予定日でした。送る前に「要確認」という文字で探せば、埋め忘れに気づけます。</p>
+        <p class="mb-6">例文を読ませても、変わらなかった点が2つあります。1つは納期と送料で、例文があってもなくても、返信の本文は「確認してから答える」という書き方でした。もう1つは「社員8人の会社」という前提で、できた返信には表れていません。</p>
+        <p class="mb-6">断り方がきつくなった下書きもありました。例文を読ませた3回のうち2回は、「現時点ではお約束できかねます」のように、断りの調子が強くなっています。相手にどう聞こえるかは、送る前に自分で読み返して確かめます。</p>
+        <p class="mb-6">使ったのは、Claude の「Sonnet 5.6」という種類です（2027年1月1日）。ふだんの画面ではなくプログラムから動かし、例文は設定の欄に保存せず、頼みごとより先に読ませました。短い頼みごとを3回ずつ試しただけなので、いつも同じ差が出るとは言えません。欄に保存したときや、ほかの AI でも同じ差が出るかは、確かめていません。</p>
+        <h2 class="text-lg font-bold text-gray-900 mt-12 mb-4">カスタム指示を書いても効かないときの確認場所</h2>
+        <p class="mb-6">保存したのに答えが変わらないときは、次の3つを順に見ます。</p>
+        <div class="grid sm:grid-cols-3 gap-3 my-6">
+<div class="rounded-2xl bg-gray-50 p-4"><p class="text-xs font-bold text-emerald-700 mb-1">01 会話の場所</p><p class="text-sm text-gray-700">ChatGPT の「プロジェクト」（会話や資料をまとめる機能）の中では、そこに書いた指示が優先される。共有したプロジェクトでは、自分のカスタム指示は使われない</p></div>
+<div class="rounded-2xl bg-emerald-50 p-4"><p class="text-xs font-bold text-emerald-700 mb-1">02 アカウントの種類とオン・オフ</p><p class="text-sm text-gray-700">Gemini を仕事用のアカウントで開いていないか。Gemini の設定で、カスタム指示がオフになっていないか</p></div>
+<div class="rounded-2xl bg-gray-50 p-4"><p class="text-xs font-bold text-emerald-700 mb-1">03 食い違う指示</p><p class="text-sm text-gray-700">「短く」と「詳しく」のように、両方は守れない指示が残っていないか。Claude では、会社全体の指示（次の章）と違うことを書いていないか</p></div>
+</div>
+        <p class="mb-6">直したら、新しい会話を開いて同じ頼みごとを送り、答えが変わるかを見ます。</p>
+        <h2 class="text-lg font-bold text-gray-900 mt-12 mb-4">社員全員に同じ指示を効かせるには、どうするか</h2>
+        <p class="mb-6">カスタム指示は、1人ずつのアカウントの設定です。社長が自分の ChatGPT に書いても、社員の ChatGPT には効きません。</p>
+        <p class="mb-6">いちばん手軽なのは、例文を1つのファイルにして、社員がそれぞれ自分の欄に貼る方法です。先頭に直した日を書いて貼ってもらえば、自分の欄の文が古いかどうかを見比べられます。会社の側でまとめて効かせる方法は、AI ごとに違います。</p>
+        <p class="mb-6">Claude の会社向けの契約（Team・Enterprise）には、会社全体の指示を書く欄があります。「組織設定」→「組織とアクセス」の「組織の指示」です。書けるのは所有者（会社の契約を管理する人）だけで、3,000文字まで、効くまでに最大1時間かかります。</p>
+        <p class="mb-6">社員の指示と食い違うときは、会社全体の指示が優先されます。ただし、Excel や Word の中で使う Claude には効きません。中身は社員の画面に出ないので、何を書いたかは別に知らせます。</p>
+        <p class="mb-6">ChatGPT では、「プロジェクト」を社内で共有し、そこに指示を書く方法があります。その中の会話では、参加した人みんなに同じ指示が使われます。会話と資料もみんなに見えるので、見せてよい仕事だけで使います。無料版でも共有できますが、人数に上限があります。</p>
+        <p class="mb-6">会社の契約が ChatGPT Business なら、管理者の設定画面に会社全体の指示の欄があるかも見てください。公式の更新記録に名前がありますが、効く範囲の説明は見つかりませんでした。</p>
+        <p class="mb-6">Google Workspace（会社で契約する Gmail など）にも、指示文を社内で配る方法があります。ただし、2026年11月の発表では、対象は英語の指示だけでした。条件は、別の記事「<a href="/blog/workspace-skills-team-instructions.html" class="text-emerald-600 hover:text-emerald-700 underline">AIへの指示をチームで配る前に確かめること</a>」にまとめました。</p>
+        <p class="mb-6">どの方法でも、まずは例文を自社の言葉に直して保存し、いつもの仕事を1つ頼んでみてください。下書きに【要確認】が付いたら、そこを埋めてから送ります。付いていなくても、値段と納期は、これまでどおり自分の目で確かめます。</p>
+        <div class="mt-12 p-6 bg-emerald-50 border border-emerald-100 rounded-2xl"><p class="text-sm font-semibold text-emerald-700 mb-2 flex items-center gap-2"><span class="material-icons-outlined text-[18px]">rocket_launch</span>PromnyAIを試してみる</p><p class="text-sm text-gray-700 leading-relaxed mb-4">会社の説明を、社員がそれぞれ AI に打ち込んでいる会社の方は、サービス資料をご覧ください。PromnyAI は、ChatGPT・Claude・Gemini などを1つの画面で使えるサービスです。管理者が会社の情報を一度書いておくと、社員のチャットでも使われます。</p><div class="flex flex-col sm:flex-row gap-3"><a href="/download.html" class="inline-flex items-center justify-center px-5 py-2.5 bg-white text-emerald-700 text-sm font-semibold rounded-full border border-emerald-200 hover:bg-emerald-100 transition-colors">サービス資料をダウンロード<span class="material-icons-outlined text-[18px] ml-1">download</span></a><a href="/contact.html" class="inline-flex items-center justify-center px-5 py-2.5 bg-emerald-600 text-white text-sm font-semibold rounded-full hover:bg-emerald-700 transition-colors shadow-sm">お問い合わせ<span class="material-icons-outlined text-[18px] ml-1">arrow_forward</span></a></div></div>
+        <div class="mt-12 pt-8 border-t border-gray-100"><p class="text-sm font-bold text-gray-900 mb-3">参考にした公式情報・関連ページ（公式情報はどれも2027年1月1日に確認）</p><ul class="space-y-2 text-base text-gray-600"><li><a href="https://help.openai.com/ja-jp/articles/8096356" target="_blank" rel="noopener noreferrer" class="text-emerald-600 hover:text-emerald-700 underline">OpenAI ヘルプ：ChatGPT カスタム指示（書く場所・文字数・情報の使われ方）</a></li><li><a href="https://help.openai.com/ja-jp/articles/10169521" target="_blank" rel="noopener noreferrer" class="text-emerald-600 hover:text-emerald-700 underline">OpenAI ヘルプ：ChatGPT のプロジェクト（プロジェクトの指示と共有）</a></li><li><a href="https://help.openai.com/en/articles/11391654" target="_blank" rel="noopener noreferrer" class="text-emerald-600 hover:text-emerald-700 underline">OpenAI ヘルプ：ChatGPT Business の更新記録（2025年10月16日の項・英語）</a></li><li><a href="https://support.google.com/gemini/answer/16598625?hl=ja" target="_blank" rel="noopener noreferrer" class="text-emerald-600 hover:text-emerald-700 underline">Google：Gemini が記憶するユーザーに関する情報を管理し、回答をカスタマイズする（個人の Google アカウント）</a></li><li><a href="https://support.google.com/gemini/answer/13594961?hl=ja" target="_blank" rel="noopener noreferrer" class="text-emerald-600 hover:text-emerald-700 underline">Google：Gemini アプリのプライバシー ハブ（人による確認と機密情報）</a></li><li><a href="https://support.google.com/a/users/answer/16943683?hl=ja" target="_blank" rel="noopener noreferrer" class="text-emerald-600 hover:text-emerald-700 underline">Google：カスタム指示で Gemini in Workspace の回答をカスタマイズする（Gmail やドキュメントの横に出る Gemini）</a></li><li><a href="https://support.claude.com/ja/articles/10185728" target="_blank" rel="noopener noreferrer" class="text-emerald-600 hover:text-emerald-700 underline">Anthropic：Claudeのパーソナライゼーション機能を使用する（自分の指示）</a></li><li><a href="https://support.claude.com/ja/articles/14546867" target="_blank" rel="noopener noreferrer" class="text-emerald-600 hover:text-emerald-700 underline">Anthropic：組織の指示を設定（Team・Enterprise の会社全体の指示）</a></li><li><a href="/docs/ai-knowledge.html" class="text-emerald-600 hover:text-emerald-700 underline">PromnyAI マニュアル：自社情報・AI学習の使い方</a></li><li><a href="/blog/ai-no-training-settings.html" class="text-emerald-600 hover:text-emerald-700 underline">関連記事：ChatGPT・Claude・Geminiに学習させない設定 — 会社で切る場所と、切っても残るもの</a></li><li><a href="/blog/workspace-skills-team-instructions.html" class="text-emerald-600 hover:text-emerald-700 underline">関連記事：AIへの指示をチームで配る前に確かめること — Google Workspace の skills と、自社側に残す指示文</a></li><li><a href="/blog/ai-model-update-portable-instructions.html" class="text-emerald-600 hover:text-emerald-700 underline">関連記事：新しいモデルが出るたびに一から作り直していないか — 小さな会社の“引っ越せる指示書”</a></li></ul></div>
+        <div class="mt-16 pt-8 border-t border-gray-100"><a href="/blog/" class="inline-flex items-center text-sm text-emerald-600 hover:text-emerald-700 transition-colors font-medium"><span class="material-icons-outlined text-[18px] mr-1">arrow_back</span>ブログ一覧に戻る</a></div>
+      </article>
+    </div>
+  </main>
+  <footer class="bg-gray-50 border-t border-gray-200 text-gray-500 py-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-6">
+        <div class="flex items-center gap-4">
+          <a href="/"><img src="/promnyai-logo.png" alt="PromnyAI" class="h-6" /></a>
+          <a href="https://x.com/promnyai" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-gray-600 transition-colors" aria-label="X (Twitter)">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+        </div>
+        <div class="flex items-center gap-3">
+          <a href="/docs/" class="inline-flex items-center gap-1.5 px-4 py-2 bg-emerald-50 text-emerald-700 text-sm font-semibold rounded-full border border-emerald-200 hover:bg-emerald-100 transition-colors"><span class="material-icons-outlined text-[16px]">menu_book</span>マニュアル</a>
+          <a href="/blog/" class="inline-flex items-center gap-1.5 px-4 py-2 bg-emerald-50 text-emerald-700 text-sm font-semibold rounded-full border border-emerald-200 hover:bg-emerald-100 transition-colors"><span class="material-icons-outlined text-[16px]">article</span>ブログ</a>
+          <a href="/download.html" class="inline-flex items-center gap-1.5 px-4 py-2 bg-emerald-50 text-emerald-700 text-sm font-semibold rounded-full border border-emerald-200 hover:bg-emerald-100 transition-colors"><span class="material-icons-outlined text-[16px]">download</span>サービス資料</a>
+        </div>
+      </div>
+      <nav class="flex flex-wrap justify-center gap-6 text-sm mt-6">
+        <a href="https://i-styleinc.com/" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-600 transition-colors">運営会社</a>
+        <a href="/security.html" class="hover:text-emerald-600 transition-colors">セキュリティ</a>
+        <a href="/terms.html" class="hover:text-emerald-600 transition-colors">利用規約</a>
+        <a href="/privacy.html" class="hover:text-emerald-600 transition-colors">プライバシーポリシー</a>
+        <a href="/tokushoho.html" class="hover:text-emerald-600 transition-colors">特定商取引法に基づく表記</a>
+        <a href="/contact.html" class="hover:text-emerald-600 transition-colors">お問い合わせ</a>
+      </nav>
+      <div class="mt-8 pt-8 border-t border-gray-200 text-center text-xs text-gray-400">&copy; PromnyAI</div>
+    </div>
+  </footer>
+  <script type="module" src="/src/main.js"></script>
+<script
+  src="https://chatta-bot.com/widget.js"
+  data-api-key="f5dc9053-b3b2-4552-af7a-96e426f8af04"
+  data-color="#e8f1fc"
+  data-position="bottom-right"
+  data-greeting="こんにちは！何かお困りですか？"
+  data-title="プロムくん"
+  data-icon-url="https://gieezyptwfdvenvmcdnh.supabase.co/storage/v1/object/public/avatars/a9250168-be89-4a1f-814d-825ad36b765f/de1b2276-aed7-4d2b-915a-7d2b1347684b/1775025625854.png"
+  async
+></script>
+</body>
+</html>
